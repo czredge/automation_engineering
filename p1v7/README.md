@@ -1,10 +1,8 @@
 # P1-V7 · Troubleshooting a Failed Connection
 
-Stage 1 · Systems Foundations · lesson 7 of 88
+**Stage 1: Systems Foundations** · Lesson 7 of 88
 
-*"It can't connect" is the most common ticket in IT. Diagnose a failed connection from the command line, one layer at a time, and prove the cause with a packet capture.*
-
-**Book:** *Automation Engineering*, chapter P1-V7. The chapter explains the lesson and links to its video.
+> "It can't connect" is the most common ticket in IT. Diagnose a failed connection from the command line, one layer at a time, and prove the cause with a packet capture.
 
 ## Goal
 
@@ -12,14 +10,9 @@ Work through a failed connection from the bottom of the network stack to the top
 
 ## Before you start
 
-- **Builds on:** P1-V6 (addresses, gateway, DNS, ports).
-- **Time:** about 2 hours.
-- **Needs:** nginx from P1-V3.
+- **Builds on:** P1-V6 (addresses, gateway, DNS, ports)
+- **Time:** about 2 hours
 - Work inside your practice lab VM (P1-V4).
-
-## Files
-
-This lab needs no files beyond `runs.log`, the log of the lesson's own run: you work with your own system and the commands in the task.
 
 ## Your task
 
@@ -32,12 +25,22 @@ Break a connection on purpose in your lab VM and diagnose it. Add a hosts file e
 
 For each fault, record the symptom, the command that revealed the cause, the evidence, the fix, and how you verified it.
 
+## Lab files
+
+None needed: this lesson uses the practice lab you already have.
+
 ## Lab walkthrough
 
 For fault one, capture on the loopback interface (`sudo tcpdump -i lo port 80`), because `lab-web` points at `127.0.0.1`. The reset appears as `[R.]` in tcpdump's output. For fault two, `getent hosts lab-web` shows the wrong address straight away; capture on the VM's main interface (often `enp0s3`) or with `-i any`. With VirtualBox NAT, the connection usually times out; some setups report "No route to host". Either way, the cause is the hosts entry.
 
 Afterwards, remove the test lines from `/etc/hosts`, start nginx again, and verify with `curl -I http://localhost`.
 
-## Safety
+## The full lesson
 
-Run this lab only in your own practice lab. The companies, people, tickets and data are fictional. Read each script before you run it, and never point an automation at systems or accounts you don't own or don't have written permission to change.
+The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+
+*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+
+---
+
+[← P1-V6](../p1v6/) · [All lessons](../README.md) · [P1-V8 →](../p1v8/)

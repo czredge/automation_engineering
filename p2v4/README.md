@@ -1,10 +1,8 @@
 # P2-V4 · Containers
 
-Stage 2 · Automation and AI · lesson 16 of 88
+**Stage 2: Automation and AI** · Lesson 16 of 88
 
-*"It works on my machine" ends here. Put a small website in a container, run it, change it, break it, and troubleshoot it.*
-
-**Book:** *Automation Engineering*, chapter P2-V4. The chapter explains the lesson and links to its video.
+> "It works on my machine" ends here. Put a small website in a container, run it, change it, break it, and troubleshoot it.
 
 ## Goal
 
@@ -12,13 +10,9 @@ Explain how containers differ from VMs, write a Dockerfile, build and run images
 
 ## Before you start
 
-- **Builds on:** P1-V4 (Compose in the lab), P1-V7 (troubleshooting ladder).
-- **Time:** about 3 hours.
+- **Builds on:** P1-V4 (Compose in the lab), P1-V7 (troubleshooting ladder)
+- **Time:** about 3 hours
 - Work inside your practice lab VM (P1-V4).
-
-## Files
-
-This lab needs no files beyond `runs.log`, the log of the lesson's own run: you work with your own system and the commands in the task.
 
 ## Your task
 
@@ -28,12 +22,22 @@ Write a Dockerfile based on `nginx:1.27-alpine` that copies in your site. Build 
 
 Then cause both faults: a port conflict and a wrong port mapping. Record each error and how you fixed it. Commit the Dockerfile to your Git repository.
 
+## Lab files
+
+None needed: this lesson uses the practice lab you already have.
+
 ## Lab walkthrough
 
 The lesson's commands ran with Docker Engine 29.9 in an environment without access to Docker Hub, so a small locally built web server stood in for `nginx:1.27-alpine`. The error messages are exactly as Docker and `curl` print them. With the real nginx image, your access log lines also include the time.
 
 `docker port <name>` shows each mapping as `80/tcp -> 0.0.0.0:8080`. If a newer stable nginx tag exists when you read this, use it; the point is to pin a specific version. Add yourself to the `docker` group only in the lab, and remember why that is a privilege decision.
 
-## Safety
+## The full lesson
 
-Run this lab only in your own practice lab. The companies, people, tickets and data are fictional. Read each script before you run it, and never point an automation at systems or accounts you don't own or don't have written permission to change.
+The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+
+*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+
+---
+
+[← P2-V3](../p2v3/) · [All lessons](../README.md) · [P2-V5 →](../p2v5/)

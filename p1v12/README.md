@@ -1,10 +1,8 @@
 # P1-V12 · Stage 1 Project: Build, Break, Restore
 
-Stage 1 · Systems Foundations · lesson 12 of 88
+**Stage 1: Systems Foundations** · Lesson 12 of 88
 
-*Your first portfolio project: a small scheduled job in your practice lab that posts a ticket summary to chat. Break it on purpose, troubleshoot it layer by layer, restore it with evidence, and explain every step of one run.*
-
-**Book:** *Automation Engineering*, chapter P1-V12. The chapter explains the lesson and links to its video.
+> Your first portfolio project: a small scheduled job in your practice lab that posts a ticket summary to chat. Break it on purpose, troubleshoot it layer by layer, restore it with evidence, and explain every step of one run.
 
 ## Goal
 
@@ -12,13 +10,9 @@ Build and document a small automation, cause one controlled failure, find the ca
 
 ## Before you start
 
-- **Builds on:** All of Stage 1, especially P1-V3 (services), P1-V4 (the lab), P1-V7 (troubleshooting), P1-V8 (service accounts).
-- **Time:** about 6–10 hours.
+- **Builds on:** All of Stage 1, especially P1-V3 (services), P1-V4 (the lab), P1-V7 (troubleshooting), P1-V8 (service accounts)
+- **Time:** about 6–10 hours
 - Work inside your practice lab VM (P1-V4).
-
-## Files
-
-This lab needs no files beyond `runs.log`, the log of the lesson's own run: you work with your own system and the commands in the task.
 
 ## Your project
 
@@ -26,6 +20,18 @@ This lab needs no files beyond `runs.log`, the log of the lesson's own run: you 
 
 Package everything in one folder with a README: the diagram, the build notes, the recovery evidence with timings, and the troubleshooting explanation. Keep it portfolio-safe: fictional names, lab addresses, and never a password or token, not even a lab one.
 
-## Safety
+## Lab files
 
-Run this lab only in your own practice lab. The companies, people, tickets and data are fictional. Read each script before you run it, and never point an automation at systems or accounts you don't own or don't have written permission to change.
+Copy the [`lab/`](lab/) folder into your practice lab. Start with [`lab/README.md`](lab/README.md), then [`lab/WORKSHEET.md`](lab/WORKSHEET.md).
+
+In `lab/`: `install.sh`, `README.md`, `ticket-digest.service`, `ticket-digest.timer`, `ticket_digest.py`, `WORKSHEET.md`.
+
+## The full lesson
+
+The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+
+*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+
+---
+
+[← P1-V11](../p1v11/) · [All lessons](../README.md) · [P2-V1 →](../p2v1/)

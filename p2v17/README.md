@@ -1,10 +1,8 @@
 # P2-V17 · Securing AI Use
 
-Stage 2 · Automation and AI · lesson 29 of 88
+**Stage 2: Automation and AI** · Lesson 29 of 88
 
-*A document with hidden instructions can hijack an AI assistant. Watch prompt injection happen in the lab, and build defenses in layers.*
-
-**Book:** *Automation Engineering*, chapter P2-V17. The chapter explains the lesson and links to its video.
+> A document with hidden instructions can hijack an AI assistant. Watch prompt injection happen in the lab, and build defenses in layers.
 
 ## Goal
 
@@ -12,22 +10,9 @@ Recognize four OWASP risks for AI applications, redact sensitive data, explain d
 
 ## Before you start
 
-- **Builds on:** P2-V15 (RAG), P2-V16 (tools and permissions).
-- **Time:** about 3 hours.
-- **Needs:** includes `ai_guard.py`, `injection_test.py` and a poisoned runbook.
+- **Builds on:** P2-V15 (RAG), P2-V16 (tools and permissions)
+- **Time:** about 3 hours
 - Work inside your practice lab VM (P1-V4).
-
-## Files
-
-The lab uses these files. Some come with this folder; others you create as you work through the task.
-
-- `injection_test.py`
-- `rag_lab.py`
-- `ai_guard.py`
-
-`runs.log` holds the full log of the lesson's own run, so you can compare your output with it.
-
-<!-- Maintainers: the book names the files above. Add the ones the kit provides, and list any extra files here. -->
 
 ## Your task
 
@@ -37,12 +22,24 @@ Add the poisoned runbook to the lab documents, re-index, and confirm the poisone
 
 Write your own variant that gets past the scanner, and see which layer catches it. Record what happened and which defense mattered. Then remove the poisoned file.
 
+## Lab files
+
+Copy the [`lab/`](lab/) folder into your practice lab. Start with the files below.
+
+In `lab/`: `ai_guard.py`, `docs/`, `injection_test.py`, `questions.txt`, `rag_lab.py`, `sample_ticket.txt`, `variant/`.
+
 ## Lab walkthrough
 
 The search scores, dry-run prompt, scanner findings, redaction output, output-check results and stand-in runs in the video are real output of `rag_lab.py`, `ai_guard.py` and `injection_test.py`. The video does not show how any real model responds to the injection, because the production environment had no API key; that is your task, and results vary by model, prompt and run.
 
 The poisoned document asks for passwords to be emailed to `it-support@lab-helpdesk.example`; `.example` is reserved and can't be registered. Never plant injections in shared or production systems. The `variant/` folder holds the rewritten version that the scanner misses.
 
-## Safety
+## The full lesson
 
-Run this lab only in your own practice lab. The companies, people, tickets and data are fictional. Read each script before you run it, and never point an automation at systems or accounts you don't own or don't have written permission to change.
+The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+
+*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+
+---
+
+[← P2-V16](../p2v16/) · [All lessons](../README.md) · [P2-V18 →](../p2v18/)
