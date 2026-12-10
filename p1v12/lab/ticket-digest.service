@@ -1,0 +1,10 @@
+[Unit]
+Description=Hourly ticket digest to team chat
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=digest
+Group=digest
+Environment=DIGEST_ENV=/etc/ticket-digest/digest.env
+ExecStart=/usr/bin/python3 /opt/ticket-digest/ticket_digest.py

@@ -1,0 +1,18 @@
+# The monitor: watches the automations, alerts on failure and on silence, serves a dashboard on :8700.
+name: monitor
+services:
+  monitor:
+    image: localhost:5000/automation-monitor:1.2
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      MONITOR_DB: /data/monitor.db
+      RABBITMQ_PASSWORD_FILE: /run/secrets/rabbitmq_monitor
+      N8N_API_KEY_FILE: /run/secrets/n8n_api_key
+      CHAT_TOKEN_FILE: /run/secrets/chat_token
+    secrets: [rabbitmq_monitor, n8n_api_key, chat_token]
+    volumes: [/srv/auto-lab/data/monitor:/data]
+secrets:
+  rabbitmq_monitor: {file: /srv/auto-lab/secrets/rabbitmq-monitor}
+  n8n_api_key: {file: /srv/auto-lab/secrets/n8n-api-key}
+  chat_token: {file: /srv/auto-lab/secrets/chat-bot-token}

@@ -1,0 +1,9 @@
+[Unit]
+Description=Sync new-hire accounts to the directory
+
+[Service]
+Type=oneshot
+User=automation
+WorkingDirectory=/opt/accounts
+Environment=DIRECTORY_TOKEN=<the real token was pasted here>
+ExecStart=/srv/auto-lab/env/bin/pwsh -NoLogo -NonInteractive -File ./Sync-LabUsers.ps1 -CsvPath ./new-hires.csv

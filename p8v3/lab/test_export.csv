@@ -1,0 +1,4 @@
+employee_ref,first_name,last_name,role,department,manager,contract_signed,start_date
+T-9001,Test,Starter,Test role,Readiness-Test,jo.martin,2026-11-24,2026-12-07
+T-9002,Test,Nodate,Test role,Readiness-Test,jo.martin,2026-11-24,
+T-9003,Test,Otherdept,Test role,Not-In-Pilot,jo.martin,2026-11-24,2026-12-07

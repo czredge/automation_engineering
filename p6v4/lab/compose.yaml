@@ -1,0 +1,26 @@
+# The access-request workers, as containers. Talks to the lab's services on this host (directory, RabbitMQ, mail).
+name: access
+x-worker: &worker
+  image: localhost:5000/access-workers:1.0
+  network_mode: host
+  restart: unless-stopped
+services:
+  provisioner:
+    <<: *worker
+    command: ["python", "provisioner.py"]
+    environment:
+      HEARTBEAT_FILE: /tmp/alive
+      DIRECTORY_TOKEN_FILE: /run/secrets/directory_token
+      APPROVAL_SECRET_FILE: /run/secrets/approval_secret
+    secrets: [directory_token, approval_secret]
+  auditor:
+    <<: *worker
+    command: ["python", "auditor.py"]
+    environment:
+      HEARTBEAT_FILE: /tmp/alive
+      AUDIT_DB: /data/audit.db
+    volumes:
+      - /srv/auto-lab/data/access-audit:/data      # the audit trail lives outside the container
+secrets:
+  directory_token: {file: /srv/auto-lab/secrets/dir-svc-provisioner}
+  approval_secret: {file: /srv/auto-lab/secrets/access-approval-secret}

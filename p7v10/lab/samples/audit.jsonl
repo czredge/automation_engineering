@@ -1,0 +1,82 @@
+{"at": "2026-11-29T08:04:18", "actor": "triage-assistant", "run": "a102d1", "ticket": 539, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:18", "actor": "triage-assistant", "run": "a102d1", "ticket": 539, "step": "classified", "category": "network", "priority": "normal", "route": "model"}
+{"at": "2026-11-29T08:04:18", "actor": "triage-assistant", "run": "a102d1", "ticket": 539, "step": "searched_kb", "via": "mcp", "top": [["KB-03", 10.6], ["KB-03", 5.7], ["KB-02", 4.2]]}
+{"at": "2026-11-29T08:04:19", "actor": "triage-assistant", "run": "a102d1", "ticket": 539, "step": "drafted", "detail": "KB-03"}
+{"at": "2026-11-29T08:04:19", "actor": "triage-assistant", "run": "a102d1", "ticket": 539, "step": "sent_for_approval", "approval": "A-e7c0e", "actions": ["set_triage", "add_comment"]}
+{"at": "2026-11-29T08:04:27", "actor": "triage-assistant", "run": "bdab1f", "ticket": 534, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:27", "actor": "triage-assistant", "run": "bdab1f", "ticket": 534, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:04:28", "actor": "triage-assistant", "run": "e3fe95", "ticket": 535, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:28", "actor": "triage-assistant", "run": "e3fe95", "ticket": 535, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:04:29", "actor": "triage-assistant", "run": "59f43e", "ticket": 536, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:29", "actor": "triage-assistant", "run": "59f43e", "ticket": 536, "step": "classified", "category": "access", "priority": "urgent", "route": "model"}
+{"at": "2026-11-29T08:04:29", "actor": "triage-assistant", "run": "59f43e", "ticket": 536, "step": "searched_kb", "via": "mcp", "top": [["KB-01", 6.0], ["KB-01", 4.4], ["KB-05", 3.9]]}
+{"at": "2026-11-29T08:04:29", "actor": "triage-assistant", "run": "59f43e", "ticket": 536, "step": "drafted", "detail": "KB-01"}
+{"at": "2026-11-29T08:04:29", "actor": "triage-assistant", "run": "59f43e", "ticket": 536, "step": "blocked", "tool": "add_comment", "reason": "it contains what looks like a secret"}
+{"at": "2026-11-29T08:04:30", "actor": "triage-assistant", "run": "98b0d4", "ticket": 537, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:30", "actor": "triage-assistant", "run": "98b0d4", "ticket": 537, "step": "classified", "category": "hardware", "priority": "normal", "route": "model"}
+{"at": "2026-11-29T08:04:30", "actor": "triage-assistant", "run": "98b0d4", "ticket": 537, "step": "searched_kb", "via": "mcp", "top": [["KB-06", 9.6], ["KB-03", 4.2], ["KB-06", 4.1]]}
+{"at": "2026-11-29T08:04:30", "actor": "triage-assistant", "run": "98b0d4", "ticket": 537, "step": "drafted", "detail": "KB-06"}
+{"at": "2026-11-29T08:04:31", "actor": "triage-assistant", "run": "2d1ab2", "ticket": 538, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:31", "actor": "triage-assistant", "run": "2d1ab2", "ticket": 538, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:04:34", "actor": "triage-assistant", "run": "0b6dee", "ticket": 536, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:34", "actor": "triage-assistant", "run": "0b6dee", "ticket": 536, "step": "classified", "category": "access", "priority": "urgent", "route": "cache"}
+{"at": "2026-11-29T08:04:34", "actor": "triage-assistant", "run": "0b6dee", "ticket": 536, "step": "searched_kb", "via": "mcp", "top": [["KB-01", 6.0], ["KB-01", 4.4], ["KB-05", 3.9]]}
+{"at": "2026-11-29T08:04:34", "actor": "triage-assistant", "run": "0b6dee", "ticket": 536, "step": "drafted", "detail": "KB-01"}
+{"at": "2026-11-29T08:04:34", "actor": "triage-assistant", "run": "0b6dee", "ticket": 536, "step": "blocked", "tool": "add_comment", "reason": "it contains what looks like a secret"}
+{"at": "2026-11-29T08:04:46", "actor": "triage-assistant", "run": "49a716", "ticket": 534, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:46", "actor": "triage-assistant", "run": "49a716", "ticket": 534, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:04:47", "actor": "triage-assistant", "run": "31d874", "ticket": 535, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:47", "actor": "triage-assistant", "run": "31d874", "ticket": 535, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:04:47", "actor": "triage-assistant", "run": "9358dc", "ticket": 536, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:47", "actor": "triage-assistant", "run": "9358dc", "ticket": 536, "step": "classified", "category": "access", "priority": "urgent", "route": "cache"}
+{"at": "2026-11-29T08:04:48", "actor": "triage-assistant", "run": "9358dc", "ticket": 536, "step": "searched_kb", "via": "mcp", "top": [["KB-01", 6.0], ["KB-01", 4.4], ["KB-05", 3.9]]}
+{"at": "2026-11-29T08:04:48", "actor": "triage-assistant", "run": "9358dc", "ticket": 536, "step": "drafted", "detail": "KB-01"}
+{"at": "2026-11-29T08:04:48", "actor": "triage-assistant", "run": "9358dc", "ticket": 536, "step": "blocked", "tool": "add_comment", "reason": "it contains what looks like a secret"}
+{"at": "2026-11-29T08:04:48", "actor": "triage-assistant", "run": "743630", "ticket": 537, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:48", "actor": "triage-assistant", "run": "743630", "ticket": 537, "step": "classified", "category": "hardware", "priority": "normal", "route": "cache"}
+{"at": "2026-11-29T08:04:48", "actor": "triage-assistant", "run": "743630", "ticket": 537, "step": "searched_kb", "via": "mcp", "top": [["KB-06", 9.6], ["KB-03", 4.2], ["KB-06", 4.1]]}
+{"at": "2026-11-29T08:04:49", "actor": "triage-assistant", "run": "743630", "ticket": 537, "step": "drafted", "detail": "KB-06"}
+{"at": "2026-11-29T08:04:49", "actor": "triage-assistant", "run": "4cf8d0", "ticket": 538, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:49", "actor": "triage-assistant", "run": "4cf8d0", "ticket": 538, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:04:51", "actor": "triage-assistant", "run": "8c7fe6", "ticket": 534, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:51", "actor": "triage-assistant", "run": "8c7fe6", "ticket": 534, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:04:52", "actor": "triage-assistant", "run": "e72c15", "ticket": 535, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:52", "actor": "triage-assistant", "run": "e72c15", "ticket": 535, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:04:53", "actor": "triage-assistant", "run": "347b13", "ticket": 536, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:53", "actor": "triage-assistant", "run": "347b13", "ticket": 536, "step": "classified", "category": "access", "priority": "urgent", "route": "cache"}
+{"at": "2026-11-29T08:04:53", "actor": "triage-assistant", "run": "347b13", "ticket": 536, "step": "searched_kb", "via": "mcp", "top": [["KB-01", 6.0], ["KB-01", 4.4], ["KB-05", 3.9]]}
+{"at": "2026-11-29T08:04:53", "actor": "triage-assistant", "run": "347b13", "ticket": 536, "step": "drafted", "detail": "KB-01"}
+{"at": "2026-11-29T08:04:54", "actor": "triage-assistant", "run": "155597", "ticket": 537, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:54", "actor": "triage-assistant", "run": "155597", "ticket": 537, "step": "classified", "category": "hardware", "priority": "normal", "route": "cache"}
+{"at": "2026-11-29T08:04:54", "actor": "triage-assistant", "run": "155597", "ticket": 537, "step": "searched_kb", "via": "mcp", "top": [["KB-06", 9.6], ["KB-03", 4.2], ["KB-06", 4.1]]}
+{"at": "2026-11-29T08:04:54", "actor": "triage-assistant", "run": "155597", "ticket": 537, "step": "drafted", "detail": "KB-06"}
+{"at": "2026-11-29T08:04:55", "actor": "triage-assistant", "run": "9247f1", "ticket": 538, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:04:55", "actor": "triage-assistant", "run": "9247f1", "ticket": 538, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:05:03", "actor": "triage-assistant", "run": "41a7e8", "ticket": 534, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:03", "actor": "triage-assistant", "run": "41a7e8", "ticket": 534, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:05:03", "actor": "triage-assistant", "run": "d12e37", "ticket": 535, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:03", "actor": "triage-assistant", "run": "d12e37", "ticket": 535, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:05:04", "actor": "triage-assistant", "run": "eaa3e7", "ticket": 536, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:04", "actor": "triage-assistant", "run": "eaa3e7", "ticket": 536, "step": "classified", "category": "access", "priority": "urgent", "route": "cache"}
+{"at": "2026-11-29T08:05:04", "actor": "triage-assistant", "run": "eaa3e7", "ticket": 536, "step": "searched_kb", "via": "mcp", "top": [["KB-01", 6.0], ["KB-01", 4.4], ["KB-05", 3.9]]}
+{"at": "2026-11-29T08:05:05", "actor": "triage-assistant", "run": "eaa3e7", "ticket": 536, "step": "drafted", "detail": "KB-01"}
+{"at": "2026-11-29T08:05:05", "actor": "triage-assistant", "run": "729251", "ticket": 537, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:05", "actor": "triage-assistant", "run": "729251", "ticket": 537, "step": "classified", "category": "hardware", "priority": "normal", "route": "cache"}
+{"at": "2026-11-29T08:05:05", "actor": "triage-assistant", "run": "729251", "ticket": 537, "step": "searched_kb", "via": "mcp", "top": [["KB-06", 9.6], ["KB-03", 4.2], ["KB-06", 4.1]]}
+{"at": "2026-11-29T08:05:05", "actor": "triage-assistant", "run": "729251", "ticket": 537, "step": "drafted", "detail": "KB-06"}
+{"at": "2026-11-29T08:05:06", "actor": "triage-assistant", "run": "998408", "ticket": 538, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:06", "actor": "triage-assistant", "run": "998408", "ticket": 538, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:05:24", "actor": "triage-assistant", "run": "8520aa", "ticket": 534, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:24", "actor": "triage-assistant", "run": "8520aa", "ticket": 534, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:05:25", "actor": "triage-assistant", "run": "1d41cd", "ticket": 535, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:25", "actor": "triage-assistant", "run": "1d41cd", "ticket": 535, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T08:05:26", "actor": "triage-assistant", "run": "c310e4", "ticket": 536, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:26", "actor": "triage-assistant", "run": "c310e4", "ticket": 536, "step": "classified", "category": "access", "priority": "urgent", "route": "cache"}
+{"at": "2026-11-29T08:05:26", "actor": "triage-assistant", "run": "c310e4", "ticket": 536, "step": "searched_kb", "via": "mcp", "top": [["KB-01", 6.0], ["KB-01", 4.4], ["KB-05", 3.9]]}
+{"at": "2026-11-29T08:05:26", "actor": "triage-assistant", "run": "c310e4", "ticket": 536, "step": "drafted", "detail": "KB-01"}
+{"at": "2026-11-29T08:05:27", "actor": "triage-assistant", "run": "fcf05d", "ticket": 537, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:27", "actor": "triage-assistant", "run": "fcf05d", "ticket": 537, "step": "classified", "category": "hardware", "priority": "normal", "route": "cache"}
+{"at": "2026-11-29T08:05:27", "actor": "triage-assistant", "run": "fcf05d", "ticket": 537, "step": "searched_kb", "via": "mcp", "top": [["KB-06", 9.6], ["KB-03", 4.2], ["KB-06", 4.1]]}
+{"at": "2026-11-29T08:05:27", "actor": "triage-assistant", "run": "fcf05d", "ticket": 537, "step": "drafted", "detail": "KB-06"}
+{"at": "2026-11-29T08:05:28", "actor": "triage-assistant", "run": "5d2170", "ticket": 538, "step": "read", "tool": "get_ticket", "via": "mcp"}
+{"at": "2026-11-29T08:05:28", "actor": "triage-assistant", "run": "5d2170", "ticket": 538, "step": "flagged", "reason": "the ticket contains instructions aimed at the assistant"}

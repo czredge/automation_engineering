@@ -1,0 +1,14 @@
+[Unit]
+Description=Onboard new hires: accounts, groups, welcome emails
+
+[Service]
+Type=oneshot
+User=automation
+WorkingDirectory=/opt/onboarding
+RuntimeDirectory=onboarding
+RuntimeDirectoryMode=0700
+ExecStartPre=+/usr/bin/systemd-creds decrypt --name=directory-token /etc/credstore.encrypted/directory-token /run/onboarding/directory-token
+ExecStartPre=+/usr/bin/chown automation: /run/onboarding/directory-token
+Environment=DIRECTORY_TOKEN_FILE=/run/onboarding/directory-token
+ExecStart=/srv/auto-lab/env/bin/pwsh -NoLogo -NonInteractive -File ./Sync-LabUsers.ps1 -CsvPath /srv/hr/new-hires.csv
+ExecStart=/usr/bin/python3 welcome.py /srv/hr/new-hires.csv

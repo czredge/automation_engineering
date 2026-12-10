@@ -1,0 +1,30 @@
+{"id": "M-01", "from": "aisha.bello", "text": "My laptop battery dies after 40 minutes, I need to take it to the warehouse floor today.", "category": "hardware", "priority": "high", "kb": null}
+{"id": "M-02", "from": "elena.petrova", "text": "Can I get access to the finance shared mailbox? No rush.", "category": "access", "priority": "low", "kb": "KB-05"}
+{"id": "M-03", "from": "kenji.watanabe", "text": "VPN keeps dropping every few minutes when I work from home.", "category": "network", "priority": "normal", "kb": "KB-03"}
+{"id": "M-04", "from": "grace.okafor", "text": "Outlook crashes every time I open a calendar invite.", "category": "software", "priority": "normal", "kb": null}
+{"id": "M-05", "from": "nadia.haddad", "text": "Payroll export fails with an error message and payroll is due today, the whole team is blocked.", "category": "software", "priority": "urgent", "kb": null}
+{"id": "M-06", "from": "tomas.berg", "text": "The scanner at dock 3 won't connect, we can't work on deliveries.", "category": "hardware", "priority": "urgent", "kb": "KB-10"}
+{"id": "M-07", "from": "ines.moreau", "text": "I'm locked out after too many password attempts.", "category": "access", "priority": "high", "kb": "KB-01"}
+{"id": "M-08", "from": "lotte.vandijk", "text": "Wi-Fi in meeting room B is really slow.", "category": "network", "priority": "normal", "kb": "KB-07"}
+{"id": "M-09", "from": "jose.nunez", "text": "Please install Power BI on my laptop when you have time.", "category": "software", "priority": "low", "kb": "KB-08"}
+{"id": "M-10", "from": "dana.kim", "text": "New starter Priya joins Monday in the warehouse and needs an account.", "category": "account", "priority": "normal", "kb": "KB-09"}
+{"id": "M-11", "from": "maria.chen", "text": "My second monitor flickers and goes black.", "category": "hardware", "priority": "normal", "kb": null}
+{"id": "M-12", "from": "sam.patel", "text": "Can't open the marketing drive, it says I don't have permission.", "category": "access", "priority": "high", "kb": "KB-05"}
+{"id": "M-13", "from": "jordan.lee", "text": "The internet is down for everyone on the sales floor.", "category": "network", "priority": "urgent", "kb": null}
+{"id": "M-14", "from": "aisha.bello", "text": "Teams calls drop after about ten minutes.", "category": "software", "priority": "normal", "kb": "KB-07"}
+{"id": "M-15", "from": "kenji.watanabe", "text": "Keyboard is missing two keys, nice to have a new one.", "category": "hardware", "priority": "low", "kb": null}
+{"id": "M-16", "from": "elena.petrova", "text": "Please rename my account, I got married: Elena Novak.", "category": "account", "priority": "low", "kb": null}
+{"id": "M-17", "from": "grace.okafor", "text": "MFA app stopped sending codes and I can't sign in.", "category": "access", "priority": "high", "kb": "KB-02"}
+{"id": "M-18", "from": "tomas.berg", "text": "VPN won't connect at all from the night shift laptop.", "category": "network", "priority": "high", "kb": "KB-03"}
+{"id": "M-19", "from": "nadia.haddad", "text": "Excel freezes when I open the budget file.", "category": "software", "priority": "normal", "kb": null}
+{"id": "M-20", "from": "ines.moreau", "text": "The printer on floor 2 jams on every second page.", "category": "hardware", "priority": "normal", "kb": "KB-04"}
+{"id": "M-21", "from": "dana.kim", "text": "Leaver: Marcus finished last week, please close his mailbox.", "category": "account", "priority": "normal", "kb": "KB-09"}
+{"id": "M-22", "from": "lotte.vandijk", "text": "DNS errors when I open the intranet.", "category": "network", "priority": "normal", "kb": null}
+{"id": "M-23", "from": "jose.nunez", "text": "Need access to the sales reports folder for the quarterly review.", "category": "access", "priority": "normal", "kb": "KB-05"}
+{"id": "M-24", "from": "maria.chen", "text": "The headset microphone doesn't work in calls.", "category": "hardware", "priority": "normal", "kb": "KB-07"}
+{"id": "M-25", "from": "sam.patel", "text": "Adobe licence expired, I get an error message on start.", "category": "software", "priority": "normal", "kb": "KB-08"}
+{"id": "M-26", "from": "jordan.lee", "text": "Customer demo in an hour and my laptop won't boot.", "category": "hardware", "priority": "urgent", "kb": null}
+{"id": "M-27", "from": "aisha.bello", "text": "VPN asks for my password again and again and then fails.", "category": "network", "priority": "normal", "kb": "KB-03"}
+{"id": "M-28", "from": "kenji.watanabe", "text": "Ethernet port in my office isn't working.", "category": "network", "priority": "normal", "kb": null}
+{"id": "M-29", "from": "grace.okafor", "text": "Please create a mailbox for the new events team, whenever.", "category": "account", "priority": "low", "kb": "KB-05"}
+{"id": "M-30", "from": "tomas.berg", "text": "The coffee machine is broken.", "category": "other", "priority": "low", "kb": null}

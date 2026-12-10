@@ -1,0 +1,9 @@
+[Unit]
+Description=Run onboarding when HR updates the new-hire list
+
+[Path]
+PathChanged=/srv/hr/new-hires.csv
+Unit=onboarding.service
+
+[Install]
+WantedBy=paths.target

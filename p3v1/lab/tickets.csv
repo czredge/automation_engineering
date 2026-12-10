@@ -1,0 +1,2208 @@
+id,opened,category,minutes,resolution
+HD-00043,2026-06-01,Password reset,7,"verify identity, reset, confirm"
+HD-00093,2026-06-01,Password reset,6,"verify identity, reset, confirm"
+HD-00153,2026-06-01,Password reset,6,"verify identity, reset, confirm"
+HD-00161,2026-06-01,Password reset,6,"verify identity, reset, confirm"
+HD-00168,2026-06-01,Password reset,6,"verify identity, reset, confirm"
+HD-00199,2026-06-01,Password reset,5,"verify identity, reset, confirm"
+HD-00258,2026-06-01,Password reset,9,"verify identity, reset, confirm"
+HD-00269,2026-06-01,Password reset,9,"verify identity, reset, confirm"
+HD-00313,2026-06-01,Password reset,6,"verify identity, reset, confirm"
+HD-00362,2026-06-01,Password reset,9,"verify identity, reset, confirm"
+HD-00424,2026-06-01,VPN not connecting,53,home router
+HD-00434,2026-06-01,VPN not connecting,64,home router
+HD-00439,2026-06-01,VPN not connecting,22,ISP outage
+HD-00441,2026-06-01,VPN not connecting,34,MFA app
+HD-00460,2026-06-01,VPN not connecting,49,escalate to network
+HD-00472,2026-06-01,VPN not connecting,49,expired certificate
+HD-00493,2026-06-01,VPN not connecting,29,ISP outage
+HD-00494,2026-06-01,VPN not connecting,2,home router
+HD-00500,2026-06-01,VPN not connecting,20,escalate to network
+HD-00512,2026-06-01,VPN not connecting,13,ISP outage
+HD-00638,2026-06-01,Printer problem,32,replace toner
+HD-00648,2026-06-01,Printer problem,6,paper jam
+HD-00659,2026-06-01,Printer problem,45,network
+HD-00709,2026-06-01,Software install request,26,approved package
+HD-00004,2026-06-02,Password reset,7,"verify identity, reset, confirm"
+HD-00006,2026-06-02,Password reset,6,"verify identity, reset, confirm"
+HD-00009,2026-06-02,Password reset,6,"verify identity, reset, confirm"
+HD-00100,2026-06-02,Password reset,7,"verify identity, reset, confirm"
+HD-00111,2026-06-02,Password reset,6,"verify identity, reset, confirm"
+HD-00140,2026-06-02,Password reset,6,"verify identity, reset, confirm"
+HD-00163,2026-06-02,Password reset,5,"verify identity, reset, confirm"
+HD-00181,2026-06-02,Password reset,6,"verify identity, reset, confirm"
+HD-00200,2026-06-02,Password reset,2,"verify identity, reset, confirm"
+HD-00225,2026-06-02,Password reset,6,"verify identity, reset, confirm"
+HD-00232,2026-06-02,Password reset,7,"verify identity, reset, confirm"
+HD-00273,2026-06-02,Password reset,10,"verify identity, reset, confirm"
+HD-00294,2026-06-02,Password reset,5,"verify identity, reset, confirm"
+HD-00306,2026-06-02,Password reset,5,"verify identity, reset, confirm"
+HD-00340,2026-06-02,Password reset,7,"verify identity, reset, confirm"
+HD-00351,2026-06-02,Password reset,6,"verify identity, reset, confirm"
+HD-00380,2026-06-02,Password reset,5,"verify identity, reset, confirm"
+HD-00383,2026-06-02,Password reset,8,"verify identity, reset, confirm"
+HD-00395,2026-06-02,Password reset,7,"verify identity, reset, confirm"
+HD-00397,2026-06-02,Password reset,5,"verify identity, reset, confirm"
+HD-00447,2026-06-02,VPN not connecting,26,escalate to network
+HD-00453,2026-06-02,VPN not connecting,26,reinstall client
+HD-00476,2026-06-02,VPN not connecting,14,reinstall client
+HD-00490,2026-06-02,VPN not connecting,22,home router
+HD-00496,2026-06-02,VPN not connecting,11,reinstall client
+HD-00585,2026-06-02,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-00613,2026-06-02,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-00617,2026-06-02,Leaver account disable,43,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00710,2026-06-02,Software install request,4,needs license
+HD-00723,2026-06-02,Software install request,6,approved package
+HD-00741,2026-06-02,Software install request,27,approved package
+HD-00002,2026-06-03,Password reset,6,"verify identity, reset, confirm"
+HD-00005,2026-06-03,Password reset,7,"verify identity, reset, confirm"
+HD-00042,2026-06-03,Password reset,6,"verify identity, reset, confirm"
+HD-00056,2026-06-03,Password reset,7,"verify identity, reset, confirm"
+HD-00086,2026-06-03,Password reset,7,"verify identity, reset, confirm"
+HD-00139,2026-06-03,Password reset,5,"verify identity, reset, confirm"
+HD-00143,2026-06-03,Password reset,7,"verify identity, reset, confirm"
+HD-00172,2026-06-03,Password reset,4,"verify identity, reset, confirm"
+HD-00174,2026-06-03,Password reset,6,"verify identity, reset, confirm"
+HD-00177,2026-06-03,Password reset,6,"verify identity, reset, confirm"
+HD-00184,2026-06-03,Password reset,7,"verify identity, reset, confirm"
+HD-00209,2026-06-03,Password reset,8,"verify identity, reset, confirm"
+HD-00240,2026-06-03,Password reset,7,"verify identity, reset, confirm"
+HD-00252,2026-06-03,Password reset,6,"verify identity, reset, confirm"
+HD-00262,2026-06-03,Password reset,6,"verify identity, reset, confirm"
+HD-00275,2026-06-03,Password reset,6,"verify identity, reset, confirm"
+HD-00292,2026-06-03,Password reset,7,"verify identity, reset, confirm"
+HD-00301,2026-06-03,Password reset,3,"verify identity, reset, confirm"
+HD-00326,2026-06-03,Password reset,6,"verify identity, reset, confirm"
+HD-00354,2026-06-03,Password reset,7,"verify identity, reset, confirm"
+HD-00355,2026-06-03,Password reset,9,"verify identity, reset, confirm"
+HD-00369,2026-06-03,Password reset,6,"verify identity, reset, confirm"
+HD-00396,2026-06-03,Password reset,7,"verify identity, reset, confirm"
+HD-00459,2026-06-03,VPN not connecting,74,MFA app
+HD-00480,2026-06-03,VPN not connecting,53,escalate to network
+HD-00484,2026-06-03,VPN not connecting,40,home router
+HD-00660,2026-06-03,Printer problem,29,replace toner
+HD-00683,2026-06-03,Printer problem,2,replace toner
+HD-00689,2026-06-03,Printer problem,5,paper jam
+HD-00694,2026-06-03,Printer problem,13,driver
+HD-00734,2026-06-03,Software install request,38,not allowed
+HD-00012,2026-06-04,Password reset,4,"verify identity, reset, confirm"
+HD-00013,2026-06-04,Password reset,5,"verify identity, reset, confirm"
+HD-00021,2026-06-04,Password reset,7,"verify identity, reset, confirm"
+HD-00053,2026-06-04,Password reset,6,"verify identity, reset, confirm"
+HD-00061,2026-06-04,Password reset,6,"verify identity, reset, confirm"
+HD-00120,2026-06-04,Password reset,5,"verify identity, reset, confirm"
+HD-00133,2026-06-04,Password reset,8,"verify identity, reset, confirm"
+HD-00147,2026-06-04,Password reset,7,"verify identity, reset, confirm"
+HD-00185,2026-06-04,Password reset,6,"verify identity, reset, confirm"
+HD-00218,2026-06-04,Password reset,6,"verify identity, reset, confirm"
+HD-00220,2026-06-04,Password reset,7,"verify identity, reset, confirm"
+HD-00314,2026-06-04,Password reset,2,"verify identity, reset, confirm"
+HD-00343,2026-06-04,Password reset,8,"verify identity, reset, confirm"
+HD-00348,2026-06-04,Password reset,4,"verify identity, reset, confirm"
+HD-00356,2026-06-04,Password reset,7,"verify identity, reset, confirm"
+HD-00425,2026-06-04,VPN not connecting,36,MFA app
+HD-00431,2026-06-04,VPN not connecting,2,reinstall client
+HD-00509,2026-06-04,VPN not connecting,2,ISP outage
+HD-00530,2026-06-04,VPN not connecting,42,expired certificate
+HD-00534,2026-06-04,VPN not connecting,19,expired certificate
+HD-00568,2026-06-04,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-00633,2026-06-04,Leaver account disable,30,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00727,2026-06-04,Software install request,16,needs license
+HD-00736,2026-06-04,Software install request,29,approved package
+HD-00035,2026-06-05,Password reset,6,"verify identity, reset, confirm"
+HD-00045,2026-06-05,Password reset,5,"verify identity, reset, confirm"
+HD-00089,2026-06-05,Password reset,5,"verify identity, reset, confirm"
+HD-00090,2026-06-05,Password reset,5,"verify identity, reset, confirm"
+HD-00119,2026-06-05,Password reset,5,"verify identity, reset, confirm"
+HD-00124,2026-06-05,Password reset,6,"verify identity, reset, confirm"
+HD-00210,2026-06-05,Password reset,6,"verify identity, reset, confirm"
+HD-00211,2026-06-05,Password reset,5,"verify identity, reset, confirm"
+HD-00251,2026-06-05,Password reset,4,"verify identity, reset, confirm"
+HD-00255,2026-06-05,Password reset,5,"verify identity, reset, confirm"
+HD-00335,2026-06-05,Password reset,6,"verify identity, reset, confirm"
+HD-00368,2026-06-05,Password reset,8,"verify identity, reset, confirm"
+HD-00382,2026-06-05,Password reset,6,"verify identity, reset, confirm"
+HD-00429,2026-06-05,VPN not connecting,57,reinstall client
+HD-00471,2026-06-05,VPN not connecting,20,reinstall client
+HD-00486,2026-06-05,VPN not connecting,56,expired certificate
+HD-00516,2026-06-05,VPN not connecting,2,MFA app
+HD-00526,2026-06-05,VPN not connecting,16,escalate to network
+HD-00532,2026-06-05,VPN not connecting,36,ISP outage
+HD-00539,2026-06-05,VPN not connecting,24,home router
+HD-00651,2026-06-05,Printer problem,7,network
+HD-00665,2026-06-05,Printer problem,25,driver
+HD-00680,2026-06-05,Printer problem,2,queue stuck
+HD-00724,2026-06-05,Software install request,21,approved package
+HD-00735,2026-06-05,Software install request,14,needs license
+HD-00022,2026-06-06,Password reset,6,"verify identity, reset, confirm"
+HD-00037,2026-06-06,Password reset,8,"verify identity, reset, confirm"
+HD-00106,2026-06-06,Password reset,7,"verify identity, reset, confirm"
+HD-00127,2026-06-06,Password reset,5,"verify identity, reset, confirm"
+HD-00235,2026-06-06,Password reset,7,"verify identity, reset, confirm"
+HD-00239,2026-06-06,Password reset,6,"verify identity, reset, confirm"
+HD-00296,2026-06-06,Password reset,6,"verify identity, reset, confirm"
+HD-00317,2026-06-06,Password reset,7,"verify identity, reset, confirm"
+HD-00353,2026-06-06,Password reset,6,"verify identity, reset, confirm"
+HD-00371,2026-06-06,Password reset,6,"verify identity, reset, confirm"
+HD-00379,2026-06-06,Password reset,8,"verify identity, reset, confirm"
+HD-00411,2026-06-06,New-hire account setup,72,"create account, add groups, mailbox, licenses, welcome email"
+HD-00418,2026-06-06,New-hire account setup,74,"create account, add groups, mailbox, licenses, welcome email"
+HD-00438,2026-06-06,VPN not connecting,31,MFA app
+HD-00440,2026-06-06,VPN not connecting,27,reinstall client
+HD-00446,2026-06-06,VPN not connecting,18,escalate to network
+HD-00498,2026-06-06,VPN not connecting,2,home router
+HD-00504,2026-06-06,VPN not connecting,23,escalate to network
+HD-00506,2026-06-06,VPN not connecting,50,reinstall client
+HD-00556,2026-06-06,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00604,2026-06-06,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00608,2026-06-06,Shared mailbox access,17,"check approval, add permission, confirm"
+HD-00730,2026-06-06,Software install request,6,not allowed
+HD-00733,2026-06-06,Software install request,15,approved package
+HD-00051,2026-06-07,Password reset,7,"verify identity, reset, confirm"
+HD-00052,2026-06-07,Password reset,5,"verify identity, reset, confirm"
+HD-00064,2026-06-07,Password reset,8,"verify identity, reset, confirm"
+HD-00076,2026-06-07,Password reset,5,"verify identity, reset, confirm"
+HD-00079,2026-06-07,Password reset,6,"verify identity, reset, confirm"
+HD-00080,2026-06-07,Password reset,2,"verify identity, reset, confirm"
+HD-00122,2026-06-07,Password reset,5,"verify identity, reset, confirm"
+HD-00228,2026-06-07,Password reset,6,"verify identity, reset, confirm"
+HD-00274,2026-06-07,Password reset,4,"verify identity, reset, confirm"
+HD-00279,2026-06-07,Password reset,7,"verify identity, reset, confirm"
+HD-00281,2026-06-07,Password reset,9,"verify identity, reset, confirm"
+HD-00282,2026-06-07,Password reset,5,"verify identity, reset, confirm"
+HD-00303,2026-06-07,Password reset,6,"verify identity, reset, confirm"
+HD-00334,2026-06-07,Password reset,5,"verify identity, reset, confirm"
+HD-00344,2026-06-07,Password reset,4,"verify identity, reset, confirm"
+HD-00349,2026-06-07,Password reset,4,"verify identity, reset, confirm"
+HD-00400,2026-06-07,Password reset,8,"verify identity, reset, confirm"
+HD-00406,2026-06-07,New-hire account setup,64,"create account, add groups, mailbox, licenses, welcome email"
+HD-00408,2026-06-07,New-hire account setup,70,"create account, add groups, mailbox, licenses, welcome email"
+HD-00428,2026-06-07,VPN not connecting,2,expired certificate
+HD-00443,2026-06-07,VPN not connecting,14,MFA app
+HD-00461,2026-06-07,VPN not connecting,68,expired certificate
+HD-00589,2026-06-07,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-00593,2026-06-07,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-00596,2026-06-07,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-00631,2026-06-07,Leaver account disable,27,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00647,2026-06-07,Printer problem,34,replace toner
+HD-00650,2026-06-07,Printer problem,2,paper jam
+HD-00684,2026-06-07,Printer problem,14,driver
+HD-00017,2026-06-08,Password reset,5,"verify identity, reset, confirm"
+HD-00041,2026-06-08,Password reset,7,"verify identity, reset, confirm"
+HD-00125,2026-06-08,Password reset,7,"verify identity, reset, confirm"
+HD-00169,2026-06-08,Password reset,10,"verify identity, reset, confirm"
+HD-00173,2026-06-08,Password reset,6,"verify identity, reset, confirm"
+HD-00193,2026-06-08,Password reset,8,"verify identity, reset, confirm"
+HD-00263,2026-06-08,Password reset,6,"verify identity, reset, confirm"
+HD-00276,2026-06-08,Password reset,4,"verify identity, reset, confirm"
+HD-00305,2026-06-08,Password reset,4,"verify identity, reset, confirm"
+HD-00338,2026-06-08,Password reset,5,"verify identity, reset, confirm"
+HD-00402,2026-06-08,New-hire account setup,52,"create account, add groups, mailbox, licenses, welcome email"
+HD-00452,2026-06-08,VPN not connecting,43,escalate to network
+HD-00464,2026-06-08,VPN not connecting,2,escalate to network
+HD-00482,2026-06-08,VPN not connecting,29,reinstall client
+HD-00505,2026-06-08,VPN not connecting,41,ISP outage
+HD-00515,2026-06-08,VPN not connecting,81,ISP outage
+HD-00524,2026-06-08,VPN not connecting,9,escalate to network
+HD-00549,2026-06-08,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-00603,2026-06-08,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-00652,2026-06-08,Printer problem,20,replace toner
+HD-00690,2026-06-08,Printer problem,15,replace toner
+HD-00028,2026-06-09,Password reset,4,"verify identity, reset, confirm"
+HD-00136,2026-06-09,Password reset,6,"verify identity, reset, confirm"
+HD-00141,2026-06-09,Password reset,5,"verify identity, reset, confirm"
+HD-00148,2026-06-09,Password reset,7,"verify identity, reset, confirm"
+HD-00151,2026-06-09,Password reset,5,"verify identity, reset, confirm"
+HD-00167,2026-06-09,Password reset,8,"verify identity, reset, confirm"
+HD-00191,2026-06-09,Password reset,6,"verify identity, reset, confirm"
+HD-00208,2026-06-09,Password reset,3,"verify identity, reset, confirm"
+HD-00222,2026-06-09,Password reset,5,"verify identity, reset, confirm"
+HD-00284,2026-06-09,Password reset,6,"verify identity, reset, confirm"
+HD-00307,2026-06-09,Password reset,7,"verify identity, reset, confirm"
+HD-00309,2026-06-09,Password reset,7,"verify identity, reset, confirm"
+HD-00414,2026-06-09,New-hire account setup,74,"create account, add groups, mailbox, licenses, welcome email"
+HD-00456,2026-06-09,VPN not connecting,4,escalate to network
+HD-00458,2026-06-09,VPN not connecting,12,expired certificate
+HD-00503,2026-06-09,VPN not connecting,2,MFA app
+HD-00529,2026-06-09,VPN not connecting,39,escalate to network
+HD-00533,2026-06-09,VPN not connecting,2,expired certificate
+HD-00550,2026-06-09,Shared mailbox access,6,"check approval, add permission, confirm"
+HD-00564,2026-06-09,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00707,2026-06-09,Software install request,4,approved package
+HD-00714,2026-06-09,Software install request,18,approved package
+HD-00721,2026-06-09,Software install request,20,not allowed
+HD-00744,2026-06-09,Software install request,15,approved package
+HD-00745,2026-06-09,Software install request,24,not allowed
+HD-00754,2026-06-09,Software install request,41,approved package
+HD-00010,2026-06-10,Password reset,4,"verify identity, reset, confirm"
+HD-00031,2026-06-10,Password reset,5,"verify identity, reset, confirm"
+HD-00097,2026-06-10,Password reset,6,"verify identity, reset, confirm"
+HD-00205,2026-06-10,Password reset,2,"verify identity, reset, confirm"
+HD-00238,2026-06-10,Password reset,4,"verify identity, reset, confirm"
+HD-00312,2026-06-10,Password reset,9,"verify identity, reset, confirm"
+HD-00332,2026-06-10,Password reset,6,"verify identity, reset, confirm"
+HD-00359,2026-06-10,Password reset,8,"verify identity, reset, confirm"
+HD-00373,2026-06-10,Password reset,7,"verify identity, reset, confirm"
+HD-00419,2026-06-10,New-hire account setup,74,"create account, add groups, mailbox, licenses, welcome email"
+HD-00487,2026-06-10,VPN not connecting,47,home router
+HD-00569,2026-06-10,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00616,2026-06-10,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-00618,2026-06-10,Leaver account disable,32,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00661,2026-06-10,Printer problem,11,replace toner
+HD-00676,2026-06-10,Printer problem,8,paper jam
+HD-00679,2026-06-10,Printer problem,31,network
+HD-00685,2026-06-10,Printer problem,2,replace toner
+HD-00726,2026-06-10,Software install request,13,not allowed
+HD-00025,2026-06-11,Password reset,7,"verify identity, reset, confirm"
+HD-00108,2026-06-11,Password reset,5,"verify identity, reset, confirm"
+HD-00129,2026-06-11,Password reset,7,"verify identity, reset, confirm"
+HD-00171,2026-06-11,Password reset,7,"verify identity, reset, confirm"
+HD-00197,2026-06-11,Password reset,5,"verify identity, reset, confirm"
+HD-00246,2026-06-11,Password reset,6,"verify identity, reset, confirm"
+HD-00250,2026-06-11,Password reset,6,"verify identity, reset, confirm"
+HD-00295,2026-06-11,Password reset,8,"verify identity, reset, confirm"
+HD-00320,2026-06-11,Password reset,7,"verify identity, reset, confirm"
+HD-00375,2026-06-11,Password reset,5,"verify identity, reset, confirm"
+HD-00404,2026-06-11,New-hire account setup,86,"create account, add groups, mailbox, licenses, welcome email"
+HD-00454,2026-06-11,VPN not connecting,65,home router
+HD-00463,2026-06-11,VPN not connecting,19,MFA app
+HD-00488,2026-06-11,VPN not connecting,22,home router
+HD-00527,2026-06-11,VPN not connecting,2,MFA app
+HD-00614,2026-06-11,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-00622,2026-06-11,Leaver account disable,42,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00663,2026-06-11,Printer problem,6,replace toner
+HD-00669,2026-06-11,Printer problem,17,network
+HD-00670,2026-06-11,Printer problem,23,network
+HD-00677,2026-06-11,Printer problem,17,network
+HD-00692,2026-06-11,Printer problem,17,replace toner
+HD-00708,2026-06-11,Software install request,23,approved package
+HD-00728,2026-06-11,Software install request,15,needs license
+HD-00748,2026-06-11,Software install request,11,approved package
+HD-00033,2026-06-12,Password reset,6,"verify identity, reset, confirm"
+HD-00058,2026-06-12,Password reset,5,"verify identity, reset, confirm"
+HD-00074,2026-06-12,Password reset,5,"verify identity, reset, confirm"
+HD-00078,2026-06-12,Password reset,7,"verify identity, reset, confirm"
+HD-00223,2026-06-12,Password reset,7,"verify identity, reset, confirm"
+HD-00297,2026-06-12,Password reset,6,"verify identity, reset, confirm"
+HD-00304,2026-06-12,Password reset,6,"verify identity, reset, confirm"
+HD-00346,2026-06-12,Password reset,5,"verify identity, reset, confirm"
+HD-00350,2026-06-12,Password reset,6,"verify identity, reset, confirm"
+HD-00381,2026-06-12,Password reset,7,"verify identity, reset, confirm"
+HD-00393,2026-06-12,Password reset,6,"verify identity, reset, confirm"
+HD-00394,2026-06-12,Password reset,7,"verify identity, reset, confirm"
+HD-00417,2026-06-12,New-hire account setup,68,"create account, add groups, mailbox, licenses, welcome email"
+HD-00426,2026-06-12,VPN not connecting,4,home router
+HD-00473,2026-06-12,VPN not connecting,46,expired certificate
+HD-00518,2026-06-12,VPN not connecting,3,ISP outage
+HD-00574,2026-06-12,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-00577,2026-06-12,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00580,2026-06-12,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-00592,2026-06-12,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-00607,2026-06-12,Shared mailbox access,2,"check approval, add permission, confirm"
+HD-00635,2026-06-12,Printer problem,23,queue stuck
+HD-00682,2026-06-12,Printer problem,2,network
+HD-00696,2026-06-12,Printer problem,5,replace toner
+HD-00699,2026-06-12,Printer problem,27,replace toner
+HD-00701,2026-06-12,Software install request,31,needs license
+HD-00717,2026-06-12,Software install request,27,approved package
+HD-00719,2026-06-12,Software install request,23,approved package
+HD-00753,2026-06-12,Software install request,28,needs license
+HD-00036,2026-06-13,Password reset,4,"verify identity, reset, confirm"
+HD-00038,2026-06-13,Password reset,3,"verify identity, reset, confirm"
+HD-00049,2026-06-13,Password reset,4,"verify identity, reset, confirm"
+HD-00050,2026-06-13,Password reset,8,"verify identity, reset, confirm"
+HD-00126,2026-06-13,Password reset,7,"verify identity, reset, confirm"
+HD-00132,2026-06-13,Password reset,5,"verify identity, reset, confirm"
+HD-00137,2026-06-13,Password reset,3,"verify identity, reset, confirm"
+HD-00160,2026-06-13,Password reset,10,"verify identity, reset, confirm"
+HD-00176,2026-06-13,Password reset,7,"verify identity, reset, confirm"
+HD-00214,2026-06-13,Password reset,6,"verify identity, reset, confirm"
+HD-00216,2026-06-13,Password reset,6,"verify identity, reset, confirm"
+HD-00217,2026-06-13,Password reset,7,"verify identity, reset, confirm"
+HD-00237,2026-06-13,Password reset,7,"verify identity, reset, confirm"
+HD-00249,2026-06-13,Password reset,5,"verify identity, reset, confirm"
+HD-00268,2026-06-13,Password reset,6,"verify identity, reset, confirm"
+HD-00299,2026-06-13,Password reset,9,"verify identity, reset, confirm"
+HD-00322,2026-06-13,Password reset,6,"verify identity, reset, confirm"
+HD-00337,2026-06-13,Password reset,5,"verify identity, reset, confirm"
+HD-00364,2026-06-13,Password reset,6,"verify identity, reset, confirm"
+HD-00387,2026-06-13,Password reset,7,"verify identity, reset, confirm"
+HD-00409,2026-06-13,New-hire account setup,85,"create account, add groups, mailbox, licenses, welcome email"
+HD-00433,2026-06-13,VPN not connecting,52,home router
+HD-00470,2026-06-13,VPN not connecting,20,expired certificate
+HD-00481,2026-06-13,VPN not connecting,2,reinstall client
+HD-00531,2026-06-13,VPN not connecting,54,expired certificate
+HD-00562,2026-06-13,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-00565,2026-06-13,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00626,2026-06-13,Leaver account disable,38,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00674,2026-06-13,Printer problem,31,replace toner
+HD-00755,2026-06-13,Software install request,21,needs license
+HD-00023,2026-06-14,Password reset,5,"verify identity, reset, confirm"
+HD-00085,2026-06-14,Password reset,5,"verify identity, reset, confirm"
+HD-00095,2026-06-14,Password reset,6,"verify identity, reset, confirm"
+HD-00121,2026-06-14,Password reset,7,"verify identity, reset, confirm"
+HD-00227,2026-06-14,Password reset,6,"verify identity, reset, confirm"
+HD-00236,2026-06-14,Password reset,5,"verify identity, reset, confirm"
+HD-00243,2026-06-14,Password reset,3,"verify identity, reset, confirm"
+HD-00254,2026-06-14,Password reset,9,"verify identity, reset, confirm"
+HD-00256,2026-06-14,Password reset,5,"verify identity, reset, confirm"
+HD-00289,2026-06-14,Password reset,7,"verify identity, reset, confirm"
+HD-00327,2026-06-14,Password reset,7,"verify identity, reset, confirm"
+HD-00329,2026-06-14,Password reset,6,"verify identity, reset, confirm"
+HD-00360,2026-06-14,Password reset,7,"verify identity, reset, confirm"
+HD-00361,2026-06-14,Password reset,6,"verify identity, reset, confirm"
+HD-00365,2026-06-14,Password reset,5,"verify identity, reset, confirm"
+HD-00366,2026-06-14,Password reset,6,"verify identity, reset, confirm"
+HD-00422,2026-06-14,New-hire account setup,71,"create account, add groups, mailbox, licenses, welcome email"
+HD-00468,2026-06-14,VPN not connecting,41,home router
+HD-00511,2026-06-14,VPN not connecting,54,escalate to network
+HD-00561,2026-06-14,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00579,2026-06-14,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-00705,2026-06-14,Software install request,18,approved package
+HD-00016,2026-06-15,Password reset,5,"verify identity, reset, confirm"
+HD-00048,2026-06-15,Password reset,8,"verify identity, reset, confirm"
+HD-00060,2026-06-15,Password reset,5,"verify identity, reset, confirm"
+HD-00087,2026-06-15,Password reset,2,"verify identity, reset, confirm"
+HD-00113,2026-06-15,Password reset,6,"verify identity, reset, confirm"
+HD-00116,2026-06-15,Password reset,3,"verify identity, reset, confirm"
+HD-00131,2026-06-15,Password reset,7,"verify identity, reset, confirm"
+HD-00203,2026-06-15,Password reset,6,"verify identity, reset, confirm"
+HD-00204,2026-06-15,Password reset,7,"verify identity, reset, confirm"
+HD-00242,2026-06-15,Password reset,10,"verify identity, reset, confirm"
+HD-00259,2026-06-15,Password reset,8,"verify identity, reset, confirm"
+HD-00270,2026-06-15,Password reset,6,"verify identity, reset, confirm"
+HD-00283,2026-06-15,Password reset,9,"verify identity, reset, confirm"
+HD-00367,2026-06-15,Password reset,6,"verify identity, reset, confirm"
+HD-00388,2026-06-15,Password reset,5,"verify identity, reset, confirm"
+HD-00390,2026-06-15,Password reset,6,"verify identity, reset, confirm"
+HD-00451,2026-06-15,VPN not connecting,21,expired certificate
+HD-00536,2026-06-15,VPN not connecting,48,ISP outage
+HD-00547,2026-06-15,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-00571,2026-06-15,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00575,2026-06-15,Shared mailbox access,16,"check approval, add permission, confirm"
+HD-00605,2026-06-15,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-00643,2026-06-15,Printer problem,37,network
+HD-00657,2026-06-15,Printer problem,4,paper jam
+HD-00688,2026-06-15,Printer problem,41,network
+HD-00706,2026-06-15,Software install request,23,approved package
+HD-00732,2026-06-15,Software install request,20,approved package
+HD-00738,2026-06-15,Software install request,29,approved package
+HD-00075,2026-06-16,Password reset,2,"verify identity, reset, confirm"
+HD-00081,2026-06-16,Password reset,6,"verify identity, reset, confirm"
+HD-00188,2026-06-16,Password reset,6,"verify identity, reset, confirm"
+HD-00194,2026-06-16,Password reset,6,"verify identity, reset, confirm"
+HD-00234,2026-06-16,Password reset,9,"verify identity, reset, confirm"
+HD-00271,2026-06-16,Password reset,7,"verify identity, reset, confirm"
+HD-00277,2026-06-16,Password reset,3,"verify identity, reset, confirm"
+HD-00324,2026-06-16,Password reset,5,"verify identity, reset, confirm"
+HD-00437,2026-06-16,VPN not connecting,44,expired certificate
+HD-00466,2026-06-16,VPN not connecting,2,reinstall client
+HD-00485,2026-06-16,VPN not connecting,2,reinstall client
+HD-00495,2026-06-16,VPN not connecting,41,escalate to network
+HD-00502,2026-06-16,VPN not connecting,2,MFA app
+HD-00507,2026-06-16,VPN not connecting,46,escalate to network
+HD-00551,2026-06-16,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-00573,2026-06-16,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-00600,2026-06-16,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-00640,2026-06-16,Printer problem,2,network
+HD-00645,2026-06-16,Printer problem,20,paper jam
+HD-00664,2026-06-16,Printer problem,32,driver
+HD-00667,2026-06-16,Printer problem,2,queue stuck
+HD-00704,2026-06-16,Software install request,16,needs license
+HD-00711,2026-06-16,Software install request,15,approved package
+HD-00729,2026-06-16,Software install request,27,needs license
+HD-00739,2026-06-16,Software install request,20,approved package
+HD-00747,2026-06-16,Software install request,37,approved package
+HD-00019,2026-06-17,Password reset,5,"verify identity, reset, confirm"
+HD-00063,2026-06-17,Password reset,9,"verify identity, reset, confirm"
+HD-00068,2026-06-17,Password reset,5,"verify identity, reset, confirm"
+HD-00073,2026-06-17,Password reset,8,"verify identity, reset, confirm"
+HD-00103,2026-06-17,Password reset,5,"verify identity, reset, confirm"
+HD-00112,2026-06-17,Password reset,6,"verify identity, reset, confirm"
+HD-00128,2026-06-17,Password reset,5,"verify identity, reset, confirm"
+HD-00150,2026-06-17,Password reset,6,"verify identity, reset, confirm"
+HD-00154,2026-06-17,Password reset,3,"verify identity, reset, confirm"
+HD-00157,2026-06-17,Password reset,6,"verify identity, reset, confirm"
+HD-00265,2026-06-17,Password reset,2,"verify identity, reset, confirm"
+HD-00267,2026-06-17,Password reset,5,"verify identity, reset, confirm"
+HD-00321,2026-06-17,Password reset,5,"verify identity, reset, confirm"
+HD-00492,2026-06-17,VPN not connecting,8,escalate to network
+HD-00514,2026-06-17,VPN not connecting,56,escalate to network
+HD-00528,2026-06-17,VPN not connecting,17,expired certificate
+HD-00538,2026-06-17,VPN not connecting,44,reinstall client
+HD-00552,2026-06-17,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-00557,2026-06-17,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-00560,2026-06-17,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00587,2026-06-17,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-00619,2026-06-17,Leaver account disable,45,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00641,2026-06-17,Printer problem,25,replace toner
+HD-00693,2026-06-17,Printer problem,10,driver
+HD-00702,2026-06-17,Software install request,18,approved package
+HD-00716,2026-06-17,Software install request,13,approved package
+HD-00749,2026-06-17,Software install request,24,approved package
+HD-00011,2026-06-18,Password reset,7,"verify identity, reset, confirm"
+HD-00046,2026-06-18,Password reset,5,"verify identity, reset, confirm"
+HD-00069,2026-06-18,Password reset,7,"verify identity, reset, confirm"
+HD-00107,2026-06-18,Password reset,8,"verify identity, reset, confirm"
+HD-00138,2026-06-18,Password reset,8,"verify identity, reset, confirm"
+HD-00241,2026-06-18,Password reset,9,"verify identity, reset, confirm"
+HD-00244,2026-06-18,Password reset,6,"verify identity, reset, confirm"
+HD-00245,2026-06-18,Password reset,7,"verify identity, reset, confirm"
+HD-00272,2026-06-18,Password reset,6,"verify identity, reset, confirm"
+HD-00385,2026-06-18,Password reset,5,"verify identity, reset, confirm"
+HD-00442,2026-06-18,VPN not connecting,18,ISP outage
+HD-00508,2026-06-18,VPN not connecting,33,home router
+HD-00558,2026-06-18,Shared mailbox access,16,"check approval, add permission, confirm"
+HD-00599,2026-06-18,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-00601,2026-06-18,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-00625,2026-06-18,Leaver account disable,38,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00636,2026-06-18,Printer problem,12,queue stuck
+HD-00751,2026-06-18,Software install request,13,needs license
+HD-00008,2026-06-19,Password reset,6,"verify identity, reset, confirm"
+HD-00014,2026-06-19,Password reset,7,"verify identity, reset, confirm"
+HD-00054,2026-06-19,Password reset,6,"verify identity, reset, confirm"
+HD-00175,2026-06-19,Password reset,7,"verify identity, reset, confirm"
+HD-00257,2026-06-19,Password reset,3,"verify identity, reset, confirm"
+HD-00416,2026-06-19,New-hire account setup,61,"create account, add groups, mailbox, licenses, welcome email"
+HD-00427,2026-06-19,VPN not connecting,21,expired certificate
+HD-00436,2026-06-19,VPN not connecting,2,escalate to network
+HD-00497,2026-06-19,VPN not connecting,22,home router
+HD-00522,2026-06-19,VPN not connecting,28,escalate to network
+HD-00591,2026-06-19,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-00623,2026-06-19,Leaver account disable,50,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00639,2026-06-19,Printer problem,2,paper jam
+HD-00642,2026-06-19,Printer problem,20,replace toner
+HD-00644,2026-06-19,Printer problem,27,driver
+HD-00673,2026-06-19,Printer problem,2,replace toner
+HD-00691,2026-06-19,Printer problem,7,network
+HD-00026,2026-06-20,Password reset,3,"verify identity, reset, confirm"
+HD-00034,2026-06-20,Password reset,6,"verify identity, reset, confirm"
+HD-00055,2026-06-20,Password reset,7,"verify identity, reset, confirm"
+HD-00091,2026-06-20,Password reset,5,"verify identity, reset, confirm"
+HD-00114,2026-06-20,Password reset,8,"verify identity, reset, confirm"
+HD-00146,2026-06-20,Password reset,7,"verify identity, reset, confirm"
+HD-00165,2026-06-20,Password reset,3,"verify identity, reset, confirm"
+HD-00196,2026-06-20,Password reset,5,"verify identity, reset, confirm"
+HD-00285,2026-06-20,Password reset,5,"verify identity, reset, confirm"
+HD-00287,2026-06-20,Password reset,8,"verify identity, reset, confirm"
+HD-00310,2026-06-20,Password reset,8,"verify identity, reset, confirm"
+HD-00319,2026-06-20,Password reset,5,"verify identity, reset, confirm"
+HD-00330,2026-06-20,Password reset,7,"verify identity, reset, confirm"
+HD-00376,2026-06-20,Password reset,7,"verify identity, reset, confirm"
+HD-00378,2026-06-20,Password reset,4,"verify identity, reset, confirm"
+HD-00389,2026-06-20,Password reset,6,"verify identity, reset, confirm"
+HD-00399,2026-06-20,Password reset,6,"verify identity, reset, confirm"
+HD-00407,2026-06-20,New-hire account setup,59,"create account, add groups, mailbox, licenses, welcome email"
+HD-00435,2026-06-20,VPN not connecting,40,escalate to network
+HD-00444,2026-06-20,VPN not connecting,6,ISP outage
+HD-00540,2026-06-20,VPN not connecting,26,expired certificate
+HD-00582,2026-06-20,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-00590,2026-06-20,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-00594,2026-06-20,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-00628,2026-06-20,Leaver account disable,38,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00629,2026-06-20,Leaver account disable,35,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00662,2026-06-20,Printer problem,36,paper jam
+HD-00675,2026-06-20,Printer problem,19,replace toner
+HD-00001,2026-06-21,Password reset,7,"verify identity, reset, confirm"
+HD-00007,2026-06-21,Password reset,5,"verify identity, reset, confirm"
+HD-00030,2026-06-21,Password reset,4,"verify identity, reset, confirm"
+HD-00057,2026-06-21,Password reset,5,"verify identity, reset, confirm"
+HD-00070,2026-06-21,Password reset,6,"verify identity, reset, confirm"
+HD-00142,2026-06-21,Password reset,7,"verify identity, reset, confirm"
+HD-00149,2026-06-21,Password reset,6,"verify identity, reset, confirm"
+HD-00162,2026-06-21,Password reset,6,"verify identity, reset, confirm"
+HD-00187,2026-06-21,Password reset,6,"verify identity, reset, confirm"
+HD-00198,2026-06-21,Password reset,6,"verify identity, reset, confirm"
+HD-00226,2026-06-21,Password reset,7,"verify identity, reset, confirm"
+HD-00233,2026-06-21,Password reset,5,"verify identity, reset, confirm"
+HD-00253,2026-06-21,Password reset,7,"verify identity, reset, confirm"
+HD-00264,2026-06-21,Password reset,5,"verify identity, reset, confirm"
+HD-00293,2026-06-21,Password reset,5,"verify identity, reset, confirm"
+HD-00323,2026-06-21,Password reset,5,"verify identity, reset, confirm"
+HD-00339,2026-06-21,Password reset,6,"verify identity, reset, confirm"
+HD-00357,2026-06-21,Password reset,4,"verify identity, reset, confirm"
+HD-00358,2026-06-21,Password reset,7,"verify identity, reset, confirm"
+HD-00363,2026-06-21,Password reset,2,"verify identity, reset, confirm"
+HD-00377,2026-06-21,Password reset,5,"verify identity, reset, confirm"
+HD-00386,2026-06-21,Password reset,4,"verify identity, reset, confirm"
+HD-00398,2026-06-21,Password reset,7,"verify identity, reset, confirm"
+HD-00412,2026-06-21,New-hire account setup,61,"create account, add groups, mailbox, licenses, welcome email"
+HD-00432,2026-06-21,VPN not connecting,46,home router
+HD-00475,2026-06-21,VPN not connecting,27,escalate to network
+HD-00517,2026-06-21,VPN not connecting,19,reinstall client
+HD-00546,2026-06-21,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-00567,2026-06-21,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-00581,2026-06-21,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-00609,2026-06-21,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00630,2026-06-21,Leaver account disable,32,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00646,2026-06-21,Printer problem,2,replace toner
+HD-00666,2026-06-21,Printer problem,17,replace toner
+HD-00737,2026-06-21,Software install request,17,approved package
+HD-00740,2026-06-21,Software install request,16,not allowed
+HD-00750,2026-06-21,Software install request,32,approved package
+HD-00024,2026-06-22,Password reset,8,"verify identity, reset, confirm"
+HD-00092,2026-06-22,Password reset,7,"verify identity, reset, confirm"
+HD-00101,2026-06-22,Password reset,5,"verify identity, reset, confirm"
+HD-00155,2026-06-22,Password reset,7,"verify identity, reset, confirm"
+HD-00156,2026-06-22,Password reset,3,"verify identity, reset, confirm"
+HD-00164,2026-06-22,Password reset,8,"verify identity, reset, confirm"
+HD-00178,2026-06-22,Password reset,8,"verify identity, reset, confirm"
+HD-00190,2026-06-22,Password reset,4,"verify identity, reset, confirm"
+HD-00202,2026-06-22,Password reset,4,"verify identity, reset, confirm"
+HD-00215,2026-06-22,Password reset,6,"verify identity, reset, confirm"
+HD-00384,2026-06-22,Password reset,6,"verify identity, reset, confirm"
+HD-00465,2026-06-22,VPN not connecting,56,MFA app
+HD-00519,2026-06-22,VPN not connecting,13,MFA app
+HD-00544,2026-06-22,VPN not connecting,18,escalate to network
+HD-00578,2026-06-22,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-00583,2026-06-22,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-00588,2026-06-22,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-00595,2026-06-22,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-00598,2026-06-22,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-00610,2026-06-22,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00632,2026-06-22,Leaver account disable,31,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00649,2026-06-22,Printer problem,2,paper jam
+HD-00725,2026-06-22,Software install request,22,not allowed
+HD-00018,2026-06-23,Password reset,6,"verify identity, reset, confirm"
+HD-00040,2026-06-23,Password reset,5,"verify identity, reset, confirm"
+HD-00047,2026-06-23,Password reset,7,"verify identity, reset, confirm"
+HD-00065,2026-06-23,Password reset,5,"verify identity, reset, confirm"
+HD-00067,2026-06-23,Password reset,5,"verify identity, reset, confirm"
+HD-00115,2026-06-23,Password reset,6,"verify identity, reset, confirm"
+HD-00117,2026-06-23,Password reset,6,"verify identity, reset, confirm"
+HD-00123,2026-06-23,Password reset,4,"verify identity, reset, confirm"
+HD-00158,2026-06-23,Password reset,6,"verify identity, reset, confirm"
+HD-00166,2026-06-23,Password reset,6,"verify identity, reset, confirm"
+HD-00201,2026-06-23,Password reset,6,"verify identity, reset, confirm"
+HD-00266,2026-06-23,Password reset,6,"verify identity, reset, confirm"
+HD-00278,2026-06-23,Password reset,5,"verify identity, reset, confirm"
+HD-00290,2026-06-23,Password reset,7,"verify identity, reset, confirm"
+HD-00302,2026-06-23,Password reset,5,"verify identity, reset, confirm"
+HD-00328,2026-06-23,Password reset,7,"verify identity, reset, confirm"
+HD-00455,2026-06-23,VPN not connecting,2,reinstall client
+HD-00474,2026-06-23,VPN not connecting,32,escalate to network
+HD-00537,2026-06-23,VPN not connecting,31,expired certificate
+HD-00542,2026-06-23,VPN not connecting,2,ISP outage
+HD-00545,2026-06-23,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-00559,2026-06-23,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-00597,2026-06-23,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00602,2026-06-23,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-00656,2026-06-23,Printer problem,6,replace toner
+HD-00658,2026-06-23,Printer problem,2,paper jam
+HD-00686,2026-06-23,Printer problem,5,driver
+HD-00713,2026-06-23,Software install request,16,approved package
+HD-00722,2026-06-23,Software install request,20,needs license
+HD-00742,2026-06-23,Software install request,3,needs license
+HD-00029,2026-06-24,Password reset,6,"verify identity, reset, confirm"
+HD-00062,2026-06-24,Password reset,6,"verify identity, reset, confirm"
+HD-00088,2026-06-24,Password reset,8,"verify identity, reset, confirm"
+HD-00130,2026-06-24,Password reset,5,"verify identity, reset, confirm"
+HD-00180,2026-06-24,Password reset,7,"verify identity, reset, confirm"
+HD-00182,2026-06-24,Password reset,5,"verify identity, reset, confirm"
+HD-00189,2026-06-24,Password reset,8,"verify identity, reset, confirm"
+HD-00231,2026-06-24,Password reset,4,"verify identity, reset, confirm"
+HD-00248,2026-06-24,Password reset,7,"verify identity, reset, confirm"
+HD-00291,2026-06-24,Password reset,7,"verify identity, reset, confirm"
+HD-00308,2026-06-24,Password reset,8,"verify identity, reset, confirm"
+HD-00333,2026-06-24,Password reset,7,"verify identity, reset, confirm"
+HD-00370,2026-06-24,Password reset,5,"verify identity, reset, confirm"
+HD-00415,2026-06-24,New-hire account setup,73,"create account, add groups, mailbox, licenses, welcome email"
+HD-00420,2026-06-24,New-hire account setup,62,"create account, add groups, mailbox, licenses, welcome email"
+HD-00421,2026-06-24,New-hire account setup,77,"create account, add groups, mailbox, licenses, welcome email"
+HD-00450,2026-06-24,VPN not connecting,34,escalate to network
+HD-00462,2026-06-24,VPN not connecting,38,ISP outage
+HD-00520,2026-06-24,VPN not connecting,15,escalate to network
+HD-00563,2026-06-24,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-00653,2026-06-24,Printer problem,17,queue stuck
+HD-00655,2026-06-24,Printer problem,19,network
+HD-00671,2026-06-24,Printer problem,44,network
+HD-00718,2026-06-24,Software install request,21,needs license
+HD-00015,2026-06-25,Password reset,6,"verify identity, reset, confirm"
+HD-00066,2026-06-25,Password reset,2,"verify identity, reset, confirm"
+HD-00098,2026-06-25,Password reset,5,"verify identity, reset, confirm"
+HD-00105,2026-06-25,Password reset,6,"verify identity, reset, confirm"
+HD-00179,2026-06-25,Password reset,4,"verify identity, reset, confirm"
+HD-00195,2026-06-25,Password reset,6,"verify identity, reset, confirm"
+HD-00224,2026-06-25,Password reset,6,"verify identity, reset, confirm"
+HD-00300,2026-06-25,Password reset,7,"verify identity, reset, confirm"
+HD-00331,2026-06-25,Password reset,5,"verify identity, reset, confirm"
+HD-00347,2026-06-25,Password reset,6,"verify identity, reset, confirm"
+HD-00478,2026-06-25,VPN not connecting,2,MFA app
+HD-00491,2026-06-25,VPN not connecting,5,MFA app
+HD-00499,2026-06-25,VPN not connecting,36,reinstall client
+HD-00521,2026-06-25,VPN not connecting,48,home router
+HD-00576,2026-06-25,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00612,2026-06-25,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00654,2026-06-25,Printer problem,2,driver
+HD-00697,2026-06-25,Printer problem,10,paper jam
+HD-00071,2026-06-26,Password reset,9,"verify identity, reset, confirm"
+HD-00077,2026-06-26,Password reset,2,"verify identity, reset, confirm"
+HD-00082,2026-06-26,Password reset,4,"verify identity, reset, confirm"
+HD-00084,2026-06-26,Password reset,6,"verify identity, reset, confirm"
+HD-00094,2026-06-26,Password reset,8,"verify identity, reset, confirm"
+HD-00109,2026-06-26,Password reset,4,"verify identity, reset, confirm"
+HD-00152,2026-06-26,Password reset,7,"verify identity, reset, confirm"
+HD-00230,2026-06-26,Password reset,6,"verify identity, reset, confirm"
+HD-00260,2026-06-26,Password reset,7,"verify identity, reset, confirm"
+HD-00280,2026-06-26,Password reset,5,"verify identity, reset, confirm"
+HD-00315,2026-06-26,Password reset,7,"verify identity, reset, confirm"
+HD-00318,2026-06-26,Password reset,7,"verify identity, reset, confirm"
+HD-00392,2026-06-26,Password reset,5,"verify identity, reset, confirm"
+HD-00401,2026-06-26,Password reset,8,"verify identity, reset, confirm"
+HD-00448,2026-06-26,VPN not connecting,2,ISP outage
+HD-00457,2026-06-26,VPN not connecting,2,MFA app
+HD-00469,2026-06-26,VPN not connecting,22,expired certificate
+HD-00501,2026-06-26,VPN not connecting,34,expired certificate
+HD-00570,2026-06-26,Shared mailbox access,4,"check approval, add permission, confirm"
+HD-00572,2026-06-26,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-00586,2026-06-26,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-00611,2026-06-26,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-00621,2026-06-26,Leaver account disable,37,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00624,2026-06-26,Leaver account disable,46,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00668,2026-06-26,Printer problem,34,network
+HD-00695,2026-06-26,Printer problem,14,network
+HD-00700,2026-06-26,Printer problem,8,paper jam
+HD-00027,2026-06-27,Password reset,6,"verify identity, reset, confirm"
+HD-00044,2026-06-27,Password reset,5,"verify identity, reset, confirm"
+HD-00072,2026-06-27,Password reset,4,"verify identity, reset, confirm"
+HD-00096,2026-06-27,Password reset,6,"verify identity, reset, confirm"
+HD-00099,2026-06-27,Password reset,5,"verify identity, reset, confirm"
+HD-00102,2026-06-27,Password reset,8,"verify identity, reset, confirm"
+HD-00159,2026-06-27,Password reset,7,"verify identity, reset, confirm"
+HD-00183,2026-06-27,Password reset,4,"verify identity, reset, confirm"
+HD-00186,2026-06-27,Password reset,6,"verify identity, reset, confirm"
+HD-00207,2026-06-27,Password reset,6,"verify identity, reset, confirm"
+HD-00219,2026-06-27,Password reset,6,"verify identity, reset, confirm"
+HD-00261,2026-06-27,Password reset,7,"verify identity, reset, confirm"
+HD-00341,2026-06-27,Password reset,7,"verify identity, reset, confirm"
+HD-00352,2026-06-27,Password reset,7,"verify identity, reset, confirm"
+HD-00374,2026-06-27,Password reset,10,"verify identity, reset, confirm"
+HD-00391,2026-06-27,Password reset,9,"verify identity, reset, confirm"
+HD-00403,2026-06-27,New-hire account setup,58,"create account, add groups, mailbox, licenses, welcome email"
+HD-00445,2026-06-27,VPN not connecting,2,MFA app
+HD-00525,2026-06-27,VPN not connecting,25,MFA app
+HD-00554,2026-06-27,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-00606,2026-06-27,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-00627,2026-06-27,Leaver account disable,39,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00672,2026-06-27,Printer problem,14,queue stuck
+HD-00746,2026-06-27,Software install request,16,needs license
+HD-00752,2026-06-27,Software install request,19,approved package
+HD-00039,2026-06-28,Password reset,5,"verify identity, reset, confirm"
+HD-00059,2026-06-28,Password reset,5,"verify identity, reset, confirm"
+HD-00104,2026-06-28,Password reset,5,"verify identity, reset, confirm"
+HD-00144,2026-06-28,Password reset,6,"verify identity, reset, confirm"
+HD-00192,2026-06-28,Password reset,6,"verify identity, reset, confirm"
+HD-00413,2026-06-28,New-hire account setup,56,"create account, add groups, mailbox, licenses, welcome email"
+HD-00449,2026-06-28,VPN not connecting,30,ISP outage
+HD-00467,2026-06-28,VPN not connecting,31,reinstall client
+HD-00477,2026-06-28,VPN not connecting,2,MFA app
+HD-00483,2026-06-28,VPN not connecting,36,escalate to network
+HD-00543,2026-06-28,VPN not connecting,10,expired certificate
+HD-00584,2026-06-28,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-00615,2026-06-28,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-00620,2026-06-28,Leaver account disable,16,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00634,2026-06-28,Leaver account disable,51,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00637,2026-06-28,Printer problem,13,queue stuck
+HD-00681,2026-06-28,Printer problem,23,replace toner
+HD-00703,2026-06-28,Software install request,19,not allowed
+HD-00712,2026-06-28,Software install request,14,approved package
+HD-00743,2026-06-28,Software install request,27,approved package
+HD-00020,2026-06-29,Password reset,5,"verify identity, reset, confirm"
+HD-00032,2026-06-29,Password reset,6,"verify identity, reset, confirm"
+HD-00110,2026-06-29,Password reset,5,"verify identity, reset, confirm"
+HD-00134,2026-06-29,Password reset,7,"verify identity, reset, confirm"
+HD-00135,2026-06-29,Password reset,7,"verify identity, reset, confirm"
+HD-00170,2026-06-29,Password reset,5,"verify identity, reset, confirm"
+HD-00212,2026-06-29,Password reset,7,"verify identity, reset, confirm"
+HD-00213,2026-06-29,Password reset,7,"verify identity, reset, confirm"
+HD-00221,2026-06-29,Password reset,6,"verify identity, reset, confirm"
+HD-00229,2026-06-29,Password reset,3,"verify identity, reset, confirm"
+HD-00247,2026-06-29,Password reset,7,"verify identity, reset, confirm"
+HD-00286,2026-06-29,Password reset,6,"verify identity, reset, confirm"
+HD-00298,2026-06-29,Password reset,9,"verify identity, reset, confirm"
+HD-00325,2026-06-29,Password reset,6,"verify identity, reset, confirm"
+HD-00336,2026-06-29,Password reset,7,"verify identity, reset, confirm"
+HD-00405,2026-06-29,New-hire account setup,73,"create account, add groups, mailbox, licenses, welcome email"
+HD-00410,2026-06-29,New-hire account setup,94,"create account, add groups, mailbox, licenses, welcome email"
+HD-00423,2026-06-29,New-hire account setup,83,"create account, add groups, mailbox, licenses, welcome email"
+HD-00479,2026-06-29,VPN not connecting,57,escalate to network
+HD-00513,2026-06-29,VPN not connecting,39,MFA app
+HD-00523,2026-06-29,VPN not connecting,46,escalate to network
+HD-00535,2026-06-29,VPN not connecting,18,ISP outage
+HD-00548,2026-06-29,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-00553,2026-06-29,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-00720,2026-06-29,Software install request,19,approved package
+HD-00731,2026-06-29,Software install request,27,approved package
+HD-00003,2026-06-30,Password reset,5,"verify identity, reset, confirm"
+HD-00083,2026-06-30,Password reset,4,"verify identity, reset, confirm"
+HD-00118,2026-06-30,Password reset,3,"verify identity, reset, confirm"
+HD-00145,2026-06-30,Password reset,6,"verify identity, reset, confirm"
+HD-00206,2026-06-30,Password reset,5,"verify identity, reset, confirm"
+HD-00288,2026-06-30,Password reset,5,"verify identity, reset, confirm"
+HD-00311,2026-06-30,Password reset,7,"verify identity, reset, confirm"
+HD-00316,2026-06-30,Password reset,4,"verify identity, reset, confirm"
+HD-00342,2026-06-30,Password reset,4,"verify identity, reset, confirm"
+HD-00345,2026-06-30,Password reset,4,"verify identity, reset, confirm"
+HD-00372,2026-06-30,Password reset,7,"verify identity, reset, confirm"
+HD-00430,2026-06-30,VPN not connecting,37,ISP outage
+HD-00489,2026-06-30,VPN not connecting,28,home router
+HD-00510,2026-06-30,VPN not connecting,2,reinstall client
+HD-00541,2026-06-30,VPN not connecting,24,ISP outage
+HD-00555,2026-06-30,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-00566,2026-06-30,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-00678,2026-06-30,Printer problem,33,paper jam
+HD-00687,2026-06-30,Printer problem,17,replace toner
+HD-00698,2026-06-30,Printer problem,17,replace toner
+HD-00715,2026-06-30,Software install request,27,not allowed
+HD-00784,2026-07-01,Password reset,6,"verify identity, reset, confirm"
+HD-00831,2026-07-01,Password reset,6,"verify identity, reset, confirm"
+HD-00833,2026-07-01,Password reset,7,"verify identity, reset, confirm"
+HD-00855,2026-07-01,Password reset,7,"verify identity, reset, confirm"
+HD-00862,2026-07-01,Password reset,8,"verify identity, reset, confirm"
+HD-00868,2026-07-01,Password reset,7,"verify identity, reset, confirm"
+HD-00891,2026-07-01,Password reset,7,"verify identity, reset, confirm"
+HD-00911,2026-07-01,Password reset,6,"verify identity, reset, confirm"
+HD-00949,2026-07-01,Password reset,5,"verify identity, reset, confirm"
+HD-00981,2026-07-01,Password reset,4,"verify identity, reset, confirm"
+HD-00989,2026-07-01,Password reset,5,"verify identity, reset, confirm"
+HD-01075,2026-07-01,Password reset,6,"verify identity, reset, confirm"
+HD-01125,2026-07-01,Password reset,7,"verify identity, reset, confirm"
+HD-01134,2026-07-01,Password reset,8,"verify identity, reset, confirm"
+HD-01164,2026-07-01,New-hire account setup,70,"create account, add groups, mailbox, licenses, welcome email"
+HD-01188,2026-07-01,VPN not connecting,65,reinstall client
+HD-01205,2026-07-01,VPN not connecting,23,ISP outage
+HD-01213,2026-07-01,VPN not connecting,28,home router
+HD-01254,2026-07-01,VPN not connecting,20,MFA app
+HD-01368,2026-07-01,Leaver account disable,31,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01372,2026-07-01,Leaver account disable,33,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01381,2026-07-01,Leaver account disable,30,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01446,2026-07-01,Printer problem,46,driver
+HD-00793,2026-07-02,Password reset,6,"verify identity, reset, confirm"
+HD-00814,2026-07-02,Password reset,5,"verify identity, reset, confirm"
+HD-00818,2026-07-02,Password reset,6,"verify identity, reset, confirm"
+HD-00820,2026-07-02,Password reset,8,"verify identity, reset, confirm"
+HD-00881,2026-07-02,Password reset,5,"verify identity, reset, confirm"
+HD-00896,2026-07-02,Password reset,5,"verify identity, reset, confirm"
+HD-00965,2026-07-02,Password reset,6,"verify identity, reset, confirm"
+HD-00976,2026-07-02,Password reset,5,"verify identity, reset, confirm"
+HD-00995,2026-07-02,Password reset,11,"verify identity, reset, confirm"
+HD-01011,2026-07-02,Password reset,8,"verify identity, reset, confirm"
+HD-01053,2026-07-02,Password reset,6,"verify identity, reset, confirm"
+HD-01063,2026-07-02,Password reset,7,"verify identity, reset, confirm"
+HD-01130,2026-07-02,Password reset,4,"verify identity, reset, confirm"
+HD-01162,2026-07-02,New-hire account setup,72,"create account, add groups, mailbox, licenses, welcome email"
+HD-01218,2026-07-02,VPN not connecting,2,ISP outage
+HD-01264,2026-07-02,VPN not connecting,32,escalate to network
+HD-01301,2026-07-02,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01308,2026-07-02,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01314,2026-07-02,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-01344,2026-07-02,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01353,2026-07-02,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-01369,2026-07-02,Leaver account disable,24,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01382,2026-07-02,Leaver account disable,55,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01388,2026-07-02,Printer problem,2,paper jam
+HD-01441,2026-07-02,Printer problem,5,paper jam
+HD-01473,2026-07-02,Software install request,30,needs license
+HD-00772,2026-07-03,Password reset,5,"verify identity, reset, confirm"
+HD-00785,2026-07-03,Password reset,6,"verify identity, reset, confirm"
+HD-00821,2026-07-03,Password reset,4,"verify identity, reset, confirm"
+HD-00922,2026-07-03,Password reset,5,"verify identity, reset, confirm"
+HD-00996,2026-07-03,Password reset,6,"verify identity, reset, confirm"
+HD-01003,2026-07-03,Password reset,6,"verify identity, reset, confirm"
+HD-01017,2026-07-03,Password reset,9,"verify identity, reset, confirm"
+HD-01021,2026-07-03,Password reset,5,"verify identity, reset, confirm"
+HD-01023,2026-07-03,Password reset,4,"verify identity, reset, confirm"
+HD-01090,2026-07-03,Password reset,5,"verify identity, reset, confirm"
+HD-01110,2026-07-03,Password reset,7,"verify identity, reset, confirm"
+HD-01123,2026-07-03,Password reset,8,"verify identity, reset, confirm"
+HD-01192,2026-07-03,VPN not connecting,34,reinstall client
+HD-01202,2026-07-03,VPN not connecting,22,reinstall client
+HD-01217,2026-07-03,VPN not connecting,47,escalate to network
+HD-01227,2026-07-03,VPN not connecting,5,MFA app
+HD-01246,2026-07-03,VPN not connecting,23,home router
+HD-01284,2026-07-03,VPN not connecting,2,expired certificate
+HD-01295,2026-07-03,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-01356,2026-07-03,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-01371,2026-07-03,Leaver account disable,38,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01374,2026-07-03,Leaver account disable,35,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01377,2026-07-03,Leaver account disable,19,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01420,2026-07-03,Printer problem,27,replace toner
+HD-01453,2026-07-03,Software install request,26,needs license
+HD-00779,2026-07-04,Password reset,5,"verify identity, reset, confirm"
+HD-00794,2026-07-04,Password reset,8,"verify identity, reset, confirm"
+HD-00795,2026-07-04,Password reset,5,"verify identity, reset, confirm"
+HD-00819,2026-07-04,Password reset,5,"verify identity, reset, confirm"
+HD-00876,2026-07-04,Password reset,6,"verify identity, reset, confirm"
+HD-00915,2026-07-04,Password reset,4,"verify identity, reset, confirm"
+HD-00917,2026-07-04,Password reset,3,"verify identity, reset, confirm"
+HD-00952,2026-07-04,Password reset,6,"verify identity, reset, confirm"
+HD-00992,2026-07-04,Password reset,8,"verify identity, reset, confirm"
+HD-01006,2026-07-04,Password reset,9,"verify identity, reset, confirm"
+HD-01055,2026-07-04,Password reset,6,"verify identity, reset, confirm"
+HD-01061,2026-07-04,Password reset,6,"verify identity, reset, confirm"
+HD-01068,2026-07-04,Password reset,6,"verify identity, reset, confirm"
+HD-01160,2026-07-04,New-hire account setup,69,"create account, add groups, mailbox, licenses, welcome email"
+HD-01193,2026-07-04,VPN not connecting,82,MFA app
+HD-01242,2026-07-04,VPN not connecting,54,ISP outage
+HD-01275,2026-07-04,VPN not connecting,6,ISP outage
+HD-01336,2026-07-04,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-01349,2026-07-04,Shared mailbox access,16,"check approval, add permission, confirm"
+HD-01431,2026-07-04,Printer problem,18,driver
+HD-01479,2026-07-04,Software install request,20,approved package
+HD-01488,2026-07-04,Software install request,18,needs license
+HD-00757,2026-07-05,Password reset,6,"verify identity, reset, confirm"
+HD-00763,2026-07-05,Password reset,7,"verify identity, reset, confirm"
+HD-00797,2026-07-05,Password reset,5,"verify identity, reset, confirm"
+HD-00843,2026-07-05,Password reset,5,"verify identity, reset, confirm"
+HD-00895,2026-07-05,Password reset,6,"verify identity, reset, confirm"
+HD-00933,2026-07-05,Password reset,7,"verify identity, reset, confirm"
+HD-00956,2026-07-05,Password reset,7,"verify identity, reset, confirm"
+HD-00978,2026-07-05,Password reset,7,"verify identity, reset, confirm"
+HD-00983,2026-07-05,Password reset,7,"verify identity, reset, confirm"
+HD-01015,2026-07-05,Password reset,6,"verify identity, reset, confirm"
+HD-01020,2026-07-05,Password reset,6,"verify identity, reset, confirm"
+HD-01037,2026-07-05,Password reset,5,"verify identity, reset, confirm"
+HD-01070,2026-07-05,Password reset,8,"verify identity, reset, confirm"
+HD-01105,2026-07-05,Password reset,7,"verify identity, reset, confirm"
+HD-01109,2026-07-05,Password reset,6,"verify identity, reset, confirm"
+HD-01148,2026-07-05,Password reset,6,"verify identity, reset, confirm"
+HD-01180,2026-07-05,VPN not connecting,31,reinstall client
+HD-01181,2026-07-05,VPN not connecting,37,escalate to network
+HD-01189,2026-07-05,VPN not connecting,10,ISP outage
+HD-01210,2026-07-05,VPN not connecting,39,ISP outage
+HD-01234,2026-07-05,VPN not connecting,23,reinstall client
+HD-01243,2026-07-05,VPN not connecting,20,home router
+HD-01250,2026-07-05,VPN not connecting,12,reinstall client
+HD-01320,2026-07-05,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-01346,2026-07-05,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01361,2026-07-05,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-01384,2026-07-05,Printer problem,25,driver
+HD-01395,2026-07-05,Printer problem,14,queue stuck
+HD-01435,2026-07-05,Printer problem,2,queue stuck
+HD-01494,2026-07-05,Software install request,12,approved package
+HD-00760,2026-07-06,Password reset,6,"verify identity, reset, confirm"
+HD-00767,2026-07-06,Password reset,7,"verify identity, reset, confirm"
+HD-00798,2026-07-06,Password reset,5,"verify identity, reset, confirm"
+HD-00890,2026-07-06,Password reset,8,"verify identity, reset, confirm"
+HD-00912,2026-07-06,Password reset,5,"verify identity, reset, confirm"
+HD-00925,2026-07-06,Password reset,5,"verify identity, reset, confirm"
+HD-00947,2026-07-06,Password reset,8,"verify identity, reset, confirm"
+HD-00974,2026-07-06,Password reset,6,"verify identity, reset, confirm"
+HD-00994,2026-07-06,Password reset,7,"verify identity, reset, confirm"
+HD-01040,2026-07-06,Password reset,6,"verify identity, reset, confirm"
+HD-01058,2026-07-06,Password reset,8,"verify identity, reset, confirm"
+HD-01079,2026-07-06,Password reset,5,"verify identity, reset, confirm"
+HD-01137,2026-07-06,Password reset,7,"verify identity, reset, confirm"
+HD-01168,2026-07-06,VPN not connecting,54,ISP outage
+HD-01172,2026-07-06,VPN not connecting,27,home router
+HD-01195,2026-07-06,VPN not connecting,30,escalate to network
+HD-01256,2026-07-06,VPN not connecting,26,home router
+HD-01294,2026-07-06,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-01315,2026-07-06,Shared mailbox access,16,"check approval, add permission, confirm"
+HD-01425,2026-07-06,Printer problem,53,driver
+HD-01464,2026-07-06,Software install request,13,needs license
+HD-01486,2026-07-06,Software install request,17,not allowed
+HD-01487,2026-07-06,Software install request,33,not allowed
+HD-00765,2026-07-07,Password reset,4,"verify identity, reset, confirm"
+HD-00769,2026-07-07,Password reset,8,"verify identity, reset, confirm"
+HD-00828,2026-07-07,Password reset,5,"verify identity, reset, confirm"
+HD-00887,2026-07-07,Password reset,7,"verify identity, reset, confirm"
+HD-00941,2026-07-07,Password reset,7,"verify identity, reset, confirm"
+HD-00999,2026-07-07,Password reset,6,"verify identity, reset, confirm"
+HD-01013,2026-07-07,Password reset,4,"verify identity, reset, confirm"
+HD-01018,2026-07-07,Password reset,6,"verify identity, reset, confirm"
+HD-01043,2026-07-07,Password reset,5,"verify identity, reset, confirm"
+HD-01050,2026-07-07,Password reset,5,"verify identity, reset, confirm"
+HD-01067,2026-07-07,Password reset,6,"verify identity, reset, confirm"
+HD-01083,2026-07-07,Password reset,7,"verify identity, reset, confirm"
+HD-01119,2026-07-07,Password reset,8,"verify identity, reset, confirm"
+HD-01121,2026-07-07,Password reset,6,"verify identity, reset, confirm"
+HD-01157,2026-07-07,New-hire account setup,61,"create account, add groups, mailbox, licenses, welcome email"
+HD-01203,2026-07-07,VPN not connecting,4,MFA app
+HD-01255,2026-07-07,VPN not connecting,43,MFA app
+HD-01261,2026-07-07,VPN not connecting,64,home router
+HD-01269,2026-07-07,VPN not connecting,69,MFA app
+HD-01309,2026-07-07,Shared mailbox access,16,"check approval, add permission, confirm"
+HD-01312,2026-07-07,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-01322,2026-07-07,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-01334,2026-07-07,Shared mailbox access,6,"check approval, add permission, confirm"
+HD-01340,2026-07-07,Shared mailbox access,5,"check approval, add permission, confirm"
+HD-01341,2026-07-07,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-01365,2026-07-07,Leaver account disable,36,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01378,2026-07-07,Leaver account disable,25,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01385,2026-07-07,Printer problem,2,driver
+HD-01417,2026-07-07,Printer problem,25,paper jam
+HD-01429,2026-07-07,Printer problem,13,driver
+HD-01447,2026-07-07,Software install request,11,approved package
+HD-01459,2026-07-07,Software install request,3,approved package
+HD-00774,2026-07-08,Password reset,5,"verify identity, reset, confirm"
+HD-00807,2026-07-08,Password reset,8,"verify identity, reset, confirm"
+HD-00811,2026-07-08,Password reset,9,"verify identity, reset, confirm"
+HD-00903,2026-07-08,Password reset,6,"verify identity, reset, confirm"
+HD-00964,2026-07-08,Password reset,4,"verify identity, reset, confirm"
+HD-01010,2026-07-08,Password reset,9,"verify identity, reset, confirm"
+HD-01044,2026-07-08,Password reset,6,"verify identity, reset, confirm"
+HD-01045,2026-07-08,Password reset,4,"verify identity, reset, confirm"
+HD-01118,2026-07-08,Password reset,6,"verify identity, reset, confirm"
+HD-01141,2026-07-08,Password reset,6,"verify identity, reset, confirm"
+HD-01165,2026-07-08,New-hire account setup,79,"create account, add groups, mailbox, licenses, welcome email"
+HD-01252,2026-07-08,VPN not connecting,45,MFA app
+HD-01258,2026-07-08,VPN not connecting,12,home router
+HD-01323,2026-07-08,Shared mailbox access,4,"check approval, add permission, confirm"
+HD-01363,2026-07-08,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-01375,2026-07-08,Leaver account disable,39,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-00789,2026-07-09,Password reset,8,"verify identity, reset, confirm"
+HD-00817,2026-07-09,Password reset,6,"verify identity, reset, confirm"
+HD-00825,2026-07-09,Password reset,6,"verify identity, reset, confirm"
+HD-00846,2026-07-09,Password reset,3,"verify identity, reset, confirm"
+HD-00863,2026-07-09,Password reset,4,"verify identity, reset, confirm"
+HD-00920,2026-07-09,Password reset,7,"verify identity, reset, confirm"
+HD-00923,2026-07-09,Password reset,3,"verify identity, reset, confirm"
+HD-00968,2026-07-09,Password reset,5,"verify identity, reset, confirm"
+HD-01066,2026-07-09,Password reset,6,"verify identity, reset, confirm"
+HD-01146,2026-07-09,Password reset,5,"verify identity, reset, confirm"
+HD-01152,2026-07-09,New-hire account setup,81,"create account, add groups, mailbox, licenses, welcome email"
+HD-01201,2026-07-09,VPN not connecting,25,home router
+HD-01360,2026-07-09,Shared mailbox access,16,"check approval, add permission, confirm"
+HD-01362,2026-07-09,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01482,2026-07-09,Software install request,32,approved package
+HD-00786,2026-07-10,Password reset,7,"verify identity, reset, confirm"
+HD-00836,2026-07-10,Password reset,9,"verify identity, reset, confirm"
+HD-00853,2026-07-10,Password reset,5,"verify identity, reset, confirm"
+HD-00857,2026-07-10,Password reset,7,"verify identity, reset, confirm"
+HD-00927,2026-07-10,Password reset,8,"verify identity, reset, confirm"
+HD-00936,2026-07-10,Password reset,5,"verify identity, reset, confirm"
+HD-00942,2026-07-10,Password reset,7,"verify identity, reset, confirm"
+HD-00991,2026-07-10,Password reset,7,"verify identity, reset, confirm"
+HD-01005,2026-07-10,Password reset,3,"verify identity, reset, confirm"
+HD-01014,2026-07-10,Password reset,6,"verify identity, reset, confirm"
+HD-01098,2026-07-10,Password reset,5,"verify identity, reset, confirm"
+HD-01167,2026-07-10,New-hire account setup,89,"create account, add groups, mailbox, licenses, welcome email"
+HD-01171,2026-07-10,VPN not connecting,28,expired certificate
+HD-01282,2026-07-10,VPN not connecting,52,MFA app
+HD-01327,2026-07-10,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01329,2026-07-10,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01338,2026-07-10,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01359,2026-07-10,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01401,2026-07-10,Printer problem,2,network
+HD-01413,2026-07-10,Printer problem,2,replace toner
+HD-01419,2026-07-10,Printer problem,28,queue stuck
+HD-01427,2026-07-10,Printer problem,6,replace toner
+HD-01438,2026-07-10,Printer problem,5,replace toner
+HD-01451,2026-07-10,Software install request,21,not allowed
+HD-01460,2026-07-10,Software install request,19,not allowed
+HD-01465,2026-07-10,Software install request,29,not allowed
+HD-00834,2026-07-11,Password reset,6,"verify identity, reset, confirm"
+HD-00860,2026-07-11,Password reset,9,"verify identity, reset, confirm"
+HD-00861,2026-07-11,Password reset,6,"verify identity, reset, confirm"
+HD-00904,2026-07-11,Password reset,7,"verify identity, reset, confirm"
+HD-00921,2026-07-11,Password reset,6,"verify identity, reset, confirm"
+HD-00938,2026-07-11,Password reset,4,"verify identity, reset, confirm"
+HD-00984,2026-07-11,Password reset,5,"verify identity, reset, confirm"
+HD-00993,2026-07-11,Password reset,4,"verify identity, reset, confirm"
+HD-01008,2026-07-11,Password reset,5,"verify identity, reset, confirm"
+HD-01084,2026-07-11,Password reset,7,"verify identity, reset, confirm"
+HD-01087,2026-07-11,Password reset,6,"verify identity, reset, confirm"
+HD-01101,2026-07-11,Password reset,7,"verify identity, reset, confirm"
+HD-01221,2026-07-11,VPN not connecting,2,ISP outage
+HD-01241,2026-07-11,VPN not connecting,2,ISP outage
+HD-01283,2026-07-11,VPN not connecting,31,reinstall client
+HD-01330,2026-07-11,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-01332,2026-07-11,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-01335,2026-07-11,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-01428,2026-07-11,Printer problem,34,network
+HD-01466,2026-07-11,Software install request,15,needs license
+HD-01468,2026-07-11,Software install request,25,needs license
+HD-01495,2026-07-11,Software install request,13,approved package
+HD-00808,2026-07-12,Password reset,4,"verify identity, reset, confirm"
+HD-00867,2026-07-12,Password reset,8,"verify identity, reset, confirm"
+HD-00874,2026-07-12,Password reset,5,"verify identity, reset, confirm"
+HD-00875,2026-07-12,Password reset,9,"verify identity, reset, confirm"
+HD-00898,2026-07-12,Password reset,8,"verify identity, reset, confirm"
+HD-00951,2026-07-12,Password reset,7,"verify identity, reset, confirm"
+HD-00969,2026-07-12,Password reset,7,"verify identity, reset, confirm"
+HD-00977,2026-07-12,Password reset,6,"verify identity, reset, confirm"
+HD-01009,2026-07-12,Password reset,8,"verify identity, reset, confirm"
+HD-01032,2026-07-12,Password reset,4,"verify identity, reset, confirm"
+HD-01038,2026-07-12,Password reset,5,"verify identity, reset, confirm"
+HD-01081,2026-07-12,Password reset,5,"verify identity, reset, confirm"
+HD-01091,2026-07-12,Password reset,4,"verify identity, reset, confirm"
+HD-01100,2026-07-12,Password reset,8,"verify identity, reset, confirm"
+HD-01104,2026-07-12,Password reset,7,"verify identity, reset, confirm"
+HD-01139,2026-07-12,Password reset,7,"verify identity, reset, confirm"
+HD-01145,2026-07-12,Password reset,2,"verify identity, reset, confirm"
+HD-01156,2026-07-12,New-hire account setup,72,"create account, add groups, mailbox, licenses, welcome email"
+HD-01166,2026-07-12,New-hire account setup,76,"create account, add groups, mailbox, licenses, welcome email"
+HD-01176,2026-07-12,VPN not connecting,2,reinstall client
+HD-01182,2026-07-12,VPN not connecting,19,reinstall client
+HD-01199,2026-07-12,VPN not connecting,68,expired certificate
+HD-01204,2026-07-12,VPN not connecting,25,home router
+HD-01226,2026-07-12,VPN not connecting,2,escalate to network
+HD-01233,2026-07-12,VPN not connecting,2,expired certificate
+HD-01244,2026-07-12,VPN not connecting,6,escalate to network
+HD-01253,2026-07-12,VPN not connecting,2,home router
+HD-01267,2026-07-12,VPN not connecting,29,expired certificate
+HD-01270,2026-07-12,VPN not connecting,20,reinstall client
+HD-01304,2026-07-12,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-01345,2026-07-12,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01347,2026-07-12,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01357,2026-07-12,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-01418,2026-07-12,Printer problem,6,paper jam
+HD-01426,2026-07-12,Printer problem,33,replace toner
+HD-01455,2026-07-12,Software install request,18,approved package
+HD-00800,2026-07-13,Password reset,7,"verify identity, reset, confirm"
+HD-00851,2026-07-13,Password reset,7,"verify identity, reset, confirm"
+HD-00856,2026-07-13,Password reset,3,"verify identity, reset, confirm"
+HD-00866,2026-07-13,Password reset,4,"verify identity, reset, confirm"
+HD-00910,2026-07-13,Password reset,5,"verify identity, reset, confirm"
+HD-00913,2026-07-13,Password reset,8,"verify identity, reset, confirm"
+HD-00914,2026-07-13,Password reset,10,"verify identity, reset, confirm"
+HD-00916,2026-07-13,Password reset,9,"verify identity, reset, confirm"
+HD-00918,2026-07-13,Password reset,8,"verify identity, reset, confirm"
+HD-00926,2026-07-13,Password reset,7,"verify identity, reset, confirm"
+HD-00937,2026-07-13,Password reset,5,"verify identity, reset, confirm"
+HD-00954,2026-07-13,Password reset,5,"verify identity, reset, confirm"
+HD-01025,2026-07-13,Password reset,6,"verify identity, reset, confirm"
+HD-01029,2026-07-13,Password reset,8,"verify identity, reset, confirm"
+HD-01052,2026-07-13,Password reset,7,"verify identity, reset, confirm"
+HD-01085,2026-07-13,Password reset,7,"verify identity, reset, confirm"
+HD-01106,2026-07-13,Password reset,9,"verify identity, reset, confirm"
+HD-01107,2026-07-13,Password reset,5,"verify identity, reset, confirm"
+HD-01129,2026-07-13,Password reset,4,"verify identity, reset, confirm"
+HD-01209,2026-07-13,VPN not connecting,2,ISP outage
+HD-01224,2026-07-13,VPN not connecting,30,expired certificate
+HD-01247,2026-07-13,VPN not connecting,20,reinstall client
+HD-01273,2026-07-13,VPN not connecting,8,escalate to network
+HD-01296,2026-07-13,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-01331,2026-07-13,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01373,2026-07-13,Leaver account disable,35,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01407,2026-07-13,Printer problem,34,replace toner
+HD-01410,2026-07-13,Printer problem,28,queue stuck
+HD-01423,2026-07-13,Printer problem,28,driver
+HD-01424,2026-07-13,Printer problem,13,queue stuck
+HD-01430,2026-07-13,Printer problem,18,driver
+HD-01448,2026-07-13,Software install request,15,approved package
+HD-01463,2026-07-13,Software install request,22,not allowed
+HD-01467,2026-07-13,Software install request,26,needs license
+HD-01476,2026-07-13,Software install request,8,needs license
+HD-01489,2026-07-13,Software install request,30,needs license
+HD-01490,2026-07-13,Software install request,8,needs license
+HD-00761,2026-07-14,Password reset,7,"verify identity, reset, confirm"
+HD-00773,2026-07-14,Password reset,7,"verify identity, reset, confirm"
+HD-00847,2026-07-14,Password reset,6,"verify identity, reset, confirm"
+HD-00858,2026-07-14,Password reset,7,"verify identity, reset, confirm"
+HD-00880,2026-07-14,Password reset,8,"verify identity, reset, confirm"
+HD-00967,2026-07-14,Password reset,5,"verify identity, reset, confirm"
+HD-00998,2026-07-14,Password reset,6,"verify identity, reset, confirm"
+HD-01028,2026-07-14,Password reset,7,"verify identity, reset, confirm"
+HD-01184,2026-07-14,VPN not connecting,55,home router
+HD-01194,2026-07-14,VPN not connecting,10,reinstall client
+HD-01277,2026-07-14,VPN not connecting,40,reinstall client
+HD-01291,2026-07-14,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-01355,2026-07-14,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01399,2026-07-14,Printer problem,2,replace toner
+HD-01415,2026-07-14,Printer problem,19,replace toner
+HD-01421,2026-07-14,Printer problem,18,network
+HD-01452,2026-07-14,Software install request,19,not allowed
+HD-00759,2026-07-15,Password reset,9,"verify identity, reset, confirm"
+HD-00783,2026-07-15,Password reset,4,"verify identity, reset, confirm"
+HD-00822,2026-07-15,Password reset,6,"verify identity, reset, confirm"
+HD-00829,2026-07-15,Password reset,7,"verify identity, reset, confirm"
+HD-00838,2026-07-15,Password reset,6,"verify identity, reset, confirm"
+HD-00872,2026-07-15,Password reset,7,"verify identity, reset, confirm"
+HD-00899,2026-07-15,Password reset,6,"verify identity, reset, confirm"
+HD-00919,2026-07-15,Password reset,6,"verify identity, reset, confirm"
+HD-00924,2026-07-15,Password reset,5,"verify identity, reset, confirm"
+HD-01049,2026-07-15,Password reset,7,"verify identity, reset, confirm"
+HD-01054,2026-07-15,Password reset,6,"verify identity, reset, confirm"
+HD-01074,2026-07-15,Password reset,6,"verify identity, reset, confirm"
+HD-01113,2026-07-15,Password reset,4,"verify identity, reset, confirm"
+HD-01239,2026-07-15,VPN not connecting,49,escalate to network
+HD-01248,2026-07-15,VPN not connecting,49,escalate to network
+HD-01278,2026-07-15,VPN not connecting,26,ISP outage
+HD-01321,2026-07-15,Shared mailbox access,6,"check approval, add permission, confirm"
+HD-01432,2026-07-15,Printer problem,2,queue stuck
+HD-01437,2026-07-15,Printer problem,26,queue stuck
+HD-01471,2026-07-15,Software install request,12,approved package
+HD-00830,2026-07-16,Password reset,5,"verify identity, reset, confirm"
+HD-00835,2026-07-16,Password reset,6,"verify identity, reset, confirm"
+HD-00848,2026-07-16,Password reset,6,"verify identity, reset, confirm"
+HD-00973,2026-07-16,Password reset,6,"verify identity, reset, confirm"
+HD-01027,2026-07-16,Password reset,7,"verify identity, reset, confirm"
+HD-01069,2026-07-16,Password reset,8,"verify identity, reset, confirm"
+HD-01249,2026-07-16,VPN not connecting,24,MFA app
+HD-01279,2026-07-16,VPN not connecting,50,reinstall client
+HD-01286,2026-07-16,VPN not connecting,45,reinstall client
+HD-01317,2026-07-16,Shared mailbox access,6,"check approval, add permission, confirm"
+HD-01342,2026-07-16,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01348,2026-07-16,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-01445,2026-07-16,Printer problem,8,driver
+HD-01454,2026-07-16,Software install request,8,not allowed
+HD-01457,2026-07-16,Software install request,28,needs license
+HD-01491,2026-07-16,Software install request,24,approved package
+HD-00758,2026-07-17,Password reset,6,"verify identity, reset, confirm"
+HD-00771,2026-07-17,Password reset,7,"verify identity, reset, confirm"
+HD-00778,2026-07-17,Password reset,6,"verify identity, reset, confirm"
+HD-00790,2026-07-17,Password reset,6,"verify identity, reset, confirm"
+HD-00809,2026-07-17,Password reset,7,"verify identity, reset, confirm"
+HD-00810,2026-07-17,Password reset,7,"verify identity, reset, confirm"
+HD-00823,2026-07-17,Password reset,7,"verify identity, reset, confirm"
+HD-00839,2026-07-17,Password reset,5,"verify identity, reset, confirm"
+HD-00840,2026-07-17,Password reset,7,"verify identity, reset, confirm"
+HD-00865,2026-07-17,Password reset,7,"verify identity, reset, confirm"
+HD-00869,2026-07-17,Password reset,6,"verify identity, reset, confirm"
+HD-00879,2026-07-17,Password reset,6,"verify identity, reset, confirm"
+HD-00971,2026-07-17,Password reset,8,"verify identity, reset, confirm"
+HD-01034,2026-07-17,Password reset,5,"verify identity, reset, confirm"
+HD-01103,2026-07-17,Password reset,5,"verify identity, reset, confirm"
+HD-01138,2026-07-17,Password reset,6,"verify identity, reset, confirm"
+HD-01155,2026-07-17,New-hire account setup,43,"create account, add groups, mailbox, licenses, welcome email"
+HD-01197,2026-07-17,VPN not connecting,53,ISP outage
+HD-01236,2026-07-17,VPN not connecting,5,expired certificate
+HD-01293,2026-07-17,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-01297,2026-07-17,Shared mailbox access,17,"check approval, add permission, confirm"
+HD-01354,2026-07-17,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-01383,2026-07-17,Printer problem,10,driver
+HD-01439,2026-07-17,Printer problem,34,paper jam
+HD-01461,2026-07-17,Software install request,25,approved package
+HD-00787,2026-07-18,Password reset,6,"verify identity, reset, confirm"
+HD-00864,2026-07-18,Password reset,5,"verify identity, reset, confirm"
+HD-00934,2026-07-18,Password reset,5,"verify identity, reset, confirm"
+HD-00985,2026-07-18,Password reset,3,"verify identity, reset, confirm"
+HD-01041,2026-07-18,Password reset,6,"verify identity, reset, confirm"
+HD-01064,2026-07-18,Password reset,5,"verify identity, reset, confirm"
+HD-01073,2026-07-18,Password reset,9,"verify identity, reset, confirm"
+HD-01117,2026-07-18,Password reset,7,"verify identity, reset, confirm"
+HD-01144,2026-07-18,Password reset,4,"verify identity, reset, confirm"
+HD-01147,2026-07-18,Password reset,4,"verify identity, reset, confirm"
+HD-01151,2026-07-18,New-hire account setup,73,"create account, add groups, mailbox, licenses, welcome email"
+HD-01206,2026-07-18,VPN not connecting,32,home router
+HD-01207,2026-07-18,VPN not connecting,15,escalate to network
+HD-01220,2026-07-18,VPN not connecting,14,escalate to network
+HD-01290,2026-07-18,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01302,2026-07-18,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-01319,2026-07-18,Shared mailbox access,6,"check approval, add permission, confirm"
+HD-01402,2026-07-18,Printer problem,7,paper jam
+HD-01406,2026-07-18,Printer problem,19,paper jam
+HD-01434,2026-07-18,Printer problem,16,replace toner
+HD-01442,2026-07-18,Printer problem,9,network
+HD-01480,2026-07-18,Software install request,36,not allowed
+HD-01493,2026-07-18,Software install request,20,needs license
+HD-00762,2026-07-19,Password reset,6,"verify identity, reset, confirm"
+HD-00768,2026-07-19,Password reset,8,"verify identity, reset, confirm"
+HD-00775,2026-07-19,Password reset,7,"verify identity, reset, confirm"
+HD-00777,2026-07-19,Password reset,6,"verify identity, reset, confirm"
+HD-00781,2026-07-19,Password reset,6,"verify identity, reset, confirm"
+HD-00824,2026-07-19,Password reset,7,"verify identity, reset, confirm"
+HD-00832,2026-07-19,Password reset,7,"verify identity, reset, confirm"
+HD-00849,2026-07-19,Password reset,8,"verify identity, reset, confirm"
+HD-00859,2026-07-19,Password reset,6,"verify identity, reset, confirm"
+HD-00882,2026-07-19,Password reset,5,"verify identity, reset, confirm"
+HD-00889,2026-07-19,Password reset,7,"verify identity, reset, confirm"
+HD-00901,2026-07-19,Password reset,6,"verify identity, reset, confirm"
+HD-00931,2026-07-19,Password reset,8,"verify identity, reset, confirm"
+HD-00958,2026-07-19,Password reset,6,"verify identity, reset, confirm"
+HD-00959,2026-07-19,Password reset,4,"verify identity, reset, confirm"
+HD-01026,2026-07-19,Password reset,8,"verify identity, reset, confirm"
+HD-01039,2026-07-19,Password reset,5,"verify identity, reset, confirm"
+HD-01057,2026-07-19,Password reset,8,"verify identity, reset, confirm"
+HD-01072,2026-07-19,Password reset,5,"verify identity, reset, confirm"
+HD-01082,2026-07-19,Password reset,7,"verify identity, reset, confirm"
+HD-01086,2026-07-19,Password reset,6,"verify identity, reset, confirm"
+HD-01108,2026-07-19,Password reset,5,"verify identity, reset, confirm"
+HD-01111,2026-07-19,Password reset,8,"verify identity, reset, confirm"
+HD-01112,2026-07-19,Password reset,5,"verify identity, reset, confirm"
+HD-01135,2026-07-19,Password reset,5,"verify identity, reset, confirm"
+HD-01174,2026-07-19,VPN not connecting,2,reinstall client
+HD-01187,2026-07-19,VPN not connecting,30,escalate to network
+HD-01307,2026-07-19,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-01343,2026-07-19,Shared mailbox access,17,"check approval, add permission, confirm"
+HD-01364,2026-07-19,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-01380,2026-07-19,Leaver account disable,41,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01393,2026-07-19,Printer problem,29,driver
+HD-01405,2026-07-19,Printer problem,9,replace toner
+HD-01462,2026-07-19,Software install request,28,needs license
+HD-01481,2026-07-19,Software install request,17,needs license
+HD-00816,2026-07-20,Password reset,5,"verify identity, reset, confirm"
+HD-00827,2026-07-20,Password reset,6,"verify identity, reset, confirm"
+HD-00893,2026-07-20,Password reset,4,"verify identity, reset, confirm"
+HD-00902,2026-07-20,Password reset,6,"verify identity, reset, confirm"
+HD-00906,2026-07-20,Password reset,5,"verify identity, reset, confirm"
+HD-00930,2026-07-20,Password reset,8,"verify identity, reset, confirm"
+HD-00932,2026-07-20,Password reset,6,"verify identity, reset, confirm"
+HD-00955,2026-07-20,Password reset,7,"verify identity, reset, confirm"
+HD-00986,2026-07-20,Password reset,8,"verify identity, reset, confirm"
+HD-01031,2026-07-20,Password reset,5,"verify identity, reset, confirm"
+HD-01056,2026-07-20,Password reset,4,"verify identity, reset, confirm"
+HD-01122,2026-07-20,Password reset,7,"verify identity, reset, confirm"
+HD-01133,2026-07-20,Password reset,3,"verify identity, reset, confirm"
+HD-01136,2026-07-20,Password reset,5,"verify identity, reset, confirm"
+HD-01150,2026-07-20,New-hire account setup,73,"create account, add groups, mailbox, licenses, welcome email"
+HD-01262,2026-07-20,VPN not connecting,66,home router
+HD-01266,2026-07-20,VPN not connecting,48,home router
+HD-01414,2026-07-20,Printer problem,25,replace toner
+HD-01416,2026-07-20,Printer problem,16,network
+HD-00799,2026-07-21,Password reset,5,"verify identity, reset, confirm"
+HD-00812,2026-07-21,Password reset,9,"verify identity, reset, confirm"
+HD-00854,2026-07-21,Password reset,7,"verify identity, reset, confirm"
+HD-00870,2026-07-21,Password reset,8,"verify identity, reset, confirm"
+HD-00878,2026-07-21,Password reset,9,"verify identity, reset, confirm"
+HD-00897,2026-07-21,Password reset,9,"verify identity, reset, confirm"
+HD-01001,2026-07-21,Password reset,6,"verify identity, reset, confirm"
+HD-01002,2026-07-21,Password reset,8,"verify identity, reset, confirm"
+HD-01016,2026-07-21,Password reset,5,"verify identity, reset, confirm"
+HD-01042,2026-07-21,Password reset,5,"verify identity, reset, confirm"
+HD-01048,2026-07-21,Password reset,7,"verify identity, reset, confirm"
+HD-01088,2026-07-21,Password reset,7,"verify identity, reset, confirm"
+HD-01095,2026-07-21,Password reset,5,"verify identity, reset, confirm"
+HD-01126,2026-07-21,Password reset,8,"verify identity, reset, confirm"
+HD-01128,2026-07-21,Password reset,6,"verify identity, reset, confirm"
+HD-01185,2026-07-21,VPN not connecting,56,home router
+HD-01333,2026-07-21,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-01337,2026-07-21,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-01390,2026-07-21,Printer problem,44,paper jam
+HD-00806,2026-07-22,Password reset,6,"verify identity, reset, confirm"
+HD-00841,2026-07-22,Password reset,6,"verify identity, reset, confirm"
+HD-00842,2026-07-22,Password reset,5,"verify identity, reset, confirm"
+HD-00886,2026-07-22,Password reset,9,"verify identity, reset, confirm"
+HD-00894,2026-07-22,Password reset,7,"verify identity, reset, confirm"
+HD-00908,2026-07-22,Password reset,6,"verify identity, reset, confirm"
+HD-00909,2026-07-22,Password reset,6,"verify identity, reset, confirm"
+HD-00929,2026-07-22,Password reset,8,"verify identity, reset, confirm"
+HD-00939,2026-07-22,Password reset,6,"verify identity, reset, confirm"
+HD-00960,2026-07-22,Password reset,6,"verify identity, reset, confirm"
+HD-00972,2026-07-22,Password reset,7,"verify identity, reset, confirm"
+HD-00979,2026-07-22,Password reset,5,"verify identity, reset, confirm"
+HD-01033,2026-07-22,Password reset,5,"verify identity, reset, confirm"
+HD-01047,2026-07-22,Password reset,7,"verify identity, reset, confirm"
+HD-01140,2026-07-22,Password reset,5,"verify identity, reset, confirm"
+HD-01161,2026-07-22,New-hire account setup,68,"create account, add groups, mailbox, licenses, welcome email"
+HD-01163,2026-07-22,New-hire account setup,82,"create account, add groups, mailbox, licenses, welcome email"
+HD-01173,2026-07-22,VPN not connecting,2,expired certificate
+HD-01216,2026-07-22,VPN not connecting,37,reinstall client
+HD-01228,2026-07-22,VPN not connecting,43,escalate to network
+HD-01230,2026-07-22,VPN not connecting,54,expired certificate
+HD-01251,2026-07-22,VPN not connecting,43,escalate to network
+HD-01271,2026-07-22,VPN not connecting,39,reinstall client
+HD-01280,2026-07-22,VPN not connecting,54,expired certificate
+HD-01298,2026-07-22,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-01318,2026-07-22,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01358,2026-07-22,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-01386,2026-07-22,Printer problem,2,paper jam
+HD-01411,2026-07-22,Printer problem,15,network
+HD-01433,2026-07-22,Printer problem,10,paper jam
+HD-01436,2026-07-22,Printer problem,3,queue stuck
+HD-01474,2026-07-22,Software install request,33,not allowed
+HD-01484,2026-07-22,Software install request,26,needs license
+HD-00764,2026-07-23,Password reset,4,"verify identity, reset, confirm"
+HD-00776,2026-07-23,Password reset,5,"verify identity, reset, confirm"
+HD-00791,2026-07-23,Password reset,5,"verify identity, reset, confirm"
+HD-00792,2026-07-23,Password reset,6,"verify identity, reset, confirm"
+HD-00802,2026-07-23,Password reset,7,"verify identity, reset, confirm"
+HD-00873,2026-07-23,Password reset,3,"verify identity, reset, confirm"
+HD-00877,2026-07-23,Password reset,4,"verify identity, reset, confirm"
+HD-00883,2026-07-23,Password reset,4,"verify identity, reset, confirm"
+HD-00884,2026-07-23,Password reset,7,"verify identity, reset, confirm"
+HD-00970,2026-07-23,Password reset,5,"verify identity, reset, confirm"
+HD-00980,2026-07-23,Password reset,4,"verify identity, reset, confirm"
+HD-00982,2026-07-23,Password reset,6,"verify identity, reset, confirm"
+HD-00988,2026-07-23,Password reset,3,"verify identity, reset, confirm"
+HD-01036,2026-07-23,Password reset,8,"verify identity, reset, confirm"
+HD-01092,2026-07-23,Password reset,5,"verify identity, reset, confirm"
+HD-01190,2026-07-23,VPN not connecting,26,reinstall client
+HD-01208,2026-07-23,VPN not connecting,46,home router
+HD-01214,2026-07-23,VPN not connecting,52,MFA app
+HD-01219,2026-07-23,VPN not connecting,2,ISP outage
+HD-01257,2026-07-23,VPN not connecting,2,home router
+HD-01276,2026-07-23,VPN not connecting,13,ISP outage
+HD-01303,2026-07-23,Shared mailbox access,5,"check approval, add permission, confirm"
+HD-01324,2026-07-23,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-01370,2026-07-23,Leaver account disable,39,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01477,2026-07-23,Software install request,31,needs license
+HD-01492,2026-07-23,Software install request,13,approved package
+HD-00782,2026-07-24,Password reset,5,"verify identity, reset, confirm"
+HD-00845,2026-07-24,Password reset,8,"verify identity, reset, confirm"
+HD-00852,2026-07-24,Password reset,4,"verify identity, reset, confirm"
+HD-00935,2026-07-24,Password reset,6,"verify identity, reset, confirm"
+HD-00957,2026-07-24,Password reset,7,"verify identity, reset, confirm"
+HD-00966,2026-07-24,Password reset,5,"verify identity, reset, confirm"
+HD-00997,2026-07-24,Password reset,5,"verify identity, reset, confirm"
+HD-01007,2026-07-24,Password reset,5,"verify identity, reset, confirm"
+HD-01019,2026-07-24,Password reset,6,"verify identity, reset, confirm"
+HD-01030,2026-07-24,Password reset,6,"verify identity, reset, confirm"
+HD-01059,2026-07-24,Password reset,7,"verify identity, reset, confirm"
+HD-01062,2026-07-24,Password reset,8,"verify identity, reset, confirm"
+HD-01089,2026-07-24,Password reset,5,"verify identity, reset, confirm"
+HD-01099,2026-07-24,Password reset,4,"verify identity, reset, confirm"
+HD-01114,2026-07-24,Password reset,8,"verify identity, reset, confirm"
+HD-01124,2026-07-24,Password reset,7,"verify identity, reset, confirm"
+HD-01191,2026-07-24,VPN not connecting,93,home router
+HD-01196,2026-07-24,VPN not connecting,53,MFA app
+HD-01200,2026-07-24,VPN not connecting,18,reinstall client
+HD-01215,2026-07-24,VPN not connecting,14,expired certificate
+HD-01222,2026-07-24,VPN not connecting,34,escalate to network
+HD-01281,2026-07-24,VPN not connecting,34,escalate to network
+HD-01306,2026-07-24,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01351,2026-07-24,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-01367,2026-07-24,Leaver account disable,45,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01397,2026-07-24,Printer problem,7,replace toner
+HD-01444,2026-07-24,Printer problem,6,queue stuck
+HD-01449,2026-07-24,Software install request,2,not allowed
+HD-00766,2026-07-25,Password reset,4,"verify identity, reset, confirm"
+HD-00780,2026-07-25,Password reset,7,"verify identity, reset, confirm"
+HD-00801,2026-07-25,Password reset,5,"verify identity, reset, confirm"
+HD-00837,2026-07-25,Password reset,8,"verify identity, reset, confirm"
+HD-00945,2026-07-25,Password reset,5,"verify identity, reset, confirm"
+HD-00975,2026-07-25,Password reset,5,"verify identity, reset, confirm"
+HD-01051,2026-07-25,Password reset,7,"verify identity, reset, confirm"
+HD-01094,2026-07-25,Password reset,5,"verify identity, reset, confirm"
+HD-01132,2026-07-25,Password reset,7,"verify identity, reset, confirm"
+HD-01142,2026-07-25,Password reset,5,"verify identity, reset, confirm"
+HD-01143,2026-07-25,Password reset,5,"verify identity, reset, confirm"
+HD-01177,2026-07-25,VPN not connecting,30,ISP outage
+HD-01183,2026-07-25,VPN not connecting,42,reinstall client
+HD-01211,2026-07-25,VPN not connecting,9,expired certificate
+HD-01265,2026-07-25,VPN not connecting,20,escalate to network
+HD-01272,2026-07-25,VPN not connecting,68,ISP outage
+HD-01274,2026-07-25,VPN not connecting,40,reinstall client
+HD-01389,2026-07-25,Printer problem,18,network
+HD-01404,2026-07-25,Printer problem,23,driver
+HD-01450,2026-07-25,Software install request,7,approved package
+HD-01472,2026-07-25,Software install request,21,needs license
+HD-00813,2026-07-26,Password reset,10,"verify identity, reset, confirm"
+HD-00940,2026-07-26,Password reset,6,"verify identity, reset, confirm"
+HD-01065,2026-07-26,Password reset,6,"verify identity, reset, confirm"
+HD-01077,2026-07-26,Password reset,6,"verify identity, reset, confirm"
+HD-01096,2026-07-26,Password reset,6,"verify identity, reset, confirm"
+HD-01131,2026-07-26,Password reset,8,"verify identity, reset, confirm"
+HD-01159,2026-07-26,New-hire account setup,57,"create account, add groups, mailbox, licenses, welcome email"
+HD-01245,2026-07-26,VPN not connecting,8,escalate to network
+HD-01299,2026-07-26,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-01310,2026-07-26,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-01350,2026-07-26,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-01352,2026-07-26,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-01387,2026-07-26,Printer problem,51,replace toner
+HD-01392,2026-07-26,Printer problem,2,queue stuck
+HD-01394,2026-07-26,Printer problem,38,replace toner
+HD-01403,2026-07-26,Printer problem,2,queue stuck
+HD-01408,2026-07-26,Printer problem,2,queue stuck
+HD-01422,2026-07-26,Printer problem,19,paper jam
+HD-01469,2026-07-26,Software install request,28,approved package
+HD-00756,2026-07-27,Password reset,6,"verify identity, reset, confirm"
+HD-00770,2026-07-27,Password reset,6,"verify identity, reset, confirm"
+HD-00803,2026-07-27,Password reset,9,"verify identity, reset, confirm"
+HD-00804,2026-07-27,Password reset,6,"verify identity, reset, confirm"
+HD-00826,2026-07-27,Password reset,7,"verify identity, reset, confirm"
+HD-00844,2026-07-27,Password reset,4,"verify identity, reset, confirm"
+HD-00892,2026-07-27,Password reset,7,"verify identity, reset, confirm"
+HD-00943,2026-07-27,Password reset,6,"verify identity, reset, confirm"
+HD-00987,2026-07-27,Password reset,6,"verify identity, reset, confirm"
+HD-01004,2026-07-27,Password reset,6,"verify identity, reset, confirm"
+HD-01060,2026-07-27,Password reset,4,"verify identity, reset, confirm"
+HD-01078,2026-07-27,Password reset,5,"verify identity, reset, confirm"
+HD-01115,2026-07-27,Password reset,3,"verify identity, reset, confirm"
+HD-01170,2026-07-27,VPN not connecting,11,home router
+HD-01225,2026-07-27,VPN not connecting,2,ISP outage
+HD-01229,2026-07-27,VPN not connecting,12,MFA app
+HD-01237,2026-07-27,VPN not connecting,4,expired certificate
+HD-01238,2026-07-27,VPN not connecting,51,escalate to network
+HD-01259,2026-07-27,VPN not connecting,2,ISP outage
+HD-01288,2026-07-27,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-01376,2026-07-27,Leaver account disable,52,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01379,2026-07-27,Leaver account disable,37,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01396,2026-07-27,Printer problem,14,paper jam
+HD-01398,2026-07-27,Printer problem,23,driver
+HD-01400,2026-07-27,Printer problem,2,network
+HD-01409,2026-07-27,Printer problem,2,replace toner
+HD-01456,2026-07-27,Software install request,14,not allowed
+HD-01485,2026-07-27,Software install request,23,needs license
+HD-00796,2026-07-28,Password reset,6,"verify identity, reset, confirm"
+HD-00805,2026-07-28,Password reset,5,"verify identity, reset, confirm"
+HD-00850,2026-07-28,Password reset,8,"verify identity, reset, confirm"
+HD-00888,2026-07-28,Password reset,8,"verify identity, reset, confirm"
+HD-00928,2026-07-28,Password reset,5,"verify identity, reset, confirm"
+HD-00944,2026-07-28,Password reset,5,"verify identity, reset, confirm"
+HD-00950,2026-07-28,Password reset,4,"verify identity, reset, confirm"
+HD-01035,2026-07-28,Password reset,7,"verify identity, reset, confirm"
+HD-01046,2026-07-28,Password reset,5,"verify identity, reset, confirm"
+HD-01071,2026-07-28,Password reset,5,"verify identity, reset, confirm"
+HD-01076,2026-07-28,Password reset,7,"verify identity, reset, confirm"
+HD-01080,2026-07-28,Password reset,4,"verify identity, reset, confirm"
+HD-01097,2026-07-28,Password reset,6,"verify identity, reset, confirm"
+HD-01120,2026-07-28,Password reset,6,"verify identity, reset, confirm"
+HD-01154,2026-07-28,New-hire account setup,68,"create account, add groups, mailbox, licenses, welcome email"
+HD-01169,2026-07-28,VPN not connecting,60,expired certificate
+HD-01178,2026-07-28,VPN not connecting,3,expired certificate
+HD-01223,2026-07-28,VPN not connecting,6,MFA app
+HD-01232,2026-07-28,VPN not connecting,15,escalate to network
+HD-01240,2026-07-28,VPN not connecting,74,reinstall client
+HD-01260,2026-07-28,VPN not connecting,36,reinstall client
+HD-01285,2026-07-28,VPN not connecting,62,reinstall client
+HD-01287,2026-07-28,VPN not connecting,27,reinstall client
+HD-01289,2026-07-28,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-01292,2026-07-28,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-01300,2026-07-28,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-01313,2026-07-28,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01325,2026-07-28,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-01328,2026-07-28,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-01391,2026-07-28,Printer problem,29,queue stuck
+HD-01475,2026-07-28,Software install request,14,needs license
+HD-01478,2026-07-28,Software install request,16,not allowed
+HD-00871,2026-07-29,Password reset,7,"verify identity, reset, confirm"
+HD-00900,2026-07-29,Password reset,6,"verify identity, reset, confirm"
+HD-00905,2026-07-29,Password reset,7,"verify identity, reset, confirm"
+HD-00907,2026-07-29,Password reset,2,"verify identity, reset, confirm"
+HD-00948,2026-07-29,Password reset,6,"verify identity, reset, confirm"
+HD-00962,2026-07-29,Password reset,6,"verify identity, reset, confirm"
+HD-00963,2026-07-29,Password reset,7,"verify identity, reset, confirm"
+HD-00990,2026-07-29,Password reset,7,"verify identity, reset, confirm"
+HD-01012,2026-07-29,Password reset,8,"verify identity, reset, confirm"
+HD-01022,2026-07-29,Password reset,4,"verify identity, reset, confirm"
+HD-01024,2026-07-29,Password reset,7,"verify identity, reset, confirm"
+HD-01102,2026-07-29,Password reset,7,"verify identity, reset, confirm"
+HD-01116,2026-07-29,Password reset,6,"verify identity, reset, confirm"
+HD-01153,2026-07-29,New-hire account setup,66,"create account, add groups, mailbox, licenses, welcome email"
+HD-01158,2026-07-29,New-hire account setup,74,"create account, add groups, mailbox, licenses, welcome email"
+HD-01175,2026-07-29,VPN not connecting,35,escalate to network
+HD-01186,2026-07-29,VPN not connecting,9,reinstall client
+HD-01212,2026-07-29,VPN not connecting,41,escalate to network
+HD-01339,2026-07-29,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-01412,2026-07-29,Printer problem,31,paper jam
+HD-01443,2026-07-29,Printer problem,26,driver
+HD-01458,2026-07-29,Software install request,7,approved package
+HD-01483,2026-07-29,Software install request,31,not allowed
+HD-00788,2026-07-30,Password reset,6,"verify identity, reset, confirm"
+HD-00815,2026-07-30,Password reset,5,"verify identity, reset, confirm"
+HD-00885,2026-07-30,Password reset,5,"verify identity, reset, confirm"
+HD-00946,2026-07-30,Password reset,4,"verify identity, reset, confirm"
+HD-00953,2026-07-30,Password reset,5,"verify identity, reset, confirm"
+HD-00961,2026-07-30,Password reset,9,"verify identity, reset, confirm"
+HD-01000,2026-07-30,Password reset,5,"verify identity, reset, confirm"
+HD-01093,2026-07-30,Password reset,4,"verify identity, reset, confirm"
+HD-01127,2026-07-30,Password reset,7,"verify identity, reset, confirm"
+HD-01149,2026-07-30,New-hire account setup,89,"create account, add groups, mailbox, licenses, welcome email"
+HD-01179,2026-07-30,VPN not connecting,25,reinstall client
+HD-01198,2026-07-30,VPN not connecting,25,reinstall client
+HD-01231,2026-07-30,VPN not connecting,13,ISP outage
+HD-01235,2026-07-30,VPN not connecting,27,expired certificate
+HD-01263,2026-07-30,VPN not connecting,49,home router
+HD-01268,2026-07-30,VPN not connecting,69,MFA app
+HD-01305,2026-07-30,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01311,2026-07-30,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01316,2026-07-30,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-01326,2026-07-30,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-01366,2026-07-30,Leaver account disable,48,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-01440,2026-07-30,Printer problem,9,paper jam
+HD-01470,2026-07-30,Software install request,19,not allowed
+HD-01556,2026-07-31,Password reset,8,"verify identity, reset, confirm"
+HD-01557,2026-07-31,Password reset,8,"verify identity, reset, confirm"
+HD-01564,2026-07-31,Password reset,6,"verify identity, reset, confirm"
+HD-01577,2026-07-31,Password reset,8,"verify identity, reset, confirm"
+HD-01616,2026-07-31,Password reset,6,"verify identity, reset, confirm"
+HD-01620,2026-07-31,Password reset,6,"verify identity, reset, confirm"
+HD-01662,2026-07-31,Password reset,6,"verify identity, reset, confirm"
+HD-01674,2026-07-31,Password reset,4,"verify identity, reset, confirm"
+HD-01702,2026-07-31,Password reset,3,"verify identity, reset, confirm"
+HD-01731,2026-07-31,Password reset,6,"verify identity, reset, confirm"
+HD-01768,2026-07-31,Password reset,6,"verify identity, reset, confirm"
+HD-01770,2026-07-31,Password reset,6,"verify identity, reset, confirm"
+HD-01771,2026-07-31,Password reset,7,"verify identity, reset, confirm"
+HD-01793,2026-07-31,Password reset,7,"verify identity, reset, confirm"
+HD-01844,2026-07-31,New-hire account setup,48,"create account, add groups, mailbox, licenses, welcome email"
+HD-01850,2026-07-31,New-hire account setup,74,"create account, add groups, mailbox, licenses, welcome email"
+HD-01882,2026-07-31,VPN not connecting,21,reinstall client
+HD-01899,2026-07-31,VPN not connecting,28,MFA app
+HD-01918,2026-07-31,VPN not connecting,17,reinstall client
+HD-01945,2026-07-31,VPN not connecting,15,escalate to network
+HD-01961,2026-07-31,VPN not connecting,63,home router
+HD-01964,2026-07-31,VPN not connecting,39,escalate to network
+HD-01977,2026-07-31,VPN not connecting,33,home router
+HD-02068,2026-07-31,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02108,2026-07-31,Printer problem,21,driver
+HD-02135,2026-07-31,Printer problem,34,paper jam
+HD-02179,2026-07-31,Software install request,19,needs license
+HD-02194,2026-07-31,Software install request,25,needs license
+HD-01515,2026-08-01,Password reset,5,"verify identity, reset, confirm"
+HD-01542,2026-08-01,Password reset,6,"verify identity, reset, confirm"
+HD-01672,2026-08-01,Password reset,7,"verify identity, reset, confirm"
+HD-01715,2026-08-01,Password reset,6,"verify identity, reset, confirm"
+HD-01823,2026-08-01,Password reset,6,"verify identity, reset, confirm"
+HD-01843,2026-08-01,New-hire account setup,80,"create account, add groups, mailbox, licenses, welcome email"
+HD-01917,2026-08-01,VPN not connecting,6,ISP outage
+HD-01940,2026-08-01,VPN not connecting,47,home router
+HD-01972,2026-08-01,VPN not connecting,25,ISP outage
+HD-01976,2026-08-01,VPN not connecting,37,reinstall client
+HD-02014,2026-08-01,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-02022,2026-08-01,Shared mailbox access,6,"check approval, add permission, confirm"
+HD-02161,2026-08-01,Software install request,19,needs license
+HD-02167,2026-08-01,Software install request,25,not allowed
+HD-02189,2026-08-01,Software install request,3,not allowed
+HD-02198,2026-08-01,Software install request,10,needs license
+HD-02201,2026-08-01,Software install request,11,not allowed
+HD-01522,2026-08-02,Password reset,7,"verify identity, reset, confirm"
+HD-01527,2026-08-02,Password reset,7,"verify identity, reset, confirm"
+HD-01532,2026-08-02,Password reset,6,"verify identity, reset, confirm"
+HD-01537,2026-08-02,Password reset,6,"verify identity, reset, confirm"
+HD-01643,2026-08-02,Password reset,7,"verify identity, reset, confirm"
+HD-01656,2026-08-02,Password reset,7,"verify identity, reset, confirm"
+HD-01661,2026-08-02,Password reset,7,"verify identity, reset, confirm"
+HD-01676,2026-08-02,Password reset,5,"verify identity, reset, confirm"
+HD-01681,2026-08-02,Password reset,7,"verify identity, reset, confirm"
+HD-01691,2026-08-02,Password reset,8,"verify identity, reset, confirm"
+HD-01732,2026-08-02,Password reset,5,"verify identity, reset, confirm"
+HD-01769,2026-08-02,Password reset,6,"verify identity, reset, confirm"
+HD-01802,2026-08-02,Password reset,6,"verify identity, reset, confirm"
+HD-01816,2026-08-02,Password reset,5,"verify identity, reset, confirm"
+HD-01818,2026-08-02,Password reset,4,"verify identity, reset, confirm"
+HD-01831,2026-08-02,Password reset,10,"verify identity, reset, confirm"
+HD-01875,2026-08-02,VPN not connecting,4,ISP outage
+HD-01908,2026-08-02,VPN not connecting,32,escalate to network
+HD-01934,2026-08-02,VPN not connecting,13,reinstall client
+HD-01960,2026-08-02,VPN not connecting,2,MFA app
+HD-02010,2026-08-02,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-02013,2026-08-02,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-02073,2026-08-02,Leaver account disable,45,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02096,2026-08-02,Printer problem,6,network
+HD-02115,2026-08-02,Printer problem,27,queue stuck
+HD-01516,2026-08-03,Password reset,5,"verify identity, reset, confirm"
+HD-01545,2026-08-03,Password reset,3,"verify identity, reset, confirm"
+HD-01566,2026-08-03,Password reset,5,"verify identity, reset, confirm"
+HD-01589,2026-08-03,Password reset,7,"verify identity, reset, confirm"
+HD-01599,2026-08-03,Password reset,5,"verify identity, reset, confirm"
+HD-01607,2026-08-03,Password reset,7,"verify identity, reset, confirm"
+HD-01653,2026-08-03,Password reset,7,"verify identity, reset, confirm"
+HD-01683,2026-08-03,Password reset,4,"verify identity, reset, confirm"
+HD-01690,2026-08-03,Password reset,7,"verify identity, reset, confirm"
+HD-01753,2026-08-03,Password reset,6,"verify identity, reset, confirm"
+HD-01772,2026-08-03,Password reset,7,"verify identity, reset, confirm"
+HD-01806,2026-08-03,Password reset,7,"verify identity, reset, confirm"
+HD-01815,2026-08-03,Password reset,4,"verify identity, reset, confirm"
+HD-01837,2026-08-03,Password reset,4,"verify identity, reset, confirm"
+HD-01863,2026-08-03,VPN not connecting,40,home router
+HD-01885,2026-08-03,VPN not connecting,2,expired certificate
+HD-02011,2026-08-03,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-02020,2026-08-03,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02074,2026-08-03,Leaver account disable,46,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02118,2026-08-03,Printer problem,18,replace toner
+HD-02125,2026-08-03,Printer problem,21,driver
+HD-02192,2026-08-03,Software install request,22,needs license
+HD-01499,2026-08-04,Password reset,8,"verify identity, reset, confirm"
+HD-01504,2026-08-04,Password reset,4,"verify identity, reset, confirm"
+HD-01555,2026-08-04,Password reset,5,"verify identity, reset, confirm"
+HD-01586,2026-08-04,Password reset,4,"verify identity, reset, confirm"
+HD-01664,2026-08-04,Password reset,4,"verify identity, reset, confirm"
+HD-01719,2026-08-04,Password reset,8,"verify identity, reset, confirm"
+HD-01721,2026-08-04,Password reset,7,"verify identity, reset, confirm"
+HD-01723,2026-08-04,Password reset,6,"verify identity, reset, confirm"
+HD-01752,2026-08-04,Password reset,8,"verify identity, reset, confirm"
+HD-01773,2026-08-04,Password reset,6,"verify identity, reset, confirm"
+HD-01779,2026-08-04,Password reset,7,"verify identity, reset, confirm"
+HD-01789,2026-08-04,Password reset,7,"verify identity, reset, confirm"
+HD-01798,2026-08-04,Password reset,7,"verify identity, reset, confirm"
+HD-01803,2026-08-04,Password reset,7,"verify identity, reset, confirm"
+HD-01822,2026-08-04,Password reset,5,"verify identity, reset, confirm"
+HD-01946,2026-08-04,VPN not connecting,3,ISP outage
+HD-01966,2026-08-04,VPN not connecting,20,ISP outage
+HD-01969,2026-08-04,VPN not connecting,17,MFA app
+HD-01975,2026-08-04,VPN not connecting,2,home router
+HD-02007,2026-08-04,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-02029,2026-08-04,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-02048,2026-08-04,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-02081,2026-08-04,Leaver account disable,37,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02114,2026-08-04,Printer problem,32,paper jam
+HD-02121,2026-08-04,Printer problem,28,driver
+HD-02130,2026-08-04,Printer problem,16,paper jam
+HD-02142,2026-08-04,Printer problem,16,queue stuck
+HD-02168,2026-08-04,Software install request,35,needs license
+HD-02170,2026-08-04,Software install request,11,approved package
+HD-01571,2026-08-05,Password reset,6,"verify identity, reset, confirm"
+HD-01588,2026-08-05,Password reset,7,"verify identity, reset, confirm"
+HD-01613,2026-08-05,Password reset,5,"verify identity, reset, confirm"
+HD-01617,2026-08-05,Password reset,7,"verify identity, reset, confirm"
+HD-01648,2026-08-05,Password reset,7,"verify identity, reset, confirm"
+HD-01658,2026-08-05,Password reset,8,"verify identity, reset, confirm"
+HD-01716,2026-08-05,Password reset,5,"verify identity, reset, confirm"
+HD-01725,2026-08-05,Password reset,7,"verify identity, reset, confirm"
+HD-01739,2026-08-05,Password reset,7,"verify identity, reset, confirm"
+HD-01827,2026-08-05,Password reset,8,"verify identity, reset, confirm"
+HD-01828,2026-08-05,Password reset,4,"verify identity, reset, confirm"
+HD-01834,2026-08-05,Password reset,5,"verify identity, reset, confirm"
+HD-01883,2026-08-05,VPN not connecting,3,MFA app
+HD-01896,2026-08-05,VPN not connecting,58,reinstall client
+HD-01909,2026-08-05,VPN not connecting,2,escalate to network
+HD-01924,2026-08-05,VPN not connecting,40,ISP outage
+HD-01926,2026-08-05,VPN not connecting,10,expired certificate
+HD-01933,2026-08-05,VPN not connecting,31,expired certificate
+HD-01944,2026-08-05,VPN not connecting,2,escalate to network
+HD-01979,2026-08-05,VPN not connecting,13,reinstall client
+HD-01980,2026-08-05,VPN not connecting,33,expired certificate
+HD-01985,2026-08-05,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-01994,2026-08-05,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-01995,2026-08-05,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-02004,2026-08-05,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-02041,2026-08-05,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02046,2026-08-05,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-02069,2026-08-05,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-02078,2026-08-05,Leaver account disable,33,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02098,2026-08-05,Printer problem,14,queue stuck
+HD-02129,2026-08-05,Printer problem,33,paper jam
+HD-02147,2026-08-05,Printer problem,29,paper jam
+HD-01511,2026-08-06,Password reset,6,"verify identity, reset, confirm"
+HD-01518,2026-08-06,Password reset,3,"verify identity, reset, confirm"
+HD-01529,2026-08-06,Password reset,7,"verify identity, reset, confirm"
+HD-01535,2026-08-06,Password reset,5,"verify identity, reset, confirm"
+HD-01538,2026-08-06,Password reset,4,"verify identity, reset, confirm"
+HD-01560,2026-08-06,Password reset,7,"verify identity, reset, confirm"
+HD-01597,2026-08-06,Password reset,6,"verify identity, reset, confirm"
+HD-01628,2026-08-06,Password reset,4,"verify identity, reset, confirm"
+HD-01632,2026-08-06,Password reset,5,"verify identity, reset, confirm"
+HD-01686,2026-08-06,Password reset,7,"verify identity, reset, confirm"
+HD-01713,2026-08-06,Password reset,5,"verify identity, reset, confirm"
+HD-01743,2026-08-06,Password reset,4,"verify identity, reset, confirm"
+HD-01748,2026-08-06,Password reset,5,"verify identity, reset, confirm"
+HD-01766,2026-08-06,Password reset,8,"verify identity, reset, confirm"
+HD-01786,2026-08-06,Password reset,6,"verify identity, reset, confirm"
+HD-01790,2026-08-06,Password reset,7,"verify identity, reset, confirm"
+HD-01805,2026-08-06,Password reset,5,"verify identity, reset, confirm"
+HD-01878,2026-08-06,VPN not connecting,12,escalate to network
+HD-01890,2026-08-06,VPN not connecting,2,MFA app
+HD-01923,2026-08-06,VPN not connecting,58,expired certificate
+HD-01927,2026-08-06,VPN not connecting,8,MFA app
+HD-01932,2026-08-06,VPN not connecting,2,MFA app
+HD-02001,2026-08-06,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-02017,2026-08-06,Shared mailbox access,17,"check approval, add permission, confirm"
+HD-02026,2026-08-06,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-02036,2026-08-06,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02063,2026-08-06,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02093,2026-08-06,Printer problem,23,queue stuck
+HD-02153,2026-08-06,Software install request,29,not allowed
+HD-02175,2026-08-06,Software install request,24,approved package
+HD-02184,2026-08-06,Software install request,24,not allowed
+HD-01520,2026-08-07,Password reset,6,"verify identity, reset, confirm"
+HD-01525,2026-08-07,Password reset,8,"verify identity, reset, confirm"
+HD-01579,2026-08-07,Password reset,3,"verify identity, reset, confirm"
+HD-01638,2026-08-07,Password reset,4,"verify identity, reset, confirm"
+HD-01673,2026-08-07,Password reset,7,"verify identity, reset, confirm"
+HD-01709,2026-08-07,Password reset,7,"verify identity, reset, confirm"
+HD-01722,2026-08-07,Password reset,5,"verify identity, reset, confirm"
+HD-01783,2026-08-07,Password reset,5,"verify identity, reset, confirm"
+HD-01791,2026-08-07,Password reset,6,"verify identity, reset, confirm"
+HD-01846,2026-08-07,New-hire account setup,71,"create account, add groups, mailbox, licenses, welcome email"
+HD-01877,2026-08-07,VPN not connecting,49,expired certificate
+HD-01912,2026-08-07,VPN not connecting,2,expired certificate
+HD-02039,2026-08-07,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02086,2026-08-07,Leaver account disable,33,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02087,2026-08-07,Leaver account disable,41,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02088,2026-08-07,Leaver account disable,40,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02112,2026-08-07,Printer problem,27,paper jam
+HD-02187,2026-08-07,Software install request,29,needs license
+HD-02195,2026-08-07,Software install request,18,not allowed
+HD-01585,2026-08-08,Password reset,5,"verify identity, reset, confirm"
+HD-01619,2026-08-08,Password reset,4,"verify identity, reset, confirm"
+HD-01671,2026-08-08,Password reset,7,"verify identity, reset, confirm"
+HD-01679,2026-08-08,Password reset,6,"verify identity, reset, confirm"
+HD-01728,2026-08-08,Password reset,8,"verify identity, reset, confirm"
+HD-01777,2026-08-08,Password reset,7,"verify identity, reset, confirm"
+HD-01778,2026-08-08,Password reset,8,"verify identity, reset, confirm"
+HD-01854,2026-08-08,New-hire account setup,50,"create account, add groups, mailbox, licenses, welcome email"
+HD-01905,2026-08-08,VPN not connecting,28,MFA app
+HD-01906,2026-08-08,VPN not connecting,28,escalate to network
+HD-01916,2026-08-08,VPN not connecting,38,MFA app
+HD-01953,2026-08-08,VPN not connecting,49,home router
+HD-01967,2026-08-08,VPN not connecting,40,reinstall client
+HD-01983,2026-08-08,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-02005,2026-08-08,Shared mailbox access,17,"check approval, add permission, confirm"
+HD-02016,2026-08-08,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02024,2026-08-08,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02033,2026-08-08,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-02064,2026-08-08,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-02071,2026-08-08,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-02080,2026-08-08,Leaver account disable,33,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02160,2026-08-08,Software install request,13,needs license
+HD-02199,2026-08-08,Software install request,20,needs license
+HD-02206,2026-08-08,Software install request,22,approved package
+HD-01541,2026-08-09,Password reset,8,"verify identity, reset, confirm"
+HD-01604,2026-08-09,Password reset,6,"verify identity, reset, confirm"
+HD-01667,2026-08-09,Password reset,3,"verify identity, reset, confirm"
+HD-01706,2026-08-09,Password reset,6,"verify identity, reset, confirm"
+HD-01869,2026-08-09,VPN not connecting,49,escalate to network
+HD-01884,2026-08-09,VPN not connecting,43,home router
+HD-01925,2026-08-09,VPN not connecting,11,home router
+HD-02103,2026-08-09,Printer problem,5,paper jam
+HD-02141,2026-08-09,Printer problem,2,queue stuck
+HD-02169,2026-08-09,Software install request,10,needs license
+HD-02186,2026-08-09,Software install request,33,approved package
+HD-02207,2026-08-09,Software install request,6,needs license
+HD-01517,2026-08-10,Password reset,6,"verify identity, reset, confirm"
+HD-01562,2026-08-10,Password reset,4,"verify identity, reset, confirm"
+HD-01651,2026-08-10,Password reset,6,"verify identity, reset, confirm"
+HD-01758,2026-08-10,Password reset,7,"verify identity, reset, confirm"
+HD-01774,2026-08-10,Password reset,7,"verify identity, reset, confirm"
+HD-01780,2026-08-10,Password reset,5,"verify identity, reset, confirm"
+HD-01826,2026-08-10,Password reset,7,"verify identity, reset, confirm"
+HD-01840,2026-08-10,New-hire account setup,70,"create account, add groups, mailbox, licenses, welcome email"
+HD-01861,2026-08-10,New-hire account setup,57,"create account, add groups, mailbox, licenses, welcome email"
+HD-01928,2026-08-10,VPN not connecting,39,ISP outage
+HD-01999,2026-08-10,Shared mailbox access,18,"check approval, add permission, confirm"
+HD-02000,2026-08-10,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02003,2026-08-10,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02028,2026-08-10,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02031,2026-08-10,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-02050,2026-08-10,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-02051,2026-08-10,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-02095,2026-08-10,Printer problem,9,queue stuck
+HD-02164,2026-08-10,Software install request,19,not allowed
+HD-02173,2026-08-10,Software install request,41,approved package
+HD-02190,2026-08-10,Software install request,4,approved package
+HD-01509,2026-08-11,Password reset,7,"verify identity, reset, confirm"
+HD-01546,2026-08-11,Password reset,6,"verify identity, reset, confirm"
+HD-01551,2026-08-11,Password reset,5,"verify identity, reset, confirm"
+HD-01603,2026-08-11,Password reset,3,"verify identity, reset, confirm"
+HD-01663,2026-08-11,Password reset,9,"verify identity, reset, confirm"
+HD-01665,2026-08-11,Password reset,8,"verify identity, reset, confirm"
+HD-01750,2026-08-11,Password reset,6,"verify identity, reset, confirm"
+HD-01757,2026-08-11,Password reset,4,"verify identity, reset, confirm"
+HD-01763,2026-08-11,Password reset,8,"verify identity, reset, confirm"
+HD-01829,2026-08-11,Password reset,8,"verify identity, reset, confirm"
+HD-01848,2026-08-11,New-hire account setup,50,"create account, add groups, mailbox, licenses, welcome email"
+HD-01865,2026-08-11,VPN not connecting,32,reinstall client
+HD-01887,2026-08-11,VPN not connecting,2,escalate to network
+HD-01898,2026-08-11,VPN not connecting,33,MFA app
+HD-01936,2026-08-11,VPN not connecting,24,escalate to network
+HD-01959,2026-08-11,VPN not connecting,9,ISP outage
+HD-01981,2026-08-11,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-02023,2026-08-11,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02056,2026-08-11,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-02067,2026-08-11,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-02079,2026-08-11,Leaver account disable,44,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02111,2026-08-11,Printer problem,12,queue stuck
+HD-02127,2026-08-11,Printer problem,31,replace toner
+HD-02143,2026-08-11,Printer problem,2,driver
+HD-02155,2026-08-11,Software install request,10,approved package
+HD-02172,2026-08-11,Software install request,17,approved package
+HD-02181,2026-08-11,Software install request,35,approved package
+HD-01498,2026-08-12,Password reset,7,"verify identity, reset, confirm"
+HD-01524,2026-08-12,Password reset,3,"verify identity, reset, confirm"
+HD-01582,2026-08-12,Password reset,6,"verify identity, reset, confirm"
+HD-01659,2026-08-12,Password reset,6,"verify identity, reset, confirm"
+HD-01699,2026-08-12,Password reset,5,"verify identity, reset, confirm"
+HD-01707,2026-08-12,Password reset,4,"verify identity, reset, confirm"
+HD-01760,2026-08-12,Password reset,3,"verify identity, reset, confirm"
+HD-01800,2026-08-12,Password reset,5,"verify identity, reset, confirm"
+HD-01835,2026-08-12,Password reset,5,"verify identity, reset, confirm"
+HD-01849,2026-08-12,New-hire account setup,66,"create account, add groups, mailbox, licenses, welcome email"
+HD-01855,2026-08-12,New-hire account setup,61,"create account, add groups, mailbox, licenses, welcome email"
+HD-01935,2026-08-12,VPN not connecting,43,reinstall client
+HD-01950,2026-08-12,VPN not connecting,15,expired certificate
+HD-01957,2026-08-12,VPN not connecting,22,MFA app
+HD-01982,2026-08-12,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-02042,2026-08-12,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-02113,2026-08-12,Printer problem,2,paper jam
+HD-02117,2026-08-12,Printer problem,2,driver
+HD-02180,2026-08-12,Software install request,27,not allowed
+HD-02197,2026-08-12,Software install request,25,not allowed
+HD-02202,2026-08-12,Software install request,9,approved package
+HD-01521,2026-08-13,Password reset,6,"verify identity, reset, confirm"
+HD-01626,2026-08-13,Password reset,5,"verify identity, reset, confirm"
+HD-01634,2026-08-13,Password reset,5,"verify identity, reset, confirm"
+HD-01649,2026-08-13,Password reset,5,"verify identity, reset, confirm"
+HD-01678,2026-08-13,Password reset,5,"verify identity, reset, confirm"
+HD-01684,2026-08-13,Password reset,5,"verify identity, reset, confirm"
+HD-01726,2026-08-13,Password reset,7,"verify identity, reset, confirm"
+HD-01733,2026-08-13,Password reset,10,"verify identity, reset, confirm"
+HD-01738,2026-08-13,Password reset,9,"verify identity, reset, confirm"
+HD-01747,2026-08-13,Password reset,5,"verify identity, reset, confirm"
+HD-01775,2026-08-13,Password reset,7,"verify identity, reset, confirm"
+HD-01810,2026-08-13,Password reset,5,"verify identity, reset, confirm"
+HD-01888,2026-08-13,VPN not connecting,43,reinstall client
+HD-01971,2026-08-13,VPN not connecting,22,expired certificate
+HD-01973,2026-08-13,VPN not connecting,2,reinstall client
+HD-01997,2026-08-13,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-02037,2026-08-13,Shared mailbox access,16,"check approval, add permission, confirm"
+HD-02059,2026-08-13,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-02065,2026-08-13,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-02075,2026-08-13,Leaver account disable,23,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02077,2026-08-13,Leaver account disable,21,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02089,2026-08-13,Leaver account disable,23,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02099,2026-08-13,Printer problem,4,network
+HD-02100,2026-08-13,Printer problem,45,driver
+HD-02106,2026-08-13,Printer problem,24,queue stuck
+HD-02146,2026-08-13,Printer problem,18,network
+HD-01512,2026-08-14,Password reset,5,"verify identity, reset, confirm"
+HD-01514,2026-08-14,Password reset,4,"verify identity, reset, confirm"
+HD-01567,2026-08-14,Password reset,6,"verify identity, reset, confirm"
+HD-01581,2026-08-14,Password reset,6,"verify identity, reset, confirm"
+HD-01614,2026-08-14,Password reset,6,"verify identity, reset, confirm"
+HD-01627,2026-08-14,Password reset,5,"verify identity, reset, confirm"
+HD-01650,2026-08-14,Password reset,9,"verify identity, reset, confirm"
+HD-01675,2026-08-14,Password reset,6,"verify identity, reset, confirm"
+HD-01680,2026-08-14,Password reset,3,"verify identity, reset, confirm"
+HD-01703,2026-08-14,Password reset,4,"verify identity, reset, confirm"
+HD-01735,2026-08-14,Password reset,7,"verify identity, reset, confirm"
+HD-01746,2026-08-14,Password reset,9,"verify identity, reset, confirm"
+HD-01811,2026-08-14,Password reset,6,"verify identity, reset, confirm"
+HD-01876,2026-08-14,VPN not connecting,2,escalate to network
+HD-01907,2026-08-14,VPN not connecting,41,reinstall client
+HD-01987,2026-08-14,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-01990,2026-08-14,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-02012,2026-08-14,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-02019,2026-08-14,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02025,2026-08-14,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-02052,2026-08-14,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02091,2026-08-14,Printer problem,28,paper jam
+HD-02139,2026-08-14,Printer problem,38,network
+HD-02154,2026-08-14,Software install request,30,needs license
+HD-02178,2026-08-14,Software install request,2,needs license
+HD-01682,2026-08-15,Password reset,6,"verify identity, reset, confirm"
+HD-01710,2026-08-15,Password reset,4,"verify identity, reset, confirm"
+HD-01736,2026-08-15,Password reset,5,"verify identity, reset, confirm"
+HD-01756,2026-08-15,Password reset,3,"verify identity, reset, confirm"
+HD-01833,2026-08-15,Password reset,5,"verify identity, reset, confirm"
+HD-01892,2026-08-15,VPN not connecting,2,escalate to network
+HD-01929,2026-08-15,VPN not connecting,39,ISP outage
+HD-01931,2026-08-15,VPN not connecting,22,MFA app
+HD-02032,2026-08-15,Shared mailbox access,17,"check approval, add permission, confirm"
+HD-02054,2026-08-15,Shared mailbox access,4,"check approval, add permission, confirm"
+HD-02166,2026-08-15,Software install request,26,needs license
+HD-01496,2026-08-16,Password reset,8,"verify identity, reset, confirm"
+HD-01513,2026-08-16,Password reset,5,"verify identity, reset, confirm"
+HD-01550,2026-08-16,Password reset,4,"verify identity, reset, confirm"
+HD-01592,2026-08-16,Password reset,4,"verify identity, reset, confirm"
+HD-01608,2026-08-16,Password reset,3,"verify identity, reset, confirm"
+HD-01666,2026-08-16,Password reset,4,"verify identity, reset, confirm"
+HD-01685,2026-08-16,Password reset,6,"verify identity, reset, confirm"
+HD-01693,2026-08-16,Password reset,6,"verify identity, reset, confirm"
+HD-01724,2026-08-16,Password reset,7,"verify identity, reset, confirm"
+HD-01734,2026-08-16,Password reset,5,"verify identity, reset, confirm"
+HD-01754,2026-08-16,Password reset,7,"verify identity, reset, confirm"
+HD-01792,2026-08-16,Password reset,4,"verify identity, reset, confirm"
+HD-01808,2026-08-16,Password reset,6,"verify identity, reset, confirm"
+HD-01821,2026-08-16,Password reset,3,"verify identity, reset, confirm"
+HD-01838,2026-08-16,New-hire account setup,67,"create account, add groups, mailbox, licenses, welcome email"
+HD-01901,2026-08-16,VPN not connecting,2,ISP outage
+HD-01941,2026-08-16,VPN not connecting,2,escalate to network
+HD-01954,2026-08-16,VPN not connecting,42,MFA app
+HD-02060,2026-08-16,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-02066,2026-08-16,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02083,2026-08-16,Leaver account disable,34,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02104,2026-08-16,Printer problem,17,driver
+HD-02105,2026-08-16,Printer problem,10,driver
+HD-02191,2026-08-16,Software install request,19,needs license
+HD-01539,2026-08-17,Password reset,7,"verify identity, reset, confirm"
+HD-01591,2026-08-17,Password reset,6,"verify identity, reset, confirm"
+HD-01596,2026-08-17,Password reset,6,"verify identity, reset, confirm"
+HD-01600,2026-08-17,Password reset,4,"verify identity, reset, confirm"
+HD-01621,2026-08-17,Password reset,6,"verify identity, reset, confirm"
+HD-01644,2026-08-17,Password reset,7,"verify identity, reset, confirm"
+HD-01645,2026-08-17,Password reset,6,"verify identity, reset, confirm"
+HD-01813,2026-08-17,Password reset,6,"verify identity, reset, confirm"
+HD-01856,2026-08-17,New-hire account setup,74,"create account, add groups, mailbox, licenses, welcome email"
+HD-01922,2026-08-17,VPN not connecting,7,expired certificate
+HD-01939,2026-08-17,VPN not connecting,62,reinstall client
+HD-01949,2026-08-17,VPN not connecting,19,MFA app
+HD-01970,2026-08-17,VPN not connecting,34,expired certificate
+HD-01989,2026-08-17,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02055,2026-08-17,Shared mailbox access,15,"check approval, add permission, confirm"
+HD-02084,2026-08-17,Leaver account disable,29,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02110,2026-08-17,Printer problem,24,queue stuck
+HD-02131,2026-08-17,Printer problem,14,driver
+HD-02140,2026-08-17,Printer problem,14,driver
+HD-02150,2026-08-17,Printer problem,29,replace toner
+HD-02151,2026-08-17,Printer problem,14,paper jam
+HD-01497,2026-08-18,Password reset,6,"verify identity, reset, confirm"
+HD-01523,2026-08-18,Password reset,6,"verify identity, reset, confirm"
+HD-01528,2026-08-18,Password reset,7,"verify identity, reset, confirm"
+HD-01568,2026-08-18,Password reset,4,"verify identity, reset, confirm"
+HD-01570,2026-08-18,Password reset,6,"verify identity, reset, confirm"
+HD-01578,2026-08-18,Password reset,7,"verify identity, reset, confirm"
+HD-01717,2026-08-18,Password reset,8,"verify identity, reset, confirm"
+HD-01785,2026-08-18,Password reset,7,"verify identity, reset, confirm"
+HD-01873,2026-08-18,VPN not connecting,2,reinstall client
+HD-01881,2026-08-18,VPN not connecting,23,ISP outage
+HD-01913,2026-08-18,VPN not connecting,2,escalate to network
+HD-01948,2026-08-18,VPN not connecting,12,expired certificate
+HD-02002,2026-08-18,Shared mailbox access,17,"check approval, add permission, confirm"
+HD-02009,2026-08-18,Shared mailbox access,6,"check approval, add permission, confirm"
+HD-02045,2026-08-18,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-02049,2026-08-18,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-02053,2026-08-18,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02082,2026-08-18,Leaver account disable,39,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02101,2026-08-18,Printer problem,25,driver
+HD-02119,2026-08-18,Printer problem,22,network
+HD-02126,2026-08-18,Printer problem,8,queue stuck
+HD-02137,2026-08-18,Printer problem,5,network
+HD-02188,2026-08-18,Software install request,24,approved package
+HD-01505,2026-08-19,Password reset,4,"verify identity, reset, confirm"
+HD-01507,2026-08-19,Password reset,7,"verify identity, reset, confirm"
+HD-01530,2026-08-19,Password reset,7,"verify identity, reset, confirm"
+HD-01576,2026-08-19,Password reset,4,"verify identity, reset, confirm"
+HD-01605,2026-08-19,Password reset,7,"verify identity, reset, confirm"
+HD-01635,2026-08-19,Password reset,2,"verify identity, reset, confirm"
+HD-01636,2026-08-19,Password reset,5,"verify identity, reset, confirm"
+HD-01642,2026-08-19,Password reset,7,"verify identity, reset, confirm"
+HD-01712,2026-08-19,Password reset,7,"verify identity, reset, confirm"
+HD-01720,2026-08-19,Password reset,4,"verify identity, reset, confirm"
+HD-01788,2026-08-19,Password reset,8,"verify identity, reset, confirm"
+HD-01796,2026-08-19,Password reset,6,"verify identity, reset, confirm"
+HD-01809,2026-08-19,Password reset,7,"verify identity, reset, confirm"
+HD-01845,2026-08-19,New-hire account setup,73,"create account, add groups, mailbox, licenses, welcome email"
+HD-01866,2026-08-19,VPN not connecting,59,expired certificate
+HD-01874,2026-08-19,VPN not connecting,2,MFA app
+HD-01894,2026-08-19,VPN not connecting,121,MFA app
+HD-01943,2026-08-19,VPN not connecting,15,home router
+HD-01952,2026-08-19,VPN not connecting,15,ISP outage
+HD-01958,2026-08-19,VPN not connecting,2,reinstall client
+HD-01991,2026-08-19,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-02027,2026-08-19,Shared mailbox access,6,"check approval, add permission, confirm"
+HD-02057,2026-08-19,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02092,2026-08-19,Printer problem,17,driver
+HD-02144,2026-08-19,Printer problem,17,queue stuck
+HD-02162,2026-08-19,Software install request,8,needs license
+HD-02183,2026-08-19,Software install request,25,not allowed
+HD-02185,2026-08-19,Software install request,32,approved package
+HD-01540,2026-08-20,Password reset,7,"verify identity, reset, confirm"
+HD-01572,2026-08-20,Password reset,5,"verify identity, reset, confirm"
+HD-01631,2026-08-20,Password reset,5,"verify identity, reset, confirm"
+HD-01640,2026-08-20,Password reset,6,"verify identity, reset, confirm"
+HD-01641,2026-08-20,Password reset,10,"verify identity, reset, confirm"
+HD-01660,2026-08-20,Password reset,8,"verify identity, reset, confirm"
+HD-01689,2026-08-20,Password reset,5,"verify identity, reset, confirm"
+HD-01694,2026-08-20,Password reset,5,"verify identity, reset, confirm"
+HD-01695,2026-08-20,Password reset,5,"verify identity, reset, confirm"
+HD-01740,2026-08-20,Password reset,6,"verify identity, reset, confirm"
+HD-01755,2026-08-20,Password reset,7,"verify identity, reset, confirm"
+HD-01762,2026-08-20,Password reset,6,"verify identity, reset, confirm"
+HD-01764,2026-08-20,Password reset,6,"verify identity, reset, confirm"
+HD-01795,2026-08-20,Password reset,6,"verify identity, reset, confirm"
+HD-01868,2026-08-20,VPN not connecting,2,ISP outage
+HD-01870,2026-08-20,VPN not connecting,48,home router
+HD-01880,2026-08-20,VPN not connecting,31,MFA app
+HD-01903,2026-08-20,VPN not connecting,39,ISP outage
+HD-01921,2026-08-20,VPN not connecting,36,expired certificate
+HD-01938,2026-08-20,VPN not connecting,51,MFA app
+HD-01956,2026-08-20,VPN not connecting,36,home router
+HD-01974,2026-08-20,VPN not connecting,52,MFA app
+HD-01986,2026-08-20,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-02158,2026-08-20,Software install request,20,needs license
+HD-01500,2026-08-21,Password reset,7,"verify identity, reset, confirm"
+HD-01552,2026-08-21,Password reset,9,"verify identity, reset, confirm"
+HD-01594,2026-08-21,Password reset,5,"verify identity, reset, confirm"
+HD-01595,2026-08-21,Password reset,6,"verify identity, reset, confirm"
+HD-01611,2026-08-21,Password reset,6,"verify identity, reset, confirm"
+HD-01657,2026-08-21,Password reset,6,"verify identity, reset, confirm"
+HD-01696,2026-08-21,Password reset,6,"verify identity, reset, confirm"
+HD-01698,2026-08-21,Password reset,4,"verify identity, reset, confirm"
+HD-01708,2026-08-21,Password reset,7,"verify identity, reset, confirm"
+HD-01711,2026-08-21,Password reset,8,"verify identity, reset, confirm"
+HD-01741,2026-08-21,Password reset,7,"verify identity, reset, confirm"
+HD-01745,2026-08-21,Password reset,5,"verify identity, reset, confirm"
+HD-01759,2026-08-21,Password reset,8,"verify identity, reset, confirm"
+HD-01797,2026-08-21,Password reset,7,"verify identity, reset, confirm"
+HD-01807,2026-08-21,Password reset,4,"verify identity, reset, confirm"
+HD-01819,2026-08-21,Password reset,6,"verify identity, reset, confirm"
+HD-01842,2026-08-21,New-hire account setup,59,"create account, add groups, mailbox, licenses, welcome email"
+HD-01857,2026-08-21,New-hire account setup,75,"create account, add groups, mailbox, licenses, welcome email"
+HD-01920,2026-08-21,VPN not connecting,9,expired certificate
+HD-01984,2026-08-21,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02072,2026-08-21,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-02090,2026-08-21,Printer problem,19,paper jam
+HD-02107,2026-08-21,Printer problem,8,replace toner
+HD-02109,2026-08-21,Printer problem,11,paper jam
+HD-02122,2026-08-21,Printer problem,30,paper jam
+HD-02132,2026-08-21,Printer problem,2,queue stuck
+HD-02134,2026-08-21,Printer problem,35,driver
+HD-02145,2026-08-21,Printer problem,2,replace toner
+HD-01506,2026-08-22,Password reset,8,"verify identity, reset, confirm"
+HD-01510,2026-08-22,Password reset,5,"verify identity, reset, confirm"
+HD-01573,2026-08-22,Password reset,4,"verify identity, reset, confirm"
+HD-01574,2026-08-22,Password reset,7,"verify identity, reset, confirm"
+HD-01593,2026-08-22,Password reset,5,"verify identity, reset, confirm"
+HD-01598,2026-08-22,Password reset,5,"verify identity, reset, confirm"
+HD-01633,2026-08-22,Password reset,9,"verify identity, reset, confirm"
+HD-01639,2026-08-22,Password reset,9,"verify identity, reset, confirm"
+HD-01692,2026-08-22,Password reset,8,"verify identity, reset, confirm"
+HD-01701,2026-08-22,Password reset,7,"verify identity, reset, confirm"
+HD-01730,2026-08-22,Password reset,6,"verify identity, reset, confirm"
+HD-01742,2026-08-22,Password reset,6,"verify identity, reset, confirm"
+HD-01825,2026-08-22,Password reset,5,"verify identity, reset, confirm"
+HD-01879,2026-08-22,VPN not connecting,42,reinstall client
+HD-01915,2026-08-22,VPN not connecting,42,expired certificate
+HD-01937,2026-08-22,VPN not connecting,6,ISP outage
+HD-01942,2026-08-22,VPN not connecting,46,ISP outage
+HD-01963,2026-08-22,VPN not connecting,61,ISP outage
+HD-01978,2026-08-22,VPN not connecting,21,ISP outage
+HD-02058,2026-08-22,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-02123,2026-08-22,Printer problem,34,paper jam
+HD-02128,2026-08-22,Printer problem,41,queue stuck
+HD-02133,2026-08-22,Printer problem,37,paper jam
+HD-02159,2026-08-22,Software install request,14,approved package
+HD-02171,2026-08-22,Software install request,43,approved package
+HD-01536,2026-08-23,Password reset,6,"verify identity, reset, confirm"
+HD-01601,2026-08-23,Password reset,6,"verify identity, reset, confirm"
+HD-01646,2026-08-23,Password reset,2,"verify identity, reset, confirm"
+HD-01700,2026-08-23,Password reset,9,"verify identity, reset, confirm"
+HD-01729,2026-08-23,Password reset,5,"verify identity, reset, confirm"
+HD-01767,2026-08-23,Password reset,5,"verify identity, reset, confirm"
+HD-01794,2026-08-23,Password reset,8,"verify identity, reset, confirm"
+HD-01832,2026-08-23,Password reset,8,"verify identity, reset, confirm"
+HD-01836,2026-08-23,Password reset,7,"verify identity, reset, confirm"
+HD-01841,2026-08-23,New-hire account setup,70,"create account, add groups, mailbox, licenses, welcome email"
+HD-01862,2026-08-23,VPN not connecting,17,reinstall client
+HD-01872,2026-08-23,VPN not connecting,45,home router
+HD-01891,2026-08-23,VPN not connecting,86,expired certificate
+HD-01914,2026-08-23,VPN not connecting,45,MFA app
+HD-01968,2026-08-23,VPN not connecting,73,reinstall client
+HD-01998,2026-08-23,Shared mailbox access,9,"check approval, add permission, confirm"
+HD-02021,2026-08-23,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-02038,2026-08-23,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-02085,2026-08-23,Leaver account disable,38,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02165,2026-08-23,Software install request,25,approved package
+HD-01531,2026-08-24,Password reset,7,"verify identity, reset, confirm"
+HD-01533,2026-08-24,Password reset,4,"verify identity, reset, confirm"
+HD-01554,2026-08-24,Password reset,6,"verify identity, reset, confirm"
+HD-01559,2026-08-24,Password reset,4,"verify identity, reset, confirm"
+HD-01563,2026-08-24,Password reset,4,"verify identity, reset, confirm"
+HD-01569,2026-08-24,Password reset,5,"verify identity, reset, confirm"
+HD-01583,2026-08-24,Password reset,9,"verify identity, reset, confirm"
+HD-01587,2026-08-24,Password reset,6,"verify identity, reset, confirm"
+HD-01606,2026-08-24,Password reset,6,"verify identity, reset, confirm"
+HD-01618,2026-08-24,Password reset,4,"verify identity, reset, confirm"
+HD-01637,2026-08-24,Password reset,4,"verify identity, reset, confirm"
+HD-01670,2026-08-24,Password reset,5,"verify identity, reset, confirm"
+HD-01697,2026-08-24,Password reset,4,"verify identity, reset, confirm"
+HD-01718,2026-08-24,Password reset,7,"verify identity, reset, confirm"
+HD-01751,2026-08-24,Password reset,5,"verify identity, reset, confirm"
+HD-01781,2026-08-24,Password reset,6,"verify identity, reset, confirm"
+HD-01801,2026-08-24,Password reset,8,"verify identity, reset, confirm"
+HD-01814,2026-08-24,Password reset,9,"verify identity, reset, confirm"
+HD-01851,2026-08-24,New-hire account setup,54,"create account, add groups, mailbox, licenses, welcome email"
+HD-01930,2026-08-24,VPN not connecting,51,home router
+HD-02018,2026-08-24,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-02035,2026-08-24,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-02061,2026-08-24,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-02094,2026-08-24,Printer problem,20,paper jam
+HD-02097,2026-08-24,Printer problem,28,driver
+HD-02148,2026-08-24,Printer problem,21,replace toner
+HD-02149,2026-08-24,Printer problem,7,network
+HD-02156,2026-08-24,Software install request,13,approved package
+HD-02176,2026-08-24,Software install request,23,approved package
+HD-02182,2026-08-24,Software install request,19,approved package
+HD-02200,2026-08-24,Software install request,19,approved package
+HD-02203,2026-08-24,Software install request,24,not allowed
+HD-01526,2026-08-25,Password reset,5,"verify identity, reset, confirm"
+HD-01534,2026-08-25,Password reset,6,"verify identity, reset, confirm"
+HD-01544,2026-08-25,Password reset,5,"verify identity, reset, confirm"
+HD-01548,2026-08-25,Password reset,5,"verify identity, reset, confirm"
+HD-01624,2026-08-25,Password reset,7,"verify identity, reset, confirm"
+HD-01654,2026-08-25,Password reset,5,"verify identity, reset, confirm"
+HD-01688,2026-08-25,Password reset,6,"verify identity, reset, confirm"
+HD-01714,2026-08-25,Password reset,5,"verify identity, reset, confirm"
+HD-01727,2026-08-25,Password reset,8,"verify identity, reset, confirm"
+HD-01744,2026-08-25,Password reset,7,"verify identity, reset, confirm"
+HD-01784,2026-08-25,Password reset,8,"verify identity, reset, confirm"
+HD-01787,2026-08-25,Password reset,4,"verify identity, reset, confirm"
+HD-01860,2026-08-25,New-hire account setup,47,"create account, add groups, mailbox, licenses, welcome email"
+HD-01886,2026-08-25,VPN not connecting,25,expired certificate
+HD-01904,2026-08-25,VPN not connecting,38,escalate to network
+HD-01910,2026-08-25,VPN not connecting,27,MFA app
+HD-01947,2026-08-25,VPN not connecting,2,home router
+HD-01955,2026-08-25,VPN not connecting,14,home router
+HD-01965,2026-08-25,VPN not connecting,33,expired certificate
+HD-01988,2026-08-25,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-02124,2026-08-25,Printer problem,55,paper jam
+HD-02157,2026-08-25,Software install request,31,needs license
+HD-02163,2026-08-25,Software install request,19,approved package
+HD-02205,2026-08-25,Software install request,25,approved package
+HD-01519,2026-08-26,Password reset,5,"verify identity, reset, confirm"
+HD-01553,2026-08-26,Password reset,6,"verify identity, reset, confirm"
+HD-01558,2026-08-26,Password reset,7,"verify identity, reset, confirm"
+HD-01625,2026-08-26,Password reset,6,"verify identity, reset, confirm"
+HD-01652,2026-08-26,Password reset,6,"verify identity, reset, confirm"
+HD-01705,2026-08-26,Password reset,6,"verify identity, reset, confirm"
+HD-01761,2026-08-26,Password reset,9,"verify identity, reset, confirm"
+HD-01782,2026-08-26,Password reset,5,"verify identity, reset, confirm"
+HD-01799,2026-08-26,Password reset,7,"verify identity, reset, confirm"
+HD-01839,2026-08-26,New-hire account setup,77,"create account, add groups, mailbox, licenses, welcome email"
+HD-01847,2026-08-26,New-hire account setup,92,"create account, add groups, mailbox, licenses, welcome email"
+HD-01852,2026-08-26,New-hire account setup,51,"create account, add groups, mailbox, licenses, welcome email"
+HD-01911,2026-08-26,VPN not connecting,43,expired certificate
+HD-02015,2026-08-26,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-02030,2026-08-26,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-02102,2026-08-26,Printer problem,20,paper jam
+HD-02120,2026-08-26,Printer problem,7,replace toner
+HD-02152,2026-08-26,Software install request,21,not allowed
+HD-02204,2026-08-26,Software install request,2,approved package
+HD-01549,2026-08-27,Password reset,9,"verify identity, reset, confirm"
+HD-01561,2026-08-27,Password reset,5,"verify identity, reset, confirm"
+HD-01602,2026-08-27,Password reset,9,"verify identity, reset, confirm"
+HD-01612,2026-08-27,Password reset,8,"verify identity, reset, confirm"
+HD-01615,2026-08-27,Password reset,7,"verify identity, reset, confirm"
+HD-01655,2026-08-27,Password reset,7,"verify identity, reset, confirm"
+HD-01704,2026-08-27,Password reset,8,"verify identity, reset, confirm"
+HD-01765,2026-08-27,Password reset,9,"verify identity, reset, confirm"
+HD-01776,2026-08-27,Password reset,6,"verify identity, reset, confirm"
+HD-01812,2026-08-27,Password reset,4,"verify identity, reset, confirm"
+HD-01817,2026-08-27,Password reset,5,"verify identity, reset, confirm"
+HD-01820,2026-08-27,Password reset,6,"verify identity, reset, confirm"
+HD-01858,2026-08-27,New-hire account setup,60,"create account, add groups, mailbox, licenses, welcome email"
+HD-01867,2026-08-27,VPN not connecting,41,ISP outage
+HD-01893,2026-08-27,VPN not connecting,18,expired certificate
+HD-01897,2026-08-27,VPN not connecting,30,MFA app
+HD-01900,2026-08-27,VPN not connecting,64,expired certificate
+HD-01992,2026-08-27,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-01996,2026-08-27,Shared mailbox access,11,"check approval, add permission, confirm"
+HD-02076,2026-08-27,Leaver account disable,28,"disable account, remove groups, forward mail, revoke tokens, note in HR system"
+HD-02136,2026-08-27,Printer problem,41,queue stuck
+HD-02138,2026-08-27,Printer problem,46,network
+HD-02174,2026-08-27,Software install request,22,needs license
+HD-02196,2026-08-27,Software install request,14,approved package
+HD-01501,2026-08-28,Password reset,5,"verify identity, reset, confirm"
+HD-01502,2026-08-28,Password reset,10,"verify identity, reset, confirm"
+HD-01503,2026-08-28,Password reset,7,"verify identity, reset, confirm"
+HD-01508,2026-08-28,Password reset,6,"verify identity, reset, confirm"
+HD-01543,2026-08-28,Password reset,4,"verify identity, reset, confirm"
+HD-01565,2026-08-28,Password reset,9,"verify identity, reset, confirm"
+HD-01623,2026-08-28,Password reset,6,"verify identity, reset, confirm"
+HD-01669,2026-08-28,Password reset,5,"verify identity, reset, confirm"
+HD-01737,2026-08-28,Password reset,4,"verify identity, reset, confirm"
+HD-01749,2026-08-28,Password reset,6,"verify identity, reset, confirm"
+HD-01830,2026-08-28,Password reset,6,"verify identity, reset, confirm"
+HD-01853,2026-08-28,New-hire account setup,67,"create account, add groups, mailbox, licenses, welcome email"
+HD-01859,2026-08-28,New-hire account setup,74,"create account, add groups, mailbox, licenses, welcome email"
+HD-01864,2026-08-28,VPN not connecting,65,expired certificate
+HD-01871,2026-08-28,VPN not connecting,7,home router
+HD-01895,2026-08-28,VPN not connecting,2,expired certificate
+HD-01919,2026-08-28,VPN not connecting,29,MFA app
+HD-01951,2026-08-28,VPN not connecting,11,reinstall client
+HD-01962,2026-08-28,VPN not connecting,6,expired certificate
+HD-02047,2026-08-28,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-02177,2026-08-28,Software install request,11,needs license
+HD-01547,2026-08-29,Password reset,4,"verify identity, reset, confirm"
+HD-01575,2026-08-29,Password reset,5,"verify identity, reset, confirm"
+HD-01580,2026-08-29,Password reset,9,"verify identity, reset, confirm"
+HD-01584,2026-08-29,Password reset,4,"verify identity, reset, confirm"
+HD-01590,2026-08-29,Password reset,6,"verify identity, reset, confirm"
+HD-01609,2026-08-29,Password reset,9,"verify identity, reset, confirm"
+HD-01610,2026-08-29,Password reset,7,"verify identity, reset, confirm"
+HD-01622,2026-08-29,Password reset,6,"verify identity, reset, confirm"
+HD-01629,2026-08-29,Password reset,6,"verify identity, reset, confirm"
+HD-01630,2026-08-29,Password reset,8,"verify identity, reset, confirm"
+HD-01647,2026-08-29,Password reset,6,"verify identity, reset, confirm"
+HD-01668,2026-08-29,Password reset,6,"verify identity, reset, confirm"
+HD-01677,2026-08-29,Password reset,7,"verify identity, reset, confirm"
+HD-01687,2026-08-29,Password reset,7,"verify identity, reset, confirm"
+HD-01804,2026-08-29,Password reset,5,"verify identity, reset, confirm"
+HD-01824,2026-08-29,Password reset,6,"verify identity, reset, confirm"
+HD-01889,2026-08-29,VPN not connecting,52,ISP outage
+HD-01902,2026-08-29,VPN not connecting,35,expired certificate
+HD-01993,2026-08-29,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02006,2026-08-29,Shared mailbox access,4,"check approval, add permission, confirm"
+HD-02008,2026-08-29,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02034,2026-08-29,Shared mailbox access,12,"check approval, add permission, confirm"
+HD-02040,2026-08-29,Shared mailbox access,8,"check approval, add permission, confirm"
+HD-02043,2026-08-29,Shared mailbox access,13,"check approval, add permission, confirm"
+HD-02044,2026-08-29,Shared mailbox access,14,"check approval, add permission, confirm"
+HD-02062,2026-08-29,Shared mailbox access,7,"check approval, add permission, confirm"
+HD-02070,2026-08-29,Shared mailbox access,10,"check approval, add permission, confirm"
+HD-02116,2026-08-29,Printer problem,21,paper jam
+HD-02193,2026-08-29,Software install request,31,needs license

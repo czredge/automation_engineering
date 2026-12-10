@@ -1,0 +1,11 @@
+flowchart LR
+  T[Help desk<br/>access ticket] -->|MCP get_ticket| A[access_assistant.py<br/>every 15 min]
+  A -->|"free text → {user, group, reason}"| M[Model<br/>structured output]
+  A -->|MCP get_user, catalog| D1[(Directory<br/>read-only account)]
+  A -->|change set + evidence| AP[Approval service]
+  AP -->|signed links| C[Chat: group owner]
+  C -->|approve| AP
+  AP -->|"add to group<br/>(4 groups only)"| D2[(Directory<br/>svc-access)]
+  AP -->|comment, resolve| T
+  A -->|heartbeat| MON[Monitor]
+  A --- LOG[audit.jsonl]

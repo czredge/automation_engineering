@@ -1,0 +1,32 @@
+# Directory service accounts: one per automation, and why each permission is needed.
+# Built from the code and its config (what each automation CAN do), checked against the log (what it DID do).
+# Change this file by review; apply it with apply_perms.py.
+svc-onboarding:          # Sync-LabUsers.ps1 + welcome.py + report.py, daily in the VM
+  - users:read           #   looks up every hire
+  - users:create         #   creates hires that don't exist yet (not in a normal day's log!)
+  - groups:add:all-staff # everyone
+  - groups:add:sales     # roles.psd1: the department groups...
+  - groups:add:warehouse
+  - groups:add:finance
+  - groups:add:it
+  - groups:add:vpn-users # ...and VPN for sales, finance, it
+svc-n8n:                 # "New starters" (creates accounts), "Laptop request" and "Access request" (look up people)
+  - users:read
+  - users:create
+svc-provisioner:         # access requests: only the groups the form offers
+  - users:read
+  - groups:add:vpn-users
+  - groups:add:finance
+  - groups:add:sales
+  - groups:add:warehouse
+svc-offboarding:         # employee.left: disable the account, remove every group
+  - users:read
+  - users:update
+  - groups:remove
+svc-groupcheck:          # report only
+  - users:read
+it-ops-tools:            # scripts IT staff run by hand: verify.py, revoke.py, verify-onboarding.sh
+  - users:read
+  - groups:remove
+break-glass:             # sealed: for emergencies only. Every use alerts it-ops (review.py)
+  - "*"

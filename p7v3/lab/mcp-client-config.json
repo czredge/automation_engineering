@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "larkfield-helpdesk": {
+      "command": "python",
+      "args": ["/path/to/tickets_mcp.py"]
+    }
+  }
+}

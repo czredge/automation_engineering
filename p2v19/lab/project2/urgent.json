@@ -1,0 +1,17 @@
+{
+ "question": "Which open tickets are urgent?",
+ "model": "rule-based stand-in (labeled)",
+ "answer": "2 open ticket(s) match; the most urgent is HD-4 (urgent).",
+ "evidence": [
+  {"ticket": 4, "claim": {"status": "open", "priority": "urgent", "about": ["urgent"]}},
+  {"ticket": 7, "claim": {"status": "open", "priority": "low", "about": ["urgent"]}}
+ ],
+ "flagged": [
+  8
+ ],
+ "next_steps": [
+  "read the cited tickets",
+  "verify each claim before acting"
+ ],
+ "read_only": true
+}

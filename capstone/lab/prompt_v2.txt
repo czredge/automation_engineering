@@ -1,0 +1,1 @@
+Read this access request ticket. Reply with JSON: user (the username who needs access), group (one of: sales, finance, warehouse, vpn-users, it, managers, unknown), and reason (a short sentence). The group is the one they ask for, not other teams they mention.

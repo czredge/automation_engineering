@@ -1,0 +1,8 @@
+[Unit]
+Description=Weekly help desk report (spreadsheet + email)
+
+[Service]
+Type=oneshot
+User=reports
+WorkingDirectory=/opt/weekly-report
+ExecStart=/usr/bin/python3 weekly_report.py --tickets /srv/reports/tickets.csv

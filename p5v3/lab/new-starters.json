@@ -1,0 +1,348 @@
+{
+ "name": "New starters to directory",
+ "nodes": [
+  {
+   "name": "Run import",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {
+    "httpMethod": "GET",
+    "path": "new-starters",
+    "responseMode": "lastNode",
+    "options": {}
+   },
+   "webhookId": "new-starters"
+  },
+  {
+   "name": "Get HR export",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    220,
+    -100
+   ],
+   "parameters": {
+    "url": "http://localhost:8600/new-starters.csv",
+    "options": {
+     "response": {
+      "response": {
+       "responseFormat": "file"
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "Read CSV",
+   "type": "n8n-nodes-base.extractFromFile",
+   "typeVersion": 1,
+   "position": [
+    440,
+    -100
+   ],
+   "parameters": {
+    "operation": "csv",
+    "options": {}
+   }
+  },
+  {
+   "name": "Get badges",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    440,
+    100
+   ],
+   "parameters": {
+    "url": "http://localhost:8600/badges.json",
+    "options": {}
+   }
+  },
+  {
+   "name": "Add badge (lookup)",
+   "type": "n8n-nodes-base.merge",
+   "typeVersion": 3.2,
+   "position": [
+    660,
+    0
+   ],
+   "parameters": {
+    "mode": "combine",
+    "combineBy": "combineByFields",
+    "advanced": true,
+    "mergeByFields": {
+     "values": [
+      {
+       "field1": "Employee No",
+       "field2": "emp"
+      }
+     ]
+    },
+    "joinMode": "enrichInput1",
+    "options": {}
+   }
+  },
+  {
+   "name": "Map to directory",
+   "type": "n8n-nodes-base.set",
+   "typeVersion": 3.4,
+   "position": [
+    880,
+    0
+   ],
+   "parameters": {
+    "mode": "manual",
+    "includeOtherFields": false,
+    "options": {},
+    "assignments": {
+     "assignments": [
+      {
+       "id": "f1",
+       "name": "employee_no",
+       "value": "={{ $json['Employee No'] }}",
+       "type": "string"
+      },
+      {
+       "id": "f2",
+       "name": "username",
+       "value": "={{ ($json.Name.split(',')[1].trim() + '.' + $json.Name.split(',')[0].trim()).toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/\\s+/g, '') }}",
+       "type": "string"
+      },
+      {
+       "id": "f3",
+       "name": "display_name",
+       "value": "={{ $json.Name.split(',')[1].trim() + ' ' + $json.Name.split(',')[0].trim() }}",
+       "type": "string"
+      },
+      {
+       "id": "f4",
+       "name": "department",
+       "value": "={{ ({ WH: 'warehouse', FIN: 'finance', MKT: 'marketing', SLS: 'sales', IT: 'it' })[$json.Dept] ?? '' }}",
+       "type": "string"
+      },
+      {
+       "id": "f5",
+       "name": "email",
+       "value": "={{ ($json.Name.split(',')[1].trim() + '.' + $json.Name.split(',')[0].trim()).toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/\\s+/g, '') + '@larkfield.example' }}",
+       "type": "string"
+      },
+      {
+       "id": "f6",
+       "name": "start_date",
+       "value": "={{ DateTime.fromFormat($json['Start Date'], 'dd/MM/yyyy').toISODate() }}",
+       "type": "string"
+      },
+      {
+       "id": "f7",
+       "name": "badge",
+       "value": "={{ $json.badge ?? '' }}",
+       "type": "string"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Validate",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1100,
+    0
+   ],
+   "parameters": {
+    "jsCode": "// Check every mapped record before it goes anywhere. Bad records are kept, with the reasons.\nconst DEPARTMENTS = ['warehouse', 'finance', 'marketing', 'sales', 'it'];\nconst seen = new Set();\nreturn $input.all().map(({ json: r }) => {\n  const problems = [];\n  if (!/^[a-z][a-z0-9.\\-]{1,30}$/.test(r.username)) problems.push(`username '${r.username}' isn't allowed by the directory`);\n  if (!DEPARTMENTS.includes(r.department)) problems.push('no department');\n  if (!r.start_date) problems.push('start date not understood');\n  if (!r.badge) problems.push('no badge in the facilities list');\n  if (seen.has(r.employee_no)) problems.push('duplicate row in the HR export');\n  seen.add(r.employee_no);\n  return { json: { ...r, problems } };\n});\n"
+   }
+  },
+  {
+   "name": "Valid?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1320,
+    0
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "combinator": "and",
+     "conditions": [
+      {
+       "id": "v",
+       "leftValue": "={{ $json.problems.length }}",
+       "rightValue": 0,
+       "operator": {
+        "type": "number",
+        "operation": "equals"
+       }
+      }
+     ]
+    },
+    "options": {}
+   }
+  },
+  {
+   "name": "Create user",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1540,
+    -100
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://localhost:8100/users",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ username: $json.username, display_name: $json.display_name, department: $json.department, email: $json.email }) }}",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true,
+       "fullResponse": true
+      }
+     }
+    }
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "kOJUhJHKjejYSk3I",
+     "name": "Directory token"
+    }
+   }
+  },
+  {
+   "name": "Report",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1760,
+    0
+   ],
+   "parameters": {
+    "jsCode": "// One summary for whoever ran the import: what was created, and what needs a person.\nconst valid = $('Validate').all().filter(i => i.json.problems.length === 0);\nconst created = $('Create user').all().map((i, n) => ({ username: valid[n].json.username, status: i.json.statusCode, detail: i.json.body.detail ?? 'created' }));\nconst needs_a_person = $('Validate').all().filter(i => i.json.problems.length).map(i => ({ employee_no: i.json.employee_no, username: i.json.username, problems: i.json.problems }));\nreturn [{ json: { created, needs_a_person } }];\n"
+   }
+  }
+ ],
+ "connections": {
+  "Run import": {
+   "main": [
+    [
+     {
+      "node": "Get HR export",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Get badges",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get HR export": {
+   "main": [
+    [
+     {
+      "node": "Read CSV",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read CSV": {
+   "main": [
+    [
+     {
+      "node": "Add badge (lookup)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get badges": {
+   "main": [
+    [
+     {
+      "node": "Add badge (lookup)",
+      "type": "main",
+      "index": 1
+     }
+    ]
+   ]
+  },
+  "Add badge (lookup)": {
+   "main": [
+    [
+     {
+      "node": "Map to directory",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Map to directory": {
+   "main": [
+    [
+     {
+      "node": "Validate",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Validate": {
+   "main": [
+    [
+     {
+      "node": "Valid?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Valid?": {
+   "main": [
+    [
+     {
+      "node": "Create user",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    []
+   ]
+  },
+  "Create user": {
+   "main": [
+    [
+     {
+      "node": "Report",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ }
+}

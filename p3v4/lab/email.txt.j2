@@ -1,0 +1,10 @@
+Hello {{ to_name }},
+
+Here's the help desk report for the week of {{ week_start }} to {{ week_end }}.
+
+  Tickets: {{ total }}   Hours: {{ "%.1f"|format(hours) }}
+  Busiest category: {{ top.category }} ({{ top.count }} tickets)
+
+The spreadsheet is attached: one row per category, with totals.
+
+-- the weekly report job (sent automatically; reply to helpdesk-leads@larkfield.example)

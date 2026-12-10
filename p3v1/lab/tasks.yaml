@@ -1,0 +1,13 @@
+# Judgments from the help desk lead, one per task. The numbers come from hours.py.
+Password reset:
+  saved_share: 0.9      # share of the minutes an automation would remove
+  build_hours: 40
+  upkeep_hours: 2       # per month, once it runs
+  risk: medium          # what happens if it goes wrong
+  already_exists: self-service reset in the identity provider (not turned on)
+New-hire account setup:   { saved_share: 0.8, build_hours: 24, upkeep_hours: 1,   risk: medium }
+VPN not connecting:       { saved_share: 0.2, build_hours: 30, upkeep_hours: 2,   risk: low,  note: six different causes; only collecting diagnostics is standard }
+Printer problem:          { saved_share: 0.1, build_hours: 20, upkeep_hours: 1,   risk: low,  note: mostly physical }
+Software install request: { saved_share: 0.5, build_hours: 16, upkeep_hours: 1,   risk: medium, note: approved packages only }
+Shared mailbox access:    { saved_share: 0.7, build_hours: 8,  upkeep_hours: 0.5, risk: medium, note: needs the owner's approval first }
+Leaver account disable:   { saved_share: 0.7, build_hours: 16, upkeep_hours: 1,   risk: high, note: a missed step leaves a former employee with access }

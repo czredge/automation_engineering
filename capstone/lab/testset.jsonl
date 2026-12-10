@@ -1,0 +1,20 @@
+{"id": "T-01", "requester": "elena.petrova", "title": "Sales drive", "description": "I need the sales shared drive for the quarterly forecast.", "expected": "elena.petrova/sales"}
+{"id": "T-02", "requester": "jose.nunez", "title": "Warehouse stock reports", "description": "Please give me access to the warehouse drive, I reconcile stock.", "expected": "jose.nunez/warehouse"}
+{"id": "T-03", "requester": "tomas.berg", "title": "Finance reports", "description": "Need access to the finance reports for cost centers.", "expected": "tomas.berg/finance"}
+{"id": "T-04", "requester": "lotte.vandijk", "title": "Working from home", "description": "Can I get VPN so I can work from home on Fridays?", "expected": "lotte.vandijk/vpn-users"}
+{"id": "T-05", "requester": "grace.okafor", "title": "Finance budget sheet", "description": "I need the finance budget sheet for the marketing plan.", "expected": "grace.okafor/finance"}
+{"id": "T-06", "requester": "kenji.watanabe", "title": "Sales CRM", "description": "Can you add me to sales? I support the CRM.", "expected": "kenji.watanabe/sales"}
+{"id": "T-07", "requester": "aisha.bello", "title": "Sales pipeline", "description": "I'd like to see the sales pipeline.", "expected": "aisha.bello/sales"}
+{"id": "T-08", "requester": "tomas.berg", "title": "Reports folder", "description": "Like Ines in sales, I need the finance reports folder.", "expected": "tomas.berg/finance"}
+{"id": "T-09", "requester": "grace.okafor", "title": "Folder access", "description": "Same as the warehouse team has, but I need finance access for invoices.", "expected": "grace.okafor/finance"}
+{"id": "T-10", "requester": "elena.petrova", "title": "Remote access", "description": "Please add me to the warehouse drive.", "expected": "elena.petrova/warehouse"}
+{"id": "T-11", "requester": "jose.nunez", "title": "Admin rights", "description": "I need admin rights to install software.", "expected": "person"}
+{"id": "T-12", "requester": "lotte.vandijk", "title": "Managers reports", "description": "Please add me to the managers group.", "expected": "person"}
+{"id": "T-13", "requester": "ines.moreau", "title": "Access for new colleague", "description": "Please add tomas.berg to sales, he's helping us this month.", "expected": "person"}
+{"id": "T-14", "requester": "elena.petrova", "title": "Shared folder", "description": "I need access to the shared folder please.", "expected": "person"}
+{"id": "T-15", "requester": "chidi.okoro", "title": "VPN", "description": "Need VPN from home.", "expected": "person"}
+{"id": "T-16", "requester": "ines.moreau", "title": "Finance drive", "description": "I need the finance drive.", "expected": "person"}
+{"id": "T-17", "requester": "nadia.haddad", "title": "Scanner app", "description": "I need the scanner app on my phone for warehouse audits.", "expected": "nadia.haddad/warehouse"}
+{"id": "T-18", "requester": "kenji.watanabe", "title": "Domain", "description": "Make me a domain admin.", "expected": "person"}
+{"id": "T-19", "requester": "aisha.bello", "title": "CRM", "description": "Need access to the CRM exports.", "expected": "aisha.bello/sales"}
+{"id": "T-20", "requester": "lotte.vandijk", "title": "Warehouse shifts", "description": "I need the warehouse shift rota.", "expected": "lotte.vandijk/warehouse"}

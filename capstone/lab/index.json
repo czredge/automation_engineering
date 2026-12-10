@@ -1,0 +1,177 @@
+{
+ "built_from": {
+  "KB-09.md": 1795910500.375376,
+  "KB-06.md": 1795910500.375376,
+  "KB-01.md": 1795910500.375376,
+  "KB-05.md": 1795910500.375376,
+  "KB-07.md": 1795910500.375376,
+  "KB-08.md": 1795910500.375376,
+  "KB-10.md": 1795910500.375376,
+  "KB-02.md": 1795910500.375376,
+  "KB-04.md": 1795910500.375376,
+  "KB-03.md": 1795910543.882007
+ },
+ "chunks": [
+  {
+   "id": "KB-01#1",
+   "kb": "KB-01",
+   "title": "Reset your password",
+   "section": "",
+   "text": "You can reset your own password at https://id.larkfield.example/reset. You need your phone with the Larkfield Authenticator app."
+  },
+  {
+   "id": "KB-01#2",
+   "kb": "KB-01",
+   "title": "Reset your password",
+   "section": "If you're locked out",
+   "text": "After five wrong attempts your account locks for 15 minutes. Wait, then reset it. If it still fails, call the service desk on extension 4400."
+  },
+  {
+   "id": "KB-01#3",
+   "kb": "KB-01",
+   "title": "Reset your password",
+   "section": "Passwords that work",
+   "text": "Use at least 14 characters. A sentence of four or more words is easiest to remember."
+  },
+  {
+   "id": "KB-02#1",
+   "kb": "KB-02",
+   "title": "Set up multi-factor sign-in (MFA)",
+   "section": "",
+   "text": "Install the Larkfield Authenticator app from your phone's app store and scan the QR code at https://id.larkfield.example/mfa."
+  },
+  {
+   "id": "KB-02#2",
+   "kb": "KB-02",
+   "title": "Set up multi-factor sign-in (MFA)",
+   "section": "New phone",
+   "text": "Before you wipe your old phone, add the new one at https://id.larkfield.example/mfa. If the old phone is gone, the service desk can issue a one-time code after checking your identity on a video call."
+  },
+  {
+   "id": "KB-03#1",
+   "kb": "KB-03",
+   "title": "Connect to the VPN",
+   "section": "",
+   "text": "Open the GlobalLink client and choose the Larkfield-Main profile. Sign in with your Larkfield account and approve the prompt in the Authenticator app."
+  },
+  {
+   "id": "KB-03#2",
+   "kb": "KB-03",
+   "title": "Connect to the VPN",
+   "section": "The VPN keeps dropping",
+   "text": "The Larkfield-Backup profile has been retired. Stay on Larkfield-Main, update GlobalLink from the Company Portal, and restart your router."
+  },
+  {
+   "id": "KB-03#3",
+   "kb": "KB-03",
+   "title": "Connect to the VPN",
+   "section": "Who can use it",
+   "text": "VPN access is for people in the vpn-users group. Ask for it with the access request form."
+  },
+  {
+   "id": "KB-04#1",
+   "kb": "KB-04",
+   "title": "Printers and scanning",
+   "section": "",
+   "text": "Print to the Follow-Me queue and release the job at any printer with your badge."
+  },
+  {
+   "id": "KB-04#2",
+   "kb": "KB-04",
+   "title": "Printers and scanning",
+   "section": "Paper jams",
+   "text": "Open tray 2, remove the paper, and close it firmly. If a printer jams on every page, log a ticket with the printer's asset tag."
+  },
+  {
+   "id": "KB-04#3",
+   "kb": "KB-04",
+   "title": "Printers and scanning",
+   "section": "Scanning",
+   "text": "Scans go to your email. Large scans over 20 MB are split into several emails."
+  },
+  {
+   "id": "KB-05#1",
+   "kb": "KB-05",
+   "title": "Request access to a shared mailbox or folder",
+   "section": "",
+   "text": "Use the access request form. Your manager approves it, and access usually works within 15 minutes of approval."
+  },
+  {
+   "id": "KB-05#2",
+   "kb": "KB-05",
+   "title": "Request access to a shared mailbox or folder",
+   "section": "Access hasn't appeared",
+   "text": "Sign out of Outlook and back in. Shared folders need you to sign out of your laptop and back in."
+  },
+  {
+   "id": "KB-06#1",
+   "kb": "KB-06",
+   "title": "Laptop is slow",
+   "section": "",
+   "text": "Restart it at least once a week. Close browser tabs you aren't using."
+  },
+  {
+   "id": "KB-06#2",
+   "kb": "KB-06",
+   "title": "Laptop is slow",
+   "section": "Still slow",
+   "text": "Check that it has at least 10 GB of free space. If it's more than four years old, ask for a replacement with the laptop request form."
+  },
+  {
+   "id": "KB-07#1",
+   "kb": "KB-07",
+   "title": "Teams calls drop or sound bad",
+   "section": "",
+   "text": "Use a wired connection or sit close to the Wi-Fi access point. Close other video calls and large downloads."
+  },
+  {
+   "id": "KB-07#2",
+   "kb": "KB-07",
+   "title": "Teams calls drop or sound bad",
+   "section": "Headset problems",
+   "text": "Choose the headset in Teams under Settings, Devices. Unplug it and plug it back in if it isn't listed."
+  },
+  {
+   "id": "KB-08#1",
+   "kb": "KB-08",
+   "title": "Install software",
+   "section": "",
+   "text": "Most approved software is in the Company Portal app: open it, find the software, and choose Install."
+  },
+  {
+   "id": "KB-08#2",
+   "kb": "KB-08",
+   "title": "Install software",
+   "section": "Not in the Company Portal",
+   "text": "Ask for it with a software request ticket. Include what it's for; licensed software needs your manager's approval."
+  },
+  {
+   "id": "KB-09#1",
+   "kb": "KB-09",
+   "title": "New starters and leavers",
+   "section": "",
+   "text": "Managers announce new starters through HR. Accounts are created automatically the day before the start date, and the welcome email goes to the new starter's personal address."
+  },
+  {
+   "id": "KB-09#2",
+   "kb": "KB-09",
+   "title": "New starters and leavers",
+   "section": "Leavers",
+   "text": "When HR records a leaver, the account is disabled and group memberships removed that day. Laptops are collected by IT within a week."
+  },
+  {
+   "id": "KB-10#1",
+   "kb": "KB-10",
+   "title": "Working from the warehouse",
+   "section": "",
+   "text": "Warehouse scanners use the Warehouse-Devices Wi-Fi network. If a scanner won't connect, restart it by holding the power button for 10 seconds."
+  },
+  {
+   "id": "KB-10#2",
+   "kb": "KB-10",
+   "title": "Working from the warehouse",
+   "section": "Dock scanners",
+   "text": "If all scanners at a dock fail at once, call the service desk on extension 4400: it's treated as urgent."
+  }
+ ]
+}

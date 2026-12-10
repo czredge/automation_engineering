@@ -1,0 +1,9 @@
+[Unit]
+Description=Import a new ticket export and send the report
+
+[Service]
+Type=oneshot
+User=reports
+WorkingDirectory=/opt/weekly-report
+ExecStart=/bin/sh -c 'cp "$(ls -t /srv/reports/inbox/*.csv | head -1)" /srv/reports/tickets.csv'
+ExecStart=/usr/bin/python3 weekly_report.py --tickets /srv/reports/tickets.csv

@@ -1,0 +1,8 @@
+# Larkfield's direct integrations today (fictional), as found in scripts and scheduled tasks.
+- {from: help desk, to: chat,      what: urgent tickets,          how: script polls every 5 min, owner: ana.ruiz}
+- {from: help desk, to: directory, what: requester details,       how: script per ticket,        owner: ana.ruiz}
+- {from: directory, to: help desk, what: new starters as tickets, how: nightly export,           owner: hr-it (left)}
+- {from: directory, to: assets,    what: leavers' assets,         how: nightly script,           owner: tom.becker}
+- {from: assets,    to: mail,      what: return reminders,        how: weekly script,            owner: tom.becker}
+- {from: help desk, to: mail,      what: weekly report,           how: Monday timer,             owner: ana.ruiz}
+- {from: directory, to: chat,      what: welcome messages,        how: script per new starter,   owner: unknown}

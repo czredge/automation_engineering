@@ -1,0 +1,1 @@
+16:  access-assistant: {every_hours: 1, grace_hours: 1}     # runs every 15 minutes; alerts on a failed run or an hour of silence

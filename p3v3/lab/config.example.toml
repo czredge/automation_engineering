@@ -1,0 +1,10 @@
+# groupcheck settings. The token is not here: it's read from the file named in token_file.
+directory_url = "http://localhost:8100"
+token_file = "/path/to/directory-token"
+log_file = "/var/tmp/groupcheck.log"   # absolute: the tool can run from anywhere
+
+[roles]          # groups each department needs; everyone also gets all-staff
+sales = ["sales", "vpn-users"]
+warehouse = ["warehouse"]
+finance = ["finance", "vpn-users"]
+it = ["it", "vpn-users"]

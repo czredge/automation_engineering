@@ -1,0 +1,9 @@
+[Unit]
+Description=Run onboarding every morning, to finish anything that was waiting
+
+[Timer]
+OnCalendar=*-*-* 06:30:00 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target

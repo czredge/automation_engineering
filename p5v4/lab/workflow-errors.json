@@ -1,0 +1,93 @@
+{
+ "name": "Workflow errors",
+ "nodes": [
+  {
+   "name": "When a workflow fails",
+   "type": "n8n-nodes-base.errorTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {}
+  },
+  {
+   "name": "Alert in chat",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    0
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://localhost:8300/api/channels/it-ops/messages",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ author: 'n8n-alerts', text: 'Workflow failed: ' + $json.workflow.name + '\\nStep: ' + $json.execution.lastNodeExecuted + '\\nError: ' + $json.execution.error.message + '\\nRun: ' + $json.execution.url }) }}",
+    "options": {
+     "timeout": 5000
+    }
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "ZHWQsv8ct62n9eGw",
+     "name": "Chat bot token"
+    }
+   },
+   "onError": "continueRegularOutput"
+  },
+  {
+   "name": "Email the owner",
+   "type": "n8n-nodes-base.emailSend",
+   "typeVersion": 2.1,
+   "position": [
+    480,
+    0
+   ],
+   "parameters": {
+    "fromEmail": "n8n-alerts@larkfield.example",
+    "toEmail": "ana.ruiz@larkfield.example",
+    "subject": "=Workflow failed: {{ $('When a workflow fails').item.json.workflow.name }}",
+    "emailFormat": "text",
+    "text": "={{ 'Workflow failed: ' + $('When a workflow fails').item.json.workflow.name + '\\nStep: ' + $('When a workflow fails').item.json.execution.lastNodeExecuted + '\\nError: ' + $('When a workflow fails').item.json.execution.error.message + '\\nRun: ' + $('When a workflow fails').item.json.execution.url }}\n\nChat alert: {{ $json.error ? 'FAILED (' + $json.error.message + ')' : 'sent' }}",
+    "options": {}
+   },
+   "credentials": {
+    "smtp": {
+     "id": "iVIw0aYAz9HmzSWL",
+     "name": "Lab mail (Mailpit)"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "When a workflow fails": {
+   "main": [
+    [
+     {
+      "node": "Alert in chat",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Alert in chat": {
+   "main": [
+    [
+     {
+      "node": "Email the owner",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ }
+}

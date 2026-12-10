@@ -1,0 +1,13 @@
+[project]
+name = "groupcheck"
+version = "1.0.0"
+description = "Checks that directory users have the groups their department needs (lab tool)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+groupcheck = "groupcheck.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

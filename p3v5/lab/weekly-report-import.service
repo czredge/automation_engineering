@@ -1,0 +1,10 @@
+[Unit]
+Description=Import a new ticket export and send the report
+
+[Service]
+Type=oneshot
+User=reports
+WorkingDirectory=/opt/weekly-report
+# move the file out of the inbox, or the path unit sees it again and starts this service in a loop
+ExecStart=/bin/sh -c 'f=$(ls -t /srv/reports/inbox/*.csv | head -1); cp "$f" /srv/reports/tickets.csv && mv "$f" /srv/reports/processed/'
+ExecStart=/usr/bin/python3 weekly_report.py --tickets /srv/reports/tickets.csv

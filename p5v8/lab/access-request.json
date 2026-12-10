@@ -1,0 +1,538 @@
+{
+ "name": "Access request",
+ "nodes": [
+  {
+   "name": "Request access",
+   "type": "n8n-nodes-base.formTrigger",
+   "typeVersion": 2.2,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {
+    "formTitle": "Request access",
+    "path": "access-request",
+    "responseMode": "onReceived",
+    "formDescription": "Your manager approves it; IT's automation grants it.",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "Your username",
+       "requiredField": true,
+       "placeholder": "first.last"
+      },
+      {
+       "fieldLabel": "Access",
+       "fieldType": "dropdown",
+       "requiredField": true,
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "vpn-users"
+         },
+         {
+          "option": "finance"
+         },
+         {
+          "option": "sales"
+         },
+         {
+          "option": "warehouse"
+         }
+        ]
+       }
+      },
+      {
+       "fieldLabel": "Why do you need it?",
+       "fieldType": "textarea",
+       "requiredField": true
+      }
+     ]
+    },
+    "options": {}
+   },
+   "webhookId": "access-request"
+  },
+  {
+   "name": "Prepare request",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    200,
+    0
+   ],
+   "parameters": {
+    "jsCode": "// Prepare an access request: check what's asked for, find the approver (fictional department managers)\nconst ALLOWED = ['vpn-users', 'finance', 'sales', 'warehouse'];\nconst MANAGERS = { warehouse: 'dana.kim', finance: 'maria.chen', marketing: 'sam.patel', it: 'ana.ruiz', sales: 'jordan.lee' };\nconst f = $input.first().json;\nconst username = f['Your username'].trim().toLowerCase(), group = f['Access'];\nif (!ALLOWED.includes(group)) throw new Error(`group ${group} can't be requested here`);\nconst user = await this.helpers.httpRequest({ url: `http://localhost:8100/users/${username}`, headers: { Authorization: 'Bearer ' + $env.DIRECTORY_TOKEN }, json: true });\nif (!user.enabled) throw new Error(`${username} is a disabled account`);\nconst manager = MANAGERS[user.department];\nif (!manager) throw new Error(`no approver for department ${user.department}`);\nif (manager === username) throw new Error('you can\\'t approve your own request');\nreturn [{ json: { request_id: 'AR-' + $execution.id, username, email: user.email, group, reason: f['Why do you need it?'], manager, manager_email: `${manager}@larkfield.example` } }];\n"
+   }
+  },
+  {
+   "name": "Audit: requested",
+   "type": "n8n-nodes-base.rabbitmq",
+   "typeVersion": 1.1,
+   "position": [
+    400,
+    0
+   ],
+   "parameters": {
+    "operation": "sendMessage",
+    "mode": "exchange",
+    "exchange": "access",
+    "exchangeType": "direct",
+    "routingKey": "audit",
+    "sendInputData": false,
+    "message": "={{ JSON.stringify({ at: $now.toUTC().toFormat(\"yyyy-MM-dd'T'HH:mm:ss'Z'\"), request_id: $('Prepare request').item.json.request_id, action: 'requested', actor: $('Prepare request').item.json.username, detail: $('Prepare request').item.json.group + ': ' + $('Prepare request').item.json.reason }) }}",
+    "options": {
+     "durable": true
+    }
+   },
+   "credentials": {
+    "rabbitmq": {
+     "id": "TK77k2nUCoQhetxs",
+     "name": "RabbitMQ (n8n user)"
+    }
+   }
+  },
+  {
+   "name": "Ask approver",
+   "type": "n8n-nodes-base.emailSend",
+   "typeVersion": 2.1,
+   "position": [
+    600,
+    0
+   ],
+   "parameters": {
+    "fromEmail": "it-automation@larkfield.example",
+    "toEmail": "={{ $('Prepare request').item.json.manager_email }}",
+    "subject": "=Approve {{ $('Prepare request').item.json.group }} access for {{ $('Prepare request').item.json.username }}? ({{ $('Prepare request').item.json.request_id }})",
+    "emailFormat": "text",
+    "text": "={{ $('Prepare request').item.json.username }} asked for {{ $('Prepare request').item.json.group }} access.\nReason: {{ $('Prepare request').item.json.reason }}\n\nApprove: {{ $execution.resumeUrl }}&decision=approve\nReject:  {{ $execution.resumeUrl }}&decision=reject",
+    "options": {}
+   },
+   "credentials": {
+    "smtp": {
+     "id": "iVIw0aYAz9HmzSWL",
+     "name": "Lab mail (Mailpit)"
+    }
+   }
+  },
+  {
+   "name": "Audit: approval asked",
+   "type": "n8n-nodes-base.rabbitmq",
+   "typeVersion": 1.1,
+   "position": [
+    800,
+    0
+   ],
+   "parameters": {
+    "operation": "sendMessage",
+    "mode": "exchange",
+    "exchange": "access",
+    "exchangeType": "direct",
+    "routingKey": "audit",
+    "sendInputData": false,
+    "message": "={{ JSON.stringify({ at: $now.toUTC().toFormat(\"yyyy-MM-dd'T'HH:mm:ss'Z'\"), request_id: $('Prepare request').item.json.request_id, action: 'approval asked', actor: 'workflow', detail: $('Prepare request').item.json.manager }) }}",
+    "options": {
+     "durable": true
+    }
+   },
+   "credentials": {
+    "rabbitmq": {
+     "id": "TK77k2nUCoQhetxs",
+     "name": "RabbitMQ (n8n user)"
+    }
+   }
+  },
+  {
+   "name": "Wait for approver",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    1000,
+    0
+   ],
+   "parameters": {
+    "resume": "webhook",
+    "httpMethod": "GET",
+    "responseMode": "onReceived",
+    "limitWaitTime": true,
+    "limitType": "afterTimeInterval",
+    "resumeAmount": 3,
+    "resumeUnit": "days",
+    "options": {}
+   },
+   "webhookId": "access-approval"
+  },
+  {
+   "name": "Decision?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    1200,
+    0
+   ],
+   "parameters": {
+    "rules": {
+     "values": [
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose",
+         "version": 2
+        },
+        "combinator": "and",
+        "conditions": [
+         {
+          "leftValue": "={{ $json.query?.decision }}",
+          "rightValue": "approve",
+          "operator": {
+           "type": "string",
+           "operation": "equals"
+          }
+         }
+        ]
+       },
+       "renameOutput": true,
+       "outputKey": "approved"
+      },
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose",
+         "version": 2
+        },
+        "combinator": "and",
+        "conditions": [
+         {
+          "leftValue": "={{ $json.query?.decision }}",
+          "rightValue": "reject",
+          "operator": {
+           "type": "string",
+           "operation": "equals"
+          }
+         }
+        ]
+       },
+       "renameOutput": true,
+       "outputKey": "rejected"
+      }
+     ]
+    },
+    "options": {
+     "fallbackOutput": "extra",
+     "renameFallbackOutput": "no answer"
+    }
+   }
+  },
+  {
+   "name": "Audit: approved",
+   "type": "n8n-nodes-base.rabbitmq",
+   "typeVersion": 1.1,
+   "position": [
+    1400,
+    -200
+   ],
+   "parameters": {
+    "operation": "sendMessage",
+    "mode": "exchange",
+    "exchange": "access",
+    "exchangeType": "direct",
+    "routingKey": "audit",
+    "sendInputData": false,
+    "message": "={{ JSON.stringify({ at: $now.toUTC().toFormat(\"yyyy-MM-dd'T'HH:mm:ss'Z'\"), request_id: $('Prepare request').item.json.request_id, action: 'approved', actor: $('Prepare request').item.json.manager, detail: '' }) }}",
+    "options": {
+     "durable": true
+    }
+   },
+   "credentials": {
+    "rabbitmq": {
+     "id": "TK77k2nUCoQhetxs",
+     "name": "RabbitMQ (n8n user)"
+    }
+   }
+  },
+  {
+   "name": "Sign approval",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1600,
+    -200
+   ],
+   "parameters": {
+    "jsCode": "// Sign the approval, so the provisioner can tell it came from this workflow after a real approval\nconst crypto = require('crypto');\nconst r = $('Prepare request').first().json;\nconst approval = { approved_at: new Date().toISOString().slice(0, 19) + 'Z', approved_by: r.manager, group: r.group, request_id: r.request_id, username: r.username };  // keys in sorted order\nconst signature = crypto.createHmac('sha256', $env.ACCESS_APPROVAL_SECRET).update(JSON.stringify(approval)).digest('hex');\nreturn [{ json: { ...approval, signature } }];\n"
+   }
+  },
+  {
+   "name": "To provisioning queue",
+   "type": "n8n-nodes-base.rabbitmq",
+   "typeVersion": 1.1,
+   "position": [
+    1800,
+    -200
+   ],
+   "parameters": {
+    "operation": "sendMessage",
+    "mode": "exchange",
+    "exchange": "access",
+    "exchangeType": "direct",
+    "routingKey": "provision",
+    "sendInputData": true,
+    "options": {
+     "durable": true
+    }
+   },
+   "credentials": {
+    "rabbitmq": {
+     "id": "TK77k2nUCoQhetxs",
+     "name": "RabbitMQ (n8n user)"
+    }
+   }
+  },
+  {
+   "name": "Audit: rejected",
+   "type": "n8n-nodes-base.rabbitmq",
+   "typeVersion": 1.1,
+   "position": [
+    1400,
+    0
+   ],
+   "parameters": {
+    "operation": "sendMessage",
+    "mode": "exchange",
+    "exchange": "access",
+    "exchangeType": "direct",
+    "routingKey": "audit",
+    "sendInputData": false,
+    "message": "={{ JSON.stringify({ at: $now.toUTC().toFormat(\"yyyy-MM-dd'T'HH:mm:ss'Z'\"), request_id: $('Prepare request').item.json.request_id, action: 'rejected', actor: $('Prepare request').item.json.manager, detail: '' }) }}",
+    "options": {
+     "durable": true
+    }
+   },
+   "credentials": {
+    "rabbitmq": {
+     "id": "TK77k2nUCoQhetxs",
+     "name": "RabbitMQ (n8n user)"
+    }
+   }
+  },
+  {
+   "name": "Tell requester: rejected",
+   "type": "n8n-nodes-base.emailSend",
+   "typeVersion": 2.1,
+   "position": [
+    1600,
+    0
+   ],
+   "parameters": {
+    "fromEmail": "it-automation@larkfield.example",
+    "toEmail": "={{ $('Prepare request').item.json.email }}",
+    "subject": "=Access request {{ $('Prepare request').item.json.request_id }} not approved",
+    "emailFormat": "text",
+    "text": "={{ $('Prepare request').item.json.manager }} did not approve {{ $('Prepare request').item.json.group }} access. Please talk to them.",
+    "options": {}
+   },
+   "credentials": {
+    "smtp": {
+     "id": "iVIw0aYAz9HmzSWL",
+     "name": "Lab mail (Mailpit)"
+    }
+   }
+  },
+  {
+   "name": "Audit: no answer",
+   "type": "n8n-nodes-base.rabbitmq",
+   "typeVersion": 1.1,
+   "position": [
+    1400,
+    200
+   ],
+   "parameters": {
+    "operation": "sendMessage",
+    "mode": "exchange",
+    "exchange": "access",
+    "exchangeType": "direct",
+    "routingKey": "audit",
+    "sendInputData": false,
+    "message": "={{ JSON.stringify({ at: $now.toUTC().toFormat(\"yyyy-MM-dd'T'HH:mm:ss'Z'\"), request_id: $('Prepare request').item.json.request_id, action: 'escalated', actor: 'workflow', detail: 'no answer in 3d' }) }}",
+    "options": {
+     "durable": true
+    }
+   },
+   "credentials": {
+    "rabbitmq": {
+     "id": "TK77k2nUCoQhetxs",
+     "name": "RabbitMQ (n8n user)"
+    }
+   }
+  },
+  {
+   "name": "Escalate to IT",
+   "type": "n8n-nodes-base.emailSend",
+   "typeVersion": 2.1,
+   "position": [
+    1600,
+    200
+   ],
+   "parameters": {
+    "fromEmail": "it-automation@larkfield.example",
+    "toEmail": "it-ops@larkfield.example",
+    "subject": "=No answer: {{ $('Prepare request').item.json.request_id }}",
+    "emailFormat": "text",
+    "text": "={{ $('Prepare request').item.json.manager }} didn't answer in 3d about {{ $('Prepare request').item.json.group }} access for {{ $('Prepare request').item.json.username }}.",
+    "options": {}
+   },
+   "credentials": {
+    "smtp": {
+     "id": "iVIw0aYAz9HmzSWL",
+     "name": "Lab mail (Mailpit)"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Request access": {
+   "main": [
+    [
+     {
+      "node": "Prepare request",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Prepare request": {
+   "main": [
+    [
+     {
+      "node": "Audit: requested",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Audit: requested": {
+   "main": [
+    [
+     {
+      "node": "Ask approver",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ask approver": {
+   "main": [
+    [
+     {
+      "node": "Audit: approval asked",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Audit: approval asked": {
+   "main": [
+    [
+     {
+      "node": "Wait for approver",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Wait for approver": {
+   "main": [
+    [
+     {
+      "node": "Decision?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Decision?": {
+   "main": [
+    [
+     {
+      "node": "Audit: approved",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Audit: rejected",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Audit: no answer",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Audit: approved": {
+   "main": [
+    [
+     {
+      "node": "Sign approval",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Sign approval": {
+   "main": [
+    [
+     {
+      "node": "To provisioning queue",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Audit: rejected": {
+   "main": [
+    [
+     {
+      "node": "Tell requester: rejected",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Audit: no answer": {
+   "main": [
+    [
+     {
+      "node": "Escalate to IT",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "saveDataSuccessExecution": "all",
+  "errorWorkflow": "mr5v9kbcEwf2xUti"
+ }
+}

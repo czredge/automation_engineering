@@ -1,0 +1,1 @@
+Classify this help desk ticket. Reply with only a JSON object, no other text, with: category (must be one of: access, hardware, software, network, account, other), priority (must be one of: low, normal, high, urgent), and summary (one short sentence). VPN problems are network, even when they mention a password.

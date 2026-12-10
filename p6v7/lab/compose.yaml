@@ -1,0 +1,35 @@
+# The access-request workers, as containers. Talks to the lab's services on this host (directory, RabbitMQ, mail).
+name: access
+x-worker: &worker
+  image: localhost:5000/access-workers:1.2
+  network_mode: host
+  restart: unless-stopped
+services:
+  provisioner:
+    <<: *worker
+    command: ["python", "provisioner.py"]
+    environment:
+      HEARTBEAT_FILE: /tmp/alive
+      DIRECTORY_TOKEN_FILE: /run/secrets/directory_token
+      APPROVAL_SECRET_FILE: /run/secrets/approval_secret
+      AMQP_USER: access-provisioner            # its own broker login: read access.provision, publish to the access exchange, nothing else
+      AMQP_PASSWORD_FILE: /run/secrets/broker_password
+      AMQP_SETUP: "0"                          # queues are created by setup, not by the worker (it may not create anything)
+    secrets: [directory_token, approval_secret, {source: provisioner_broker, target: broker_password}]
+  auditor:
+    <<: *worker
+    command: ["python", "auditor.py"]
+    environment:
+      HEARTBEAT_FILE: /tmp/alive
+      AUDIT_DB: /data/audit.db
+      AMQP_USER: access-auditor                # read access.audit, nothing else
+      AMQP_PASSWORD_FILE: /run/secrets/broker_password
+      AMQP_SETUP: "0"
+    secrets: [{source: auditor_broker, target: broker_password}]
+    volumes:
+      - /srv/auto-lab/data/access-audit:/data      # the audit trail lives outside the container
+secrets:
+  directory_token: {file: /srv/auto-lab/secrets/dir-svc-provisioner}
+  approval_secret: {file: /srv/auto-lab/secrets/access-approval-secret}
+  provisioner_broker: {file: /srv/auto-lab/secrets/rabbitmq-access-provisioner}
+  auditor_broker: {file: /srv/auto-lab/secrets/rabbitmq-access-auditor}

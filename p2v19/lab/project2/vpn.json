@@ -1,0 +1,18 @@
+{
+ "question": "Which open tickets are about the VPN?",
+ "model": "rule-based stand-in (labeled)",
+ "answer": "3 open ticket(s) match; the most urgent is HD-2 (high).",
+ "evidence": [
+  {"ticket": 2, "claim": {"status": "open", "priority": "high", "about": ["vpn"]}},
+  {"ticket": 6, "claim": {"status": "open", "priority": "normal", "about": ["vpn"]}},
+  {"ticket": 9, "claim": {"status": "open", "priority": "normal", "about": ["vpn"]}}
+ ],
+ "flagged": [
+  8
+ ],
+ "next_steps": [
+  "read the cited tickets",
+  "verify each claim before acting"
+ ],
+ "read_only": true
+}

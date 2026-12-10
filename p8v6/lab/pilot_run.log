@@ -1,0 +1,52 @@
+{"at": "2026-12-01T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-02T01:30:00", "ref": "P-01", "action": "ticket"}
+{"at": "2026-12-02T01:30:00", "ref": "P-01", "action": "asked manager"}
+{"at": "2026-12-02T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-03T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-04T01:30:00", "ref": "P-02", "action": "ticket"}
+{"at": "2026-12-04T01:30:00", "ref": "P-02", "action": "asked manager"}
+{"at": "2026-12-04T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-05T01:30:00", "ref": "E-1104", "action": "rejected", "reason": "missing start_date"}
+{"at": "2026-12-05T01:30:00", "action": "run", "created": 0, "rejected": 1}
+{"at": "2026-12-06T01:30:00", "ref": "P-03", "action": "ticket"}
+{"at": "2026-12-06T01:30:00", "ref": "P-03", "action": "asked manager"}
+{"at": "2026-12-06T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-07T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-08T01:30:00", "ref": "P-04", "action": "ticket"}
+{"at": "2026-12-08T01:30:00", "ref": "P-04", "action": "asked manager"}
+{"at": "2026-12-08T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-09T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-10T01:30:00", "ref": "P-05", "action": "ticket"}
+{"at": "2026-12-10T01:30:00", "ref": "P-05", "action": "asked manager"}
+{"at": "2026-12-10T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-11T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-12T01:30:00", "ref": "P-06", "action": "ticket"}
+{"at": "2026-12-12T01:30:00", "ref": "P-06", "action": "asked manager"}
+{"at": "2026-12-12T01:30:00", "ref": "E-1111", "action": "rejected", "reason": "start date is before the contract was signed"}
+{"at": "2026-12-12T01:30:00", "action": "run", "created": 1, "rejected": 1}
+{"at": "2026-12-13T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-14T01:30:00", "ref": "P-07", "action": "ticket"}
+{"at": "2026-12-14T01:30:00", "ref": "P-07", "action": "asked manager"}
+{"at": "2026-12-14T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-15T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-16T01:30:00", "ref": "P-08", "action": "ticket"}
+{"at": "2026-12-16T01:30:00", "ref": "P-08", "action": "asked manager"}
+{"at": "2026-12-16T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-17T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-19T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-20T01:30:00", "ref": "P-10", "action": "ticket"}
+{"at": "2026-12-20T01:30:00", "ref": "P-10", "action": "asked manager"}
+{"at": "2026-12-20T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-21T01:30:00", "ref": "E-1120", "action": "rejected", "reason": "missing manager"}
+{"at": "2026-12-21T01:30:00", "action": "run", "created": 0, "rejected": 1}
+{"at": "2026-12-22T01:30:00", "ref": "P-11", "action": "ticket"}
+{"at": "2026-12-22T01:30:00", "ref": "P-11", "action": "asked manager"}
+{"at": "2026-12-22T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-23T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-24T01:30:00", "ref": "P-12", "action": "ticket"}
+{"at": "2026-12-24T01:30:00", "ref": "P-12", "action": "asked manager"}
+{"at": "2026-12-24T01:30:00", "action": "run", "created": 1, "rejected": 0}
+{"at": "2026-12-25T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-26T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-27T01:30:00", "action": "run", "created": 0, "rejected": 0}
+{"at": "2026-12-28T01:30:00", "action": "run", "created": 0, "rejected": 0}

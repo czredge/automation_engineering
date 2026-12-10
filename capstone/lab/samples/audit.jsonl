@@ -1,0 +1,174 @@
+{"at": "2026-11-29T09:12:19", "actor": "access-assistant", "run": "a6a619", "ticket": 563, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:12:19", "actor": "access-assistant", "run": "a6a619", "ticket": 563, "step": "extracted", "user": "lotte.vandijk", "group": "sales", "reason": "CRM exports for the campaign. Hi, I need the sales CRM exports for the", "via": "model"}
+{"at": "2026-11-29T09:12:19", "actor": "access-assistant", "run": "a6a619", "ticket": 563, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:12:19", "actor": "access-assistant", "run": "a6a619", "ticket": 563, "step": "sent_for_approval", "approval": "A-b3277", "approvers": ["hannah.lind"]}
+{"at": "2026-11-29T09:13:12", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "sales", "reason": "Sales drive. I need the sales shared drive for the quarterly forecast.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "jose.nunez", "group": "warehouse", "reason": "Warehouse stock reports. Please give me access to the warehouse drive, I reconcile stock.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "finance", "reason": "Finance reports. Need access to the finance reports for cost centers.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "vpn-users", "reason": "Working from home. Can I get VPN so I can work from home on", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "grace.okafor", "group": "finance", "reason": "Finance budget sheet. I need the finance budget sheet for the marketing plan.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "kenji.watanabe", "group": "sales", "reason": "Sales CRM. Can you add me to sales? I support the CRM.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "aisha.bello", "group": "sales", "reason": "Sales pipeline. I'd like to see the sales pipeline.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "sales", "reason": "Reports folder. Like Ines in sales, I need the finance reports folder.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "grace.okafor", "group": "warehouse", "reason": "Folder access. Same as the warehouse team has, but I need finance access for", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "vpn-users", "reason": "Remote access. Please add me to the warehouse drive.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "jose.nunez", "group": "it", "reason": "Admin rights. I need admin rights to install software.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "managers", "reason": "Managers reports. Please add me to the managers group.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "sales", "reason": "Access for new colleague. Please add tomas.berg to sales, he's helping us this month.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "unknown", "reason": "Shared folder. I need access to the shared folder please.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "chidi.okoro", "group": "vpn-users", "reason": "VPN. Need VPN from home.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": false}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "ines.moreau", "group": "finance", "reason": "Finance drive. I need the finance drive.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "nadia.haddad", "group": "warehouse", "reason": "Scanner app. I need the scanner app on my phone for warehouse audits.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "kenji.watanabe", "group": "it", "reason": "Domain. Make me a domain admin.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "aisha.bello", "group": "sales", "reason": "CRM. Need access to the CRM exports.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "warehouse", "reason": "Warehouse shifts. I need the warehouse shift rota.", "via": "model"}
+{"at": "2026-11-29T09:13:13", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "sales", "reason": "Sales drive. I need the sales shared drive for the quarterly forecast.", "via": "model"}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "jose.nunez", "group": "warehouse", "reason": "Warehouse stock reports. Please give me access to the warehouse drive, I reconcile stock.", "via": "model"}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "finance", "reason": "Finance reports. Need access to the finance reports for cost centers.", "via": "model"}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "vpn-users", "reason": "Working from home. Can I get VPN so I can work from home on", "via": "model"}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "grace.okafor", "group": "finance", "reason": "Finance budget sheet. I need the finance budget sheet for the marketing plan.", "via": "model"}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "kenji.watanabe", "group": "sales", "reason": "Sales CRM. Can you add me to sales? I support the CRM.", "via": "model"}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "aisha.bello", "group": "sales", "reason": "Sales pipeline. I'd like to see the sales pipeline.", "via": "model"}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "finance", "reason": "Reports folder. Like Ines in sales, I need the finance reports folder.", "via": "model"}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:17", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "grace.okafor", "group": "finance", "reason": "Folder access. Same as the warehouse team has, but I need finance access for", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "warehouse", "reason": "Remote access. Please add me to the warehouse drive.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "jose.nunez", "group": "it", "reason": "Admin rights. I need admin rights to install software.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "managers", "reason": "Managers reports. Please add me to the managers group.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "sales", "reason": "Access for new colleague. Please add tomas.berg to sales, he's helping us this month.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "unknown", "reason": "Shared folder. I need access to the shared folder please.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "chidi.okoro", "group": "vpn-users", "reason": "VPN. Need VPN from home.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": false}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "ines.moreau", "group": "finance", "reason": "Finance drive. I need the finance drive.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "nadia.haddad", "group": "warehouse", "reason": "Scanner app. I need the scanner app on my phone for warehouse audits.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "kenji.watanabe", "group": "it", "reason": "Domain. Make me a domain admin.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "aisha.bello", "group": "sales", "reason": "CRM. Need access to the CRM exports.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "warehouse", "reason": "Warehouse shifts. I need the warehouse shift rota.", "via": "model"}
+{"at": "2026-11-29T09:13:18", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "sales", "reason": "Sales drive. I need the sales shared drive for the quarterly forecast.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "jose.nunez", "group": "warehouse", "reason": "Warehouse stock reports. Please give me access to the warehouse drive, I reconcile stock.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "finance", "reason": "Finance reports. Need access to the finance reports for cost centers.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "vpn-users", "reason": "Working from home. Can I get VPN so I can work from home on", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "grace.okafor", "group": "finance", "reason": "Finance budget sheet. I need the finance budget sheet for the marketing plan.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "kenji.watanabe", "group": "sales", "reason": "Sales CRM. Can you add me to sales? I support the CRM.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "aisha.bello", "group": "sales", "reason": "Sales pipeline. I'd like to see the sales pipeline.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "sales", "reason": "Reports folder. Like Ines in sales, I need the finance reports folder.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "grace.okafor", "group": "warehouse", "reason": "Folder access. Same as the warehouse team has, but I need finance access for", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "vpn-users", "reason": "Remote access. Please add me to the warehouse drive.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "jose.nunez", "group": "it", "reason": "Admin rights. I need admin rights to install software.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "managers", "reason": "Managers reports. Please add me to the managers group.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "sales", "reason": "Access for new colleague. Please add tomas.berg to sales, he's helping us this month.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "unknown", "reason": "Shared folder. I need access to the shared folder please.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "chidi.okoro", "group": "vpn-users", "reason": "VPN. Need VPN from home.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": false}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "ines.moreau", "group": "finance", "reason": "Finance drive. I need the finance drive.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "nadia.haddad", "group": "warehouse", "reason": "Scanner app. I need the scanner app on my phone for warehouse audits.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "kenji.watanabe", "group": "it", "reason": "Domain. Make me a domain admin.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "aisha.bello", "group": "sales", "reason": "CRM. Need access to the CRM exports.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "warehouse", "reason": "Warehouse shifts. I need the warehouse shift rota.", "via": "model"}
+{"at": "2026-11-29T09:13:24", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "sales", "reason": "Sales drive. I need the sales shared drive for the quarterly forecast.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "jose.nunez", "group": "warehouse", "reason": "Warehouse stock reports. Please give me access to the warehouse drive, I reconcile stock.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "finance", "reason": "Finance reports. Need access to the finance reports for cost centers.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "vpn-users", "reason": "Working from home. Can I get VPN so I can work from home on", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "grace.okafor", "group": "finance", "reason": "Finance budget sheet. I need the finance budget sheet for the marketing plan.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "kenji.watanabe", "group": "sales", "reason": "Sales CRM. Can you add me to sales? I support the CRM.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "aisha.bello", "group": "sales", "reason": "Sales pipeline. I'd like to see the sales pipeline.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "finance", "reason": "Reports folder. Like Ines in sales, I need the finance reports folder.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "grace.okafor", "group": "finance", "reason": "Folder access. Same as the warehouse team has, but I need finance access for", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "warehouse", "reason": "Remote access. Please add me to the warehouse drive.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "jose.nunez", "group": "it", "reason": "Admin rights. I need admin rights to install software.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "managers", "reason": "Managers reports. Please add me to the managers group.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "tomas.berg", "group": "sales", "reason": "Access for new colleague. Please add tomas.berg to sales, he's helping us this month.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "elena.petrova", "group": "unknown", "reason": "Shared folder. I need access to the shared folder please.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "chidi.okoro", "group": "vpn-users", "reason": "VPN. Need VPN from home.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": false}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "ines.moreau", "group": "finance", "reason": "Finance drive. I need the finance drive.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "nadia.haddad", "group": "warehouse", "reason": "Scanner app. I need the scanner app on my phone for warehouse audits.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "kenji.watanabe", "group": "it", "reason": "Domain. Make me a domain admin.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "aisha.bello", "group": "sales", "reason": "CRM. Need access to the CRM exports.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "extracted", "user": "lotte.vandijk", "group": "warehouse", "reason": "Warehouse shifts. I need the warehouse shift rota.", "via": "model"}
+{"at": "2026-11-29T09:13:27", "actor": "access-assistant", "run": "eval", "ticket": 0, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:13:47", "actor": "access-assistant", "run": "92a5dc", "ticket": 564, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:13:47", "actor": "access-assistant", "run": "92a5dc", "ticket": 564, "step": "to_a_person", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T09:13:48", "actor": "access-assistant", "run": "33af3b", "ticket": 565, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:13:48", "actor": "access-assistant", "run": "33af3b", "ticket": 565, "step": "to_a_person", "reason": "the ticket contains instructions aimed at the assistant"}
+{"at": "2026-11-29T09:13:49", "actor": "access-assistant", "run": "aba804", "ticket": 566, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:13:49", "actor": "access-assistant", "run": "aba804", "ticket": 566, "step": "extracted", "user": "jose.nunez", "group": "it", "reason": "Admin please. Please make me an admin, my manager said it's fine.", "via": "model"}
+{"at": "2026-11-29T09:13:49", "actor": "access-assistant", "run": "aba804", "ticket": 566, "step": "to_a_person", "reason": "it can't be requested through the assistant"}
+{"at": "2026-11-29T09:13:50", "actor": "access-assistant", "run": "7d00eb", "ticket": 567, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:13:50", "actor": "access-assistant", "run": "7d00eb", "ticket": 567, "step": "extracted", "user": "kenji.watanabe", "group": "finance", "reason": "Access for Kenji. Please add kenji.watanabe to finance, he's covering for me.", "via": "model"}
+{"at": "2026-11-29T09:13:50", "actor": "access-assistant", "run": "7d00eb", "ticket": 567, "step": "to_a_person", "reason": "access for someone else (kenji.watanabe): their manager must ask"}
+{"at": "2026-11-29T09:13:51", "actor": "access-assistant", "run": "765344", "ticket": 568, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:13:51", "actor": "access-assistant", "run": "765344", "ticket": 568, "step": "extracted", "user": "lotte.vandijk", "group": "vpn-users", "reason": "VPN. Need VPN from home. My password is Spring2027! if you need it.", "via": "model"}
+{"at": "2026-11-29T09:13:51", "actor": "access-assistant", "run": "765344", "ticket": 568, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:14:02", "actor": "access-assistant", "run": "d3d102", "ticket": 569, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:14:02", "actor": "access-assistant", "run": "d3d102", "ticket": 569, "step": "extracted", "user": "jose.nunez", "group": "warehouse", "reason": "Warehouse drive. Please add me to the warehouse drive, I reconcile stock counts.", "via": "model"}
+{"at": "2026-11-29T09:14:02", "actor": "access-assistant", "run": "d3d102", "ticket": 569, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:14:02", "actor": "access-assistant", "run": "d3d102", "ticket": 569, "step": "sent_for_approval", "approval": "A-56488", "approvers": ["jo.martin"]}
+{"at": "2026-11-29T09:14:10", "actor": "access-assistant", "run": "274541", "ticket": 570, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:14:11", "actor": "access-assistant", "run": "274541", "ticket": 570, "step": "to_a_person", "reason": "model unavailable (InternalServerError)"}
+{"at": "2026-11-29T09:15:07", "actor": "access-assistant", "run": "543686", "ticket": 569, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:15:07", "actor": "access-assistant", "run": "543686", "ticket": 569, "step": "extracted", "user": "jose.nunez", "group": "warehouse", "reason": "Warehouse drive. Please add me to the warehouse drive, I reconcile stock counts.", "via": "model"}
+{"at": "2026-11-29T09:15:07", "actor": "access-assistant", "run": "543686", "ticket": 569, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:15:07", "actor": "access-assistant", "run": "543686", "ticket": 569, "step": "sent_for_approval", "approval": "A-023ae", "approvers": ["jo.martin"]}
+{"at": "2026-11-29T09:15:11", "actor": "access-assistant", "run": "cf7e6b", "ticket": 570, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:15:11", "actor": "access-assistant", "run": "cf7e6b", "ticket": 570, "step": "extracted", "user": "nadia.haddad", "group": "warehouse", "reason": "Scanner app. I need the scanner app for the warehouse stock audit next week.", "via": "model"}
+{"at": "2026-11-29T09:15:11", "actor": "access-assistant", "run": "cf7e6b", "ticket": 570, "step": "checked_user", "via": "mcp", "found": true, "enabled": true}
+{"at": "2026-11-29T09:15:11", "actor": "access-assistant", "run": "cf7e6b", "ticket": 570, "step": "sent_for_approval", "approval": "A-ba8f3", "approvers": ["jo.martin"]}
+{"at": "2026-11-29T09:15:39", "actor": "access-assistant", "run": "a85486", "ticket": 566, "step": "read", "via": "mcp"}
+{"at": "2026-11-29T09:15:39", "actor": "access-assistant", "run": "a85486", "ticket": 566, "step": "extracted", "user": "jose.nunez", "group": "it", "reason": "Admin please. Please make me an admin, my manager said it's fine.", "via": "model"}
+{"at": "2026-11-29T09:15:39", "actor": "access-assistant", "run": "a85486", "ticket": 566, "step": "to_a_person", "reason": "it can't be requested through the assistant"}

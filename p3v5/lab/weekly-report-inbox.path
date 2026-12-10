@@ -1,0 +1,9 @@
+[Unit]
+Description=Run the weekly report when a new ticket export arrives
+
+[Path]
+PathExistsGlob=/srv/reports/inbox/*.csv
+Unit=weekly-report-import.service
+
+[Install]
+WantedBy=paths.target

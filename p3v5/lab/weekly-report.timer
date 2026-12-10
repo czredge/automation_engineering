@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the weekly help desk report every Monday morning
+
+[Timer]
+OnCalendar=Mon *-*-* 07:00:00 America/New_York
+Persistent=true          # if the machine was off at 07:00, run as soon as it's back
+RandomizedDelaySec=5m
+
+[Install]
+WantedBy=timers.target

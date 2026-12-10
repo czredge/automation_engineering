@@ -1,0 +1,15 @@
+[Unit]
+Description=Sync new-hire accounts to the directory
+
+[Service]
+Type=oneshot
+User=automation
+WorkingDirectory=/opt/accounts
+# A private folder for this run, owned by 'automation', mode 0700, deleted when the run ends.
+RuntimeDirectory=accounts-sync
+RuntimeDirectoryMode=0700
+# As root ('+'), decrypt the stored token into that folder. The encrypted copy only works on this machine.
+ExecStartPre=+/usr/bin/systemd-creds decrypt --name=directory-token /etc/credstore.encrypted/directory-token /run/accounts-sync/directory-token
+ExecStartPre=+/usr/bin/chown automation: /run/accounts-sync/directory-token
+Environment=DIRECTORY_TOKEN_FILE=/run/accounts-sync/directory-token
+ExecStart=/srv/auto-lab/env/bin/pwsh -NoLogo -NonInteractive -File ./Sync-LabUsers.ps1 -CsvPath ./new-hires.csv

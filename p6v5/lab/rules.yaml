@@ -1,0 +1,16 @@
+# What "working" means for each automation. The monitor checks these every 30 seconds.
+queues:                      # a queue with work waiting and nobody taking it = an automation that stopped
+  access.provision: {owner: access workers}
+  access.audit:     {owner: access workers}
+  cleanup.account:  {owner: offboarding jobs}
+  cleanup.groups:   {owner: offboarding jobs}
+  cleanup.assets:   {owner: offboarding jobs}
+dead_letter_queues: [access.dead, cleanup.dead]          # alert when these grow
+workflows:                   # n8n: alert on any failed run in the last 15 minutes
+  - Access request
+  - Laptop request
+  - New starters to directory
+  - Ticket to chat
+heartbeats:                  # jobs that must say "I ran" at least this often (a dead man's switch)
+  onboarding: {every_hours: 24, grace_hours: 2}
+alert_to: {email: it-ops@larkfield.example, chat: it-ops}

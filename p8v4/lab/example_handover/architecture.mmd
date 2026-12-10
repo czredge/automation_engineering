@@ -1,0 +1,8 @@
+flowchart LR
+  HR[(HR system)] -->|nightly CSV export| P[prestart.py<br/>01:30]
+  P -->|tickets:create| HD[Help desk]
+  P -->|post, idempotency key| CH[Chat #managers]
+  P -->|rejected rows| OPS[Chat #it-ops<br/>HR is asked to fix]
+  P --- DB[(prestart.db<br/>one row per starter)]
+  P --- LOG[prestart.log]
+  M[Hiring manager] -->|answers on the ticket| HD

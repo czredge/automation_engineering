@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["category", "priority", "summary"],
+  "properties": {
+    "category": {"enum": ["access", "hardware", "software", "network", "account", "other"]},
+    "priority": {"enum": ["low", "normal", "high", "urgent"]},
+    "summary":  {"type": "string", "minLength": 3, "maxLength": 200}
+  }
+}

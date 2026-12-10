@@ -1,0 +1,6 @@
+{"id": "evt-101", "channel": "helpdesk-urgent", "text": "[URGENT] HD-495: Dock door sensor stuck open"}
+{"id": "evt-102", "channel": "it-ops", "text": "[NORMAL] HD-496: Guest Wi-Fi password expired"}
+{"id": "evt-103", "channel": "it-ops", "text": "[NORMAL] HD-497: Timesheet app error 500"}
+{"id": "evt-104", "channel": "helpdesk-vip", "text": "[HIGH] HD-498: CFO laptop will not boot"}
+{"id": "evt-105", "channel": "helpdesk-urgent", "text": "[HIGH] HD-499: Payroll export failed"}
+{"id": "evt-106", "channel": "it-ops", "text": "[LOW] HD-500: Desk phone label faded"}

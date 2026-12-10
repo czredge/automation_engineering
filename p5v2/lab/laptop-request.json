@@ -1,0 +1,354 @@
+{
+ "name": "Laptop request",
+ "nodes": [
+  {
+   "name": "Laptop request form",
+   "type": "n8n-nodes-base.formTrigger",
+   "typeVersion": 2.2,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {
+    "formTitle": "Request a laptop",
+    "path": "laptop-request",
+    "formDescription": "Your manager will be asked to approve it.",
+    "responseMode": "onReceived",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "Your username",
+       "requiredField": true,
+       "placeholder": "first.last"
+      },
+      {
+       "fieldLabel": "Laptop",
+       "fieldType": "dropdown",
+       "requiredField": true,
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "Standard 14in"
+         },
+         {
+          "option": "Developer 16in"
+         }
+        ]
+       }
+      },
+      {
+       "fieldLabel": "Why do you need it?",
+       "fieldType": "textarea",
+       "requiredField": true
+      }
+     ]
+    },
+    "options": {}
+   },
+   "webhookId": "laptop-request"
+  },
+  {
+   "name": "Find manager",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    220,
+    0
+   ],
+   "parameters": {
+    "jsCode": "// Who approves for each department (from the HR list; fictional)\nconst MANAGERS = { warehouse: 'dana.kim', finance: 'maria.chen', marketing: 'sam.patel', it: 'ana.ruiz', sales: 'jordan.lee' };\nconst f = $input.first().json;\nconst requester = f['Your username'].trim().toLowerCase();\nconst res = await this.helpers.httpRequest({ url: `http://localhost:8100/users/${requester}`,\n  headers: { Authorization: 'Bearer ' + $env.DIRECTORY_TOKEN }, json: true });\nconst manager = MANAGERS[res.department];\nif (!manager) throw new Error(`no manager listed for department ${res.department}`);\nreturn [{ json: { requester, requester_email: res.email, department: res.department, laptop: f['Laptop'],\n  reason: f['Why do you need it?'], manager, manager_email: `${manager}@larkfield.example` } }];\n"
+   }
+  },
+  {
+   "name": "Ask manager",
+   "type": "n8n-nodes-base.emailSend",
+   "typeVersion": 2.1,
+   "position": [
+    440,
+    0
+   ],
+   "parameters": {
+    "fromEmail": "it-automation@larkfield.example",
+    "toEmail": "={{ $json.manager_email }}",
+    "subject": "=Approve a laptop for {{ $json.requester }}?",
+    "emailFormat": "text",
+    "text": "={{ $json.requester }} asked for a {{ $json.laptop }}.\nReason: {{ $json.reason }}\n\nApprove: {{ $execution.resumeUrl }}&decision=approve\nReject:  {{ $execution.resumeUrl }}&decision=reject\n\nNo answer in 2m sends it to IT.",
+    "options": {}
+   },
+   "credentials": {
+    "smtp": {
+     "id": "iVIw0aYAz9HmzSWL",
+     "name": "Lab mail (Mailpit)"
+    }
+   }
+  },
+  {
+   "name": "Wait for answer",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    660,
+    0
+   ],
+   "parameters": {
+    "resume": "webhook",
+    "httpMethod": "GET",
+    "responseMode": "onReceived",
+    "limitWaitTime": true,
+    "limitType": "afterTimeInterval",
+    "resumeAmount": 2,
+    "resumeUnit": "minutes",
+    "options": {}
+   },
+   "webhookId": "laptop-approval"
+  },
+  {
+   "name": "Decision?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    880,
+    0
+   ],
+   "parameters": {
+    "rules": {
+     "values": [
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose",
+         "version": 2
+        },
+        "combinator": "and",
+        "conditions": [
+         {
+          "leftValue": "={{ $json.query?.decision }}",
+          "rightValue": "approve",
+          "operator": {
+           "type": "string",
+           "operation": "equals"
+          }
+         }
+        ]
+       },
+       "renameOutput": true,
+       "outputKey": "approved"
+      },
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose",
+         "version": 2
+        },
+        "combinator": "and",
+        "conditions": [
+         {
+          "leftValue": "={{ $json.query?.decision }}",
+          "rightValue": "reject",
+          "operator": {
+           "type": "string",
+           "operation": "equals"
+          }
+         }
+        ]
+       },
+       "renameOutput": true,
+       "outputKey": "rejected"
+      }
+     ]
+    },
+    "options": {
+     "fallbackOutput": "extra",
+     "renameFallbackOutput": "no answer"
+    }
+   }
+  },
+  {
+   "name": "Create ticket",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1100,
+    -160
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "http://localhost:8200/tickets",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "oAuth2Api",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ title: 'Issue laptop: ' + $('Find manager').item.json.laptop, requester: $('Find manager').item.json.requester, priority: 'normal', description: 'Approved by ' + $('Find manager').item.json.manager + '. Reason: ' + $('Find manager').item.json.reason }) }}",
+    "options": {}
+   },
+   "credentials": {
+    "oAuth2Api": {
+     "id": "IhosUqGIEGg0psQ4",
+     "name": "Help desk (integration)"
+    }
+   },
+   "retryOnFail": true,
+   "maxTries": 3,
+   "waitBetweenTries": 2000
+  },
+  {
+   "name": "Tell requester: approved",
+   "type": "n8n-nodes-base.emailSend",
+   "typeVersion": 2.1,
+   "position": [
+    1320,
+    -160
+   ],
+   "parameters": {
+    "fromEmail": "it-automation@larkfield.example",
+    "toEmail": "={{ $('Find manager').item.json.requester_email }}",
+    "subject": "Your laptop request was approved",
+    "emailFormat": "text",
+    "text": "=Approved by {{ $('Find manager').item.json.manager }}. IT ticket: HD-{{ $json.id }}.",
+    "options": {}
+   },
+   "credentials": {
+    "smtp": {
+     "id": "iVIw0aYAz9HmzSWL",
+     "name": "Lab mail (Mailpit)"
+    }
+   }
+  },
+  {
+   "name": "Tell requester: rejected",
+   "type": "n8n-nodes-base.emailSend",
+   "typeVersion": 2.1,
+   "position": [
+    1100,
+    0
+   ],
+   "parameters": {
+    "fromEmail": "it-automation@larkfield.example",
+    "toEmail": "={{ $('Find manager').item.json.requester_email }}",
+    "subject": "Your laptop request was not approved",
+    "emailFormat": "text",
+    "text": "={{ $('Find manager').item.json.manager }} did not approve it. Please talk to them.",
+    "options": {}
+   },
+   "credentials": {
+    "smtp": {
+     "id": "iVIw0aYAz9HmzSWL",
+     "name": "Lab mail (Mailpit)"
+    }
+   }
+  },
+  {
+   "name": "Escalate to IT",
+   "type": "n8n-nodes-base.emailSend",
+   "typeVersion": 2.1,
+   "position": [
+    1100,
+    160
+   ],
+   "parameters": {
+    "fromEmail": "it-automation@larkfield.example",
+    "toEmail": "it-ops@larkfield.example",
+    "subject": "=No answer: laptop for {{ $('Find manager').item.json.requester }}",
+    "emailFormat": "text",
+    "text": "={{ $('Find manager').item.json.manager }} didn't answer in 2m. Please follow up.",
+    "options": {}
+   },
+   "credentials": {
+    "smtp": {
+     "id": "iVIw0aYAz9HmzSWL",
+     "name": "Lab mail (Mailpit)"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Laptop request form": {
+   "main": [
+    [
+     {
+      "node": "Find manager",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Find manager": {
+   "main": [
+    [
+     {
+      "node": "Ask manager",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ask manager": {
+   "main": [
+    [
+     {
+      "node": "Wait for answer",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Wait for answer": {
+   "main": [
+    [
+     {
+      "node": "Decision?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Decision?": {
+   "main": [
+    [
+     {
+      "node": "Create ticket",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Tell requester: rejected",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Escalate to IT",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Create ticket": {
+   "main": [
+    [
+     {
+      "node": "Tell requester: approved",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "saveDataSuccessExecution": "all"
+ }
+}

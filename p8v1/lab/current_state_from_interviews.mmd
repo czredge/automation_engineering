@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph Candidate
+    A[Offer accepted]
+  end
+  subgraph HR["People team (Sam)"]
+    B[Contract sent and signed]
+    C[Wait for manager:<br/>equipment and access]
+    D[IT form emailed,<br/>batched on Fridays]
+  end
+  subgraph IT["IT desk-side (Lee)"]
+    E[Account created<br/>automatically, day before start]
+    F[Laptop prepared:<br/>3 days in stock, ~8 if ordered]
+  end
+  subgraph Manager["Hiring manager (Jo)"]
+    G[Access tickets<br/>after day one]
+  end
+  S((Start day))
+  A -->|"? (not asked yet)"| B --> C --> D
+  D -->|"1 or 2 days before, says Lee"| E --> S
+  D --> F -->|"3 days late for one starter, says Jo"| S
+  S --> G
+  classDef wait fill:#fdecea,stroke:#c0392b,color:#7b241c
+  class C,D,G wait

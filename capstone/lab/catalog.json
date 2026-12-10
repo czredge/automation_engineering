@@ -1,0 +1,6 @@
+{"sales":     {"owner": "hannah.lind", "gives": "sales shared drive, CRM exports", "requestable": true},
+ "finance":   {"owner": "omar.haddad", "gives": "finance shared drive, finance reports", "requestable": true},
+ "warehouse": {"owner": "jo.martin",   "gives": "warehouse shared drive, scanner app", "requestable": true},
+ "vpn-users": {"owner": "lee.park",    "gives": "VPN from home", "requestable": true},
+ "it":        {"owner": "dana.kim",    "gives": "IT admin tools", "requestable": false},
+ "managers":  {"owner": "dana.kim",    "gives": "managers' reports", "requestable": false}}

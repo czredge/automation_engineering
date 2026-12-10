@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chat message request (what the chat API accepts)",
+  "type": "object",
+  "required": ["channel", "message", "idempotency_key"],
+  "additionalProperties": false,
+  "properties": {
+    "channel": {"enum": ["helpdesk-urgent", "it-ops", "general"]},
+    "message": {
+      "type": "object", "required": ["text"], "additionalProperties": false,
+      "properties": {"text": {"type": "string", "minLength": 1, "maxLength": 4000}, "author": {"type": "string"}}
+    },
+    "idempotency_key": {"type": "string", "pattern": "^ticket-[0-9]+-created$"}
+  }
+}

@@ -1,0 +1,25 @@
+# The practice lab's services: a fictional help desk and a fictional team chat.
+name: practice-lab
+x-svc: &svc
+  build: ./services
+  image: practice-lab/services:1.0
+  restart: unless-stopped
+  env_file: .env                     # made by make-secrets.sh; never committed
+services:
+  helpdesk:
+    <<: *svc
+    command: ["uvicorn", "ticketing:app", "--host", "0.0.0.0", "--port", "8200"]
+    environment: {TICKETING_DB: /data/ticketing.db}
+    ports: ["127.0.0.1:8200:8200"]   # reachable from inside the VM only
+    volumes: ["helpdesk-data:/data"]
+    healthcheck: {test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8200/docs')"], interval: 10s, retries: 3}
+  chat:
+    <<: *svc
+    command: ["uvicorn", "chat:app", "--host", "0.0.0.0", "--port", "8300"]
+    environment: {CHAT_DB: /data/chat.db}
+    ports: ["127.0.0.1:8300:8300"]
+    volumes: ["chat-data:/data"]
+    healthcheck: {test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8300/docs')"], interval: 10s, retries: 3}
+volumes:
+  helpdesk-data:
+  chat-data:

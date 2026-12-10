@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Help desk ticket (what this integration expects)",
+  "type": "object",
+  "required": ["id", "title", "requester", "priority", "status", "created"],
+  "properties": {
+    "id":          {"type": "integer", "minimum": 1},
+    "title":       {"type": "string", "minLength": 3},
+    "description": {"type": "string"},
+    "requester":   {"type": "string", "pattern": "^[a-z]+\\.[a-z]+$"},
+    "priority":    {"enum": ["low", "normal", "high", "urgent"]},
+    "status":      {"enum": ["open", "in_progress", "resolved", "closed"]},
+    "assignee":    {"type": ["string", "null"]},
+    "created":     {"type": "string", "format": "date-time"}
+  }
+}

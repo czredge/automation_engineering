@@ -1,0 +1,31 @@
+# Five requests the automation team received this month (fictional). The facts, not the answer.
+- name: Urgent tickets to chat
+  who_maintains: IT operations (no developers)
+  volume_per_day: 40
+  logic: simple
+  risk: medium            # a missed alert delays an urgent fix
+  changes: often          # wording, channels, rules
+- name: Monthly license report to finance
+  who_maintains: IT operations
+  volume_per_day: 0.03
+  logic: simple
+  risk: low
+  changes: rarely
+- name: Leaver offboarding across five systems
+  who_maintains: automation team
+  volume_per_day: 2
+  logic: complex          # order of steps, partial failures, exceptions
+  risk: high              # a missed step leaves access open
+  changes: rarely
+- name: Nightly sync of 50,000 asset records
+  who_maintains: automation team
+  volume_per_day: 50000
+  logic: complex          # matching rules, conflicts
+  risk: medium
+  changes: rarely
+- name: Event sign-up form into a spreadsheet
+  who_maintains: marketing
+  volume_per_day: 20
+  logic: simple
+  risk: low
+  changes: often
