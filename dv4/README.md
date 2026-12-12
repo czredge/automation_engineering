@@ -1,41 +1,101 @@
 # D-V4 · Storage and File Formats
 
-**Module: Data Engineering Essentials** · Lesson 85 of 88
+Module · Data Engineering Essentials · Lesson 85 of 88
 
-> The same day of orders as CSV, JSON and Parquet: 1.7 MB, 3.0 MB and 168 KB. Land every day in object storage, one folder per date, then query two months of orders in a fifth of a second with DuckDB, after a time-zone mistake splits one day in two.
+*The same day of orders as CSV, JSON and Parquet: 1.7 MB, 3.0 MB and 168 KB. Land every day in object storage, one folder per date, then query two months of orders in a fifth of a second with DuckDB, after a time-zone mistake splits one day in two.*
+
+**Video:** this lesson's video is linked from chapter D-V4 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Use object storage as a landing zone, compare CSV, JSON and Parquet for size and types, keep everything in UTC, partition files by date and replace them idempotently, and query the lake with DuckDB.
+Land every day of orders in object storage as Parquet, partitioned by date in UTC, then query the lake.
 
 ## Before you start
 
-- **Builds on:** D-V3 (the pipeline), D-V1 (landing)
-- **Time:** about 2–3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** D-V3 (the pipeline), D-V1 (landing)
 
-## Your task
+**Before you start:** Lab folder `dv4`. Time: about 2–3 hours.
 
-**Land every day of orders in object storage as Parquet, partitioned by date in UTC, then query the lake.**
+## Files
 
-Export one day in three formats and compare them. Check the column types, and check the time zone. Land every day as Parquet, one folder per date, in UTC. Then query the lake, and see how much faster it is when you filter on the date.
+This folder holds:
 
-## Lab files
+- [`WORKSHEET.md`](WORKSHEET.md)
+- [`duck.py`](duck.py)
+- [`env.example.sh`](env.example.sh)
+- [`lakeconf.py`](lakeconf.py)
+- [`land.py`](land.py)
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with [`lab/README.md`](lab/README.md), then [`lab/WORKSHEET.md`](lab/WORKSHEET.md).
+## Steps
 
-In `lab/`: `duck.py`, `env.example.sh`, `lakeconf.py`, `land.py`, `README.md`, `WORKSHEET.md`.
+In your Compose lab, run `psql` through `docker compose exec` on the database container wherever the videos use `kubectl -n shop exec postgres-0 --` (see the module opener).
 
-## Lab walkthrough
+1. Set up: 
+```
+python3 -m venv venv && ./venv/bin/pip install duckdb pyarrow "psycopg[binary]"
+cp env.example.sh env.sh && . ./env.sh
+alias duck='./venv/bin/python duck.py'
+```
+2. Export one day of orders as CSV, convert it to JSON and Parquet, and write down the three sizes: 
+```
+psql -U postgres -c "\copy (SELECT id, total, status, created FROM orders WHERE created >= '2026-11-26' AND created < '2026-11-27') TO STDOUT WITH (FORMAT csv, HEADER)" > orders-day.csv
+duck "COPY (FROM 'orders-day.csv') TO 'orders-day.json' (FORMAT json)"
+duck "COPY (FROM 'orders-day.csv') TO 'orders-day.parquet' (FORMAT parquet)"
+ls -lh orders-day.*
+```
+3. Run `DESCRIBE` on the CSV and on the Parquet file, and note which stores its column types. Then group the day by `created::date` in local time and in UTC, and note what changes.
+4. Land every day, one folder per date, then query the lake, with and without a filter on the date: 
+```
+./venv/bin/python land.py <first-day> <last-day>
+duck "SELECT date, count(*), sum(total) FROM read_parquet('s3://lake/raw/orders/*/*.parquet', hive_partitioning = true) GROUP BY date ORDER BY date DESC LIMIT 3"
+```
 
-Run the object storage as a container in your Compose lab, as the module opener describes; the landing script only needs its address and credentials. Sizes depend on the data: these orders have few distinct values per column, which Parquet compresses especially well. Timings are from one small lab machine with the storage on the same host; over a network they are higher, but the difference between reading one partition and all of them stays.
+## You're done when
 
-## The full lesson
+- [ ] You've compared the three formats' sizes and column types.
+- [ ] Every day is landed as Parquet, one folder per date, in UTC.
+- [ ] You've queried the lake, and seen the difference a date filter makes.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## If it doesn't work
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+- **One day splits into two.** Your session is in local time. `lakeconf.py` sets `TimeZone = 'UTC'`; partitions should use UTC.
+- **DuckDB can't download its S3 extension.** Install the `duckdb-extension-httpfs` package from PyPI, with a matching DuckDB version; `lakeconf.py` loads it from there.
+
+## About this kit
+
+Lands the shop's orders in object storage as Parquet, one folder per day, and queries them with DuckDB.
+
+```bash
+python3 -m venv venv && ./venv/bin/pip install duckdb pyarrow "psycopg[binary]"
+cp env.example.sh env.sh && . ./env.sh       # fill in your values
+alias duck='./venv/bin/python duck.py'
+
+# one day, three formats
+kubectl -n shop exec postgres-0 -- psql -U postgres -c "\copy (SELECT id, total, status, created FROM orders WHERE created >= '2026-11-26' AND created < '2026-11-27') TO STDOUT WITH (FORMAT csv, HEADER)" > orders-day.csv
+duck "COPY (FROM 'orders-day.csv') TO 'orders-day.json' (FORMAT json)"
+duck "COPY (FROM 'orders-day.csv') TO 'orders-day.parquet' (FORMAT parquet)"
+ls -lh orders-day.*
+
+# land every day, then query the lake
+./venv/bin/python land.py <first-day> <last-day>
+duck "SELECT date, count(*), sum(total) FROM read_parquet('s3://lake/raw/orders/*/*.parquet', hive_partitioning = true) GROUP BY date ORDER BY date DESC LIMIT 3"
+```
+
+| File | What it is |
+|---|---|
+| `lakeconf.py` | opens DuckDB with S3 access, in UTC |
+| `duck.py` | runs one SQL statement and prints the result (`--time` adds the time) |
+| `land.py` | lands one day, or a range of days, as `s3://lake/raw/orders/date=YYYY-MM-DD/orders.parquet`; rerunning a day replaces its file |
+| `WORKSHEET.md` | the task |
+
+If DuckDB can't download its S3 extension in your lab, install the `duckdb-extension-httpfs` package from PyPI with a matching DuckDB version; `lakeconf.py` loads it from there.
+
+These are examples for your practice lab: read them before you run them.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← D-V3](../dv3/) · [All lessons](../README.md) · [D-V5 →](../dv5/)
+[← dv3](../dv3/) · [All lessons](../README.md) · [dv5 →](../dv5/)

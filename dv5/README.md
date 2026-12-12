@@ -1,43 +1,92 @@
 # D-V5 · Data Quality and Contracts
 
-**Module: Data Engineering Essentials** · Lesson 86 of 88
+Module · Data Engineering Essentials · Lesson 86 of 88
 
-> Write down what the orders data must look like, check every day against it, and send bad rows to quarantine instead of the report. On its first run, the contract catches the landing script itself, which had guessed two column types wrong.
+*Write down what the orders data must look like, check every day against it, and send bad rows to quarantine instead of the report. On its first run, the contract catches the landing script itself, which had guessed two column types wrong.*
+
+**Video:** this lesson's video is linked from chapter D-V5 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Recognize the ways data goes bad, write a data contract with schema, row and dataset rules, quarantine bad rows with reasons, record known gaps, and decide who is told when a check fails.
+Write a contract for the orders data, and enforce it.
 
 ## Before you start
 
-- **Builds on:** D-V4 (landing), P4-V3 (schemas), P3-V4 (refusing bad output)
-- **Time:** about 2–3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** D-V4 (landing), P4-V3 (schemas), P3-V4 (refusing bad output)
 
-## Your task
+**Before you start:** Lab folder `dv5`. Time: about 2–3 hours.
 
-**Write a contract for the orders data, and enforce it.**
+## Files
 
-Agree the schema and rules with the source owner, and check every landed day. Add bad rows on purpose, and find them in quarantine, with their reasons. Then write down the known gaps, and who to tell when a check fails.
+This folder holds:
 
-## Lab files
+- [`WORKSHEET.md`](WORKSHEET.md)
+- [`checks.py`](checks.py)
+- [`lakeconf.py`](lakeconf.py)
+- [`orders.contract.yaml`](orders.contract.yaml)
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with [`lab/README.md`](lab/README.md), then [`lab/WORKSHEET.md`](lab/WORKSHEET.md).
+## Steps
 
-In `lab/`: `checks.py`, `lakeconf.py`, `orders.contract.yaml`, `README.md`, `WORKSHEET.md`.
+In your Compose lab, run `psql` through `docker compose exec` on the database container wherever the videos use `kubectl -n shop exec postgres-0 --` (see the module opener).
 
-## Lab walkthrough
+1. Read the contract, and for each rule write what would go wrong in the daily sales report without it.
+2. Check one landed day: good rows go to `s3://lake/clean/orders/`, bad rows to `s3://lake/quarantine/orders/` with the reason. It exits 1 on a schema or dataset failure. 
+```
+. ./env.sh
+./venv/bin/python checks.py 2026-11-26
+```
+3. Add bad rows to the source on purpose, land today again, check it, and find them in quarantine with their reasons. Then delete them from the source. 
+```
+psql -U postgres -c "INSERT INTO orders (id, total, status) VALUES ('test-neg', -12, 'paid'), ('test-refund', 20, 'refunded')"
+./venv/bin/python ../dv4/land.py $(date -u +%F) && ./venv/bin/python checks.py $(date -u +%F)
+psql -U postgres -c "DELETE FROM orders WHERE id LIKE 'test-%'"
+```
+4. Find when `order_items` started being written, add it to the contract's `known_gaps`, and write a rule that checks it only for orders after that time.
+5. Write down who you tell when a check fails, and the message you'd send the source owner about the bad rows.
 
-In your Compose lab, add the test rows through `docker compose exec` on the database container, and delete them from the source afterwards, as the lesson did. A note about a "new column `date`" came from DuckDB treating the `date=` folder as a column; `checks.py` now reads the file with `hive_partitioning = false`.
+## You're done when
 
-Tools such as dbt tests, Great Expectations or Soda do the same job at larger scale; the contract and the habits are the same.
+- [ ] Every landed day is checked against the contract.
+- [ ] The bad rows are in quarantine, each with its reason.
+- [ ] The known gaps are in the contract, and you've written who to tell when a check fails.
 
-## The full lesson
+## If it doesn't work
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+- **The schema check fails on a day landed earlier.** The CSV reader inferred the types. Cast to the contract's types when landing, and land the days again.
+- **The check reports a new column called `date`.** DuckDB read the `date=` folder as a column. Read the file with `hive_partitioning = false`, as `checks.py` does.
+- **An old quarantine file is still there after a clean run.** `checks.py` doesn't delete it. Clear the folder yourself.
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+## About this kit
+
+Checks one day of landed orders (from the storage lesson's `land.py`) against a written contract. Good rows go to `s3://lake/clean/orders/`, bad rows to `s3://lake/quarantine/orders/` with the reason.
+
+```bash
+. ./env.sh                                   # same settings as the storage lab
+./venv/bin/python checks.py 2026-11-26        # PASS or FAIL, exit code 0 or 1
+
+# add some bad rows to the source, land the day again, check again
+kubectl -n shop exec postgres-0 -- psql -U postgres -c "INSERT INTO orders (id, total, status) VALUES ('test-neg', -12, 'paid'), ('test-refund', 20, 'refunded')"
+./venv/bin/python ../dv4/land.py $(date -u +%F) && ./venv/bin/python checks.py $(date -u +%F)
+
+# clean up
+kubectl -n shop exec postgres-0 -- psql -U postgres -c "DELETE FROM orders WHERE id LIKE 'test-%'"
+```
+
+| File | What it is |
+|---|---|
+| `orders.contract.yaml` | the contract: owners, schema, row rules, dataset rules, known gaps |
+| `checks.py` | runs the contract against one day; splits clean and quarantined rows; exits 1 on a schema or dataset failure |
+| `lakeconf.py` | DuckDB with S3 access, in UTC (same as the storage lab) |
+| `WORKSHEET.md` | the task |
+
+`checks.py` doesn't delete an old quarantine file when a later run finds no bad rows; clear the folder yourself, or add that as an exercise.
+
+These are examples for your practice lab: read them before you run them.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← D-V4](../dv4/) · [All lessons](../README.md) · [D-V6 →](../dv6/)
+[← dv4](../dv4/) · [All lessons](../README.md) · [dv6 →](../dv6/)

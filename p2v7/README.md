@@ -1,43 +1,63 @@
 # P2-V7 · Infrastructure as Code
 
-**Stage 2: Automation and AI** · Lesson 19 of 88
+Stage 2 · Automation and Ai · Lesson 19 of 88
 
-> What if you could rebuild your whole lab from one file? Provision a small environment with infrastructure as code, and read the plan before anything changes.
+*What if you could rebuild your whole lab from one file? Provision a small environment with infrastructure as code, and read the plan before anything changes.*
+
+**Video:** this lesson's video is linked from chapter P2-V7 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Describe infrastructure in code, read a plan's create, update and replace markers, apply changes and understand state, find drift, and review infrastructure changes safely.
+Provision a small environment with code, change it, detect drift, and destroy it.
 
 ## Before you start
 
-- **Builds on:** P2-V6 (desired state, idempotency), P1-V10 (cloud resources)
-- **Time:** about 2–3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V6 (desired state, idempotency), P1-V10 (cloud resources)
 
-## Your task
+**Before you start:** Lab folder `p2v7`. Time: about 2–3 hours.
 
-**Provision a small lab environment.**
+## Files
 
-Install Terraform or OpenTofu in your lab VM, and write the configuration from the lesson. Run `init` and `plan`, review the plan, then apply it and confirm the files exist.
+This folder holds:
 
-Change the web port, read the replacement in the plan, and apply. Then delete a file and let the plan find it. Destroy everything at the end. Commit the configuration, and add the state files to `.gitignore`.
+- [`main.tf`](main.tf)
 
-## Lab files
+## Steps
 
-None needed: this lesson uses the practice lab you already have.
+1. Install OpenTofu or Terraform. The commands below use `tofu`; replace it with `terraform` if you prefer.
+2. Copy the folder's `main.tf` into a new folder, then:
+ 
+```
+tofu init
+tofu plan -out=tfplan       # read it: what will be created?
+tofu apply tfplan
+tofu state list             # the files now exist
+```
+3. Change the web port: `tofu plan -var web_port=8081 -out=tfplan`. The plan shows a replacement. Apply it.
+4. Delete one of the created files by hand, then run `tofu plan`. It shows the file will be created again: that's drift.
+5. Clean up: `tofu destroy`.
+6. Add to `.gitignore`: `.terraform/`, `*.tfstate`, `*.tfstate.*`, and `tfplan`. Commit the configuration.
 
-## Lab walkthrough
+## You're done when
 
-The on-screen output is real, captured with OpenTofu 1.8.8 and the `hashicorp/local` 2.5.2 provider: the first plan (including the default `file_permission = "0777"`), apply, `state list`, the no-changes plan, the `web_port=8081` replacement, the `0777` to `0644` replacement, the drift after deleting a file, and destroy. `main.tf` in the lesson folder passes `tofu fmt -check` and `tofu validate`. Terraform prints the same output with its own name in place of OpenTofu's, and the configuration works unchanged with either.
+- [ ] You've applied a reviewed plan, read a replacement, and seen drift detected.
+- [ ] Everything is destroyed, and no state file is in Git.
 
-Run `destroy` before deleting the folder, so that state and resources stay in step.
+## If it doesn't work
 
-## The full lesson
+- **`tofu: command not found`.** Follow OpenTofu's install instructions for Ubuntu, or install Terraform from HashiCorp's apt repository.
+- **You deleted the folder before destroying.** State is gone, so the tool no longer knows what it made. Always destroy first.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## About this kit
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+`main.tf` manages two local files under `out/`, so it costs nothing and touches nothing outside this folder. `tofu init` downloads the `hashicorp/local` provider, so the first run needs internet access.
+
+`out/`, `.terraform/`, `terraform.tfstate`, and `tfplan` are created when you run it. Keep them out of Git (step 6).
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V6](../p2v6/) · [All lessons](../README.md) · [P2-V8 →](../p2v8/)
+[← p2v6](../p2v6/) · [All lessons](../README.md) · [p2v8 →](../p2v8/)

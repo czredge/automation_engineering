@@ -1,43 +1,59 @@
 # P2-V11 · Writing Useful Prompts
 
-**Stage 2: Automation and AI** · Lesson 23 of 88
+Stage 2 · Automation and Ai · Lesson 23 of 88
 
-> Vague question, vague answer. Turn a fuzzy troubleshooting prompt about a failing cron job into one that gets a precise, testable fix.
+*Vague question, vague answer. Turn a fuzzy troubleshooting prompt about a failing cron job into one that gets a precise, testable fix.*
+
+**Video:** this lesson's video is linked from chapter P2-V11 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Build a prompt from goal, context, constraints, examples and format, separate data from instructions, iterate with evidence, and save prompts that work as templates.
+Turn a vague troubleshooting question into a structured prompt, and test the answer.
 
 ## Before you start
 
-- **Builds on:** P2-V10 (context), P2-V2 (`kev_report.py`)
-- **Time:** about 1.5 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V10 (context), P2-V2 (`kev_report.py`)
 
-## Your task
+**Before you start:** Lab folder `p2v11` (includes `prompt-template.md`). Time: about 1.5 hours.
 
-**Improve a vague troubleshooting question.**
+## Files
 
-Pick a real problem from your lab, or reproduce this one: schedule `kev_report.py` in your crontab with a relative path, and read its log. Write the vague version first and save the answer.
+This folder holds:
 
-Then rebuild it with the template: goal, context, constraints, an example and a format. Compare the two answers: which parts of the prompt made the biggest difference? Test the top hypothesis, and record the result.
+- [`prompt-template.md`](prompt-template.md)
 
-## Lab files
+## Steps
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with [`lab/README.md`](lab/README.md).
+1. Reproduce a real cron failure. Add this line with `crontab -e`:
+ 
+```
+*/2 * * * * python3 ~/stage1-project/kev_report.py kev_sample.json >> ~/kev.log 2>&1
+```
+2. Wait two minutes, then read the log:
+ 
+```
+$ tail -n 1 ~/kev.log
+ERROR could not load catalog from kev_sample.json: [Errno 2] No such file or directory: 'kev_sample.json'
+```
+3. Ask an AI assistant the vague version, "my cron job doesn't work", and save the answer.
+4. Rebuild the question with the folder's `prompt-template.md`: goal, context (Ubuntu 24.04, the crontab line, the exact error), constraints, one example, and the format you want. Put pasted output between tags or triple backticks.
+5. Compare the answers, then test the top hypothesis. From your home directory, as cron runs: `cd ~ && python3 ~/stage1-project/kev_report.py kev_sample.json`.
+6. Fix it with an absolute path to the data file, and confirm the next run works. Then remove the line with `crontab -e`.
 
-In `lab/`: `prompt-template.md`, `README.md`.
+## You're done when
 
-## Lab walkthrough
+- [ ] You have both answers, and a note on which parts of the prompt made the difference.
+- [ ] You've tested the hypothesis, fixed the job, and removed the crontab line.
 
-The cron failure is real. Run from the home folder, as cron does, the script logs `ERROR could not load catalog from kev_sample.json: [Errno 2] No such file or directory: 'kev_sample.json'`; run from the project folder, it logs `INFO loaded 6 entries from kev_sample.json`. A schedule of `*/2 * * * *` runs every two minutes for quick testing; remove the line afterwards with `crontab -e`. `prompt-template.md` holds a blank template and the worked example.
+## If it doesn't work
 
-## The full lesson
+- **Nothing appears in `~/kev.log`.** Check the line with `crontab -l`, and wait for the next even minute.
+- **The AI blames cron's PATH.** Plausible in general, but not the cause here. Your test in step 5 decides.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## Safety
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V10](../p2v10/) · [All lessons](../README.md) · [P2-V12 →](../p2v12/)
+[← p2v10](../p2v10/) · [All lessons](../README.md) · [p2v12 →](../p2v12/)

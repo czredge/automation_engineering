@@ -1,41 +1,69 @@
 # P2-V1 · Command-Line Scripting
 
-**Stage 2: Automation and AI** · Lesson 13 of 88
+Stage 2 · Automation and Ai · Lesson 13 of 88
 
-> Stop checking servers by hand. Write a script that reports service, disk and network health in one run, and tells a scheduler whether everything passed.
+*Stop checking servers by hand. Write a script that reports service, disk and network health in one run, and tells a scheduler whether everything passed.*
+
+**Video:** this lesson's video is linked from chapter P2-V1 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Write a Bash script with variables, conditions, loops, exit codes and deliberate error handling, and recognize the same ideas in PowerShell.
+Collect service, disk, and network status in one script that reports through its exit code.
 
 ## Before you start
 
-- **Builds on:** P1-V3 (services), P1-V6 (gateway), P1-V7 (checks in order)
-- **Time:** about 3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P1-V3 (services), P1-V6 (gateway), P1-V7 (checks in order)
 
-## Your task
+**Before you start:** Lab folder `p2v1`. Time: about 3 hours.
 
-**Collect service, disk, and network status.**
+## Files
 
-Write `lab-status.sh` in your lab VM. Check at least two services, disk usage on the root file system, and whether the default gateway responds. Print one clear line per check, and exit with zero if everything passed or one if anything failed.
+This folder holds:
 
-Test both paths: run it normally, then stop nginx and run it again. Confirm that the output and the exit code change. Save the script in your Stage 1 project folder; it goes into Git in P2-V3.
+- [`lab-status.sh`](lab-status.sh)
 
-## Lab files
+## Steps
 
-None needed: this lesson uses the practice lab you already have.
+1. Create `lab-status.sh`, with one line per check, for example:
+ 
+```
+#!/usr/bin/env bash
+fail=0
+for svc in nginx ssh; do
+  if systemctl is-active --quiet "$svc"; then echo "OK   service $svc"
+  else echo "FAIL service $svc"; fail=1; fi
+done
+used=$(df --output=pcent / | tail -1 | tr -dc '0-9')
+if [ "$used" -lt 90 ]; then echo "OK   disk / ${used}%"
+else echo "FAIL disk / ${used}%"; fail=1; fi
+gw=$(ip route | awk '/^default/ {print $3; exit}')
+if ping -c 1 -W 2 "$gw" >/dev/null; then echo "OK   gateway $gw"
+else echo "FAIL gateway $gw"; fail=1; fi
+exit "$fail"
+```
+2. Check the syntax, make it executable, and run it:
+ 
+```
+bash -n lab-status.sh && chmod +x lab-status.sh
+./lab-status.sh; echo "exit=$?"        # all OK, exit=0
+```
+3. Test the failure path: `sudo systemctl stop nginx`, run it again, and expect a `FAIL` line and `exit=1`. Then `sudo systemctl start nginx`.
+4. Compare yours with the folder's `lab-status.sh`, and save yours in your Stage 1 project folder.
 
-## Lab walkthrough
+## You're done when
 
-The complete reference script, `lab-status.sh`, is in the lesson folder and passes `bash -n` (a syntax check). In a VirtualBox NAT VM the gateway is usually `10.0.2.2`, and it normally answers ping. Useful pieces: `df --output=pcent /` gives the root file system's usage, `ip route | awk '/default/ {print $3}'` gives the gateway, and `ping -c 1 -W 2 "$gw"` tries it once with a 2-second timeout. After stopping nginx, the nginx line should say FAIL and `echo $?` should print 1. Start nginx again with `sudo systemctl start nginx`.
+- [ ] The script prints one line per check.
+- [ ] It exits 0 when everything passes, and 1 when nginx is stopped.
 
-## The full lesson
+## If it doesn't work
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+- **`ssh` shows `FAIL`.** Your VM may have no SSH server. Check another service that runs, such as `cron`.
+- **`Permission denied`.** Run `chmod +x lab-status.sh`, or start it with `bash lab-status.sh`.
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P1-V12](../p1v12/) · [All lessons](../README.md) · [P2-V2 →](../p2v2/)
+[← p1v12](../p1v12/) · [All lessons](../README.md) · [p2v2 →](../p2v2/)

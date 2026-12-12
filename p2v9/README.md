@@ -1,41 +1,72 @@
 # P2-V9 · How AI Works
 
-**Stage 2: Automation and AI** · Lesson 21 of 88
+Stage 2 · Automation and Ai · Lesson 21 of 88
 
-> AI is not one thing. See the difference between AI that sorts data and AI that writes text, and why it matters when you decide whether to trust the output.
+*AI is not one thing. See the difference between AI that sorts data and AI that writes text, and why it matters when you decide whether to trust the output.*
+
+**Video:** this lesson's video is linked from chapter P2-V9 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Tell AI, machine learning, generative AI and LLMs apart, explain training and inference, and compare a classifier with a text generator: what each outputs, how each fails, and how to check it.
+Compare a classification model with a text generator on the same log lines.
 
 ## Before you start
 
-- **Builds on:** AI Basics (the field guide), P2-V2 (Python)
-- **Time:** about 2 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** AI Basics (the field guide), P2-V2 (Python)
 
-## Your task
+**Before you start:** Lab folder `p2v9`. Time: about 2 hours.
 
-**Compare a classification task with text generation.**
+## Files
 
-Run `classify_logs.py` in your lab VM. Record the accuracy, and the label and confidence for each new line. Add three log lines of your own, including one unlike anything in the training data, and note what happens.
+This folder holds:
 
-Then ask an AI assistant to classify the same lines as benign or suspicious and explain why. Compare the two: which was easier to check, which explained itself better, and where each could be wrong.
+- [`classify_logs.py`](classify_logs.py)
 
-## Lab files
+## Steps
 
-None needed: this lesson uses the practice lab you already have.
+1. Install scikit-learn: `sudo apt install -y python3-sklearn`.
+2. Run the classifier, and record the accuracy, and the label and confidence for each new line:
+ 
+```
+$ python3 classify_logs.py
+accuracy 1.00
+suspicious 0.95 ...
+benign     0.91 ...
+benign     0.58 ...
+```
+3. Add three log lines of your own, as the README shows, including one unlike anything in the training data. Run it again, and note what happens to that line.
+4. Ask an AI assistant to label the same lines as benign or suspicious, and to explain why.
+5. Compare: which was easier to check, which explained itself better, and where each could be wrong.
 
-## Lab walkthrough
+## You're done when
 
-`classify_logs.py` uses scikit-learn (TF-IDF features and logistic regression) with a fixed random seed, so you should get exactly the lesson's numbers: accuracy 1.00, then 0.95 suspicious, 0.91 benign and 0.58 benign. Install scikit-learn with `sudo apt install python3-sklearn`, or `pip install scikit-learn` in a virtual environment. Your own unfamiliar line will probably also get a low-confidence label; that is the point to notice.
+- [ ] You've recorded the classifier's labels and confidences, before and after your lines.
+- [ ] You've written a short comparison of the two approaches.
 
-## The full lesson
+## If it doesn't work
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+- **`ModuleNotFoundError: sklearn`.** Install `python3-sklearn`, or use `pip install scikit-learn` in a virtual environment.
+- **Your numbers differ from the book's.** The script uses a fixed seed, so they should match until you add lines. Check that you ran the folder's version.
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+## About this kit
+
+`classify_logs.py` generates its own training data, so it needs no other files. To add your own lines (step 3), append them to the `NEW_LINES` list near the top:
+
+```
+NEW_LINES = [
+    ...
+    "sshd[2301]: Accepted password for bob from 10.0.2.2 port 50610 ssh2",
+    "sudo: dave : TTY=pts/2 ; PWD=/home/dave ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow",
+    "postfix/smtpd[901]: connect from unknown[192.0.2.10]",
+]
+```
+
+The data and the split use a fixed seed (`SEED = 17`), so the first run prints exactly the numbers in the book. Changing `NEW_LINES` doesn't change them; changing `SEED` or the generator does.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V8](../p2v8/) · [All lessons](../README.md) · [P2-V10 →](../p2v10/)
+[← p2v8](../p2v8/) · [All lessons](../README.md) · [p2v10 →](../p2v10/)

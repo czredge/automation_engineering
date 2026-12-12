@@ -1,46 +1,79 @@
 # P1-V7 · Troubleshooting a Failed Connection
 
-**Stage 1: Systems Foundations** · Lesson 7 of 88
+Stage 1 · Systems Foundations · Lesson 7 of 88
 
-> "It can't connect" is the most common ticket in IT. Diagnose a failed connection from the command line, one layer at a time, and prove the cause with a packet capture.
+*"It can't connect" is the most common ticket in IT. Diagnose a failed connection from the command line, one layer at a time, and prove the cause with a packet capture.*
+
+**Video:** this lesson's video is linked from chapter P1-V7 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Work through a failed connection from the bottom of the network stack to the top, read the errors that each layer gives, and confirm the cause from the packets themselves.
+Diagnose two failed connections with command-line tools and a packet capture.
 
 ## Before you start
 
-- **Builds on:** P1-V6 (addresses, gateway, DNS, ports)
-- **Time:** about 2 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P1-V6 (addresses, gateway, DNS, ports)
 
-## Your task
+**Before you start:** Lab folder `p1v7` (needs nginx from P1-V3). Time: about 2 hours.
 
-**Diagnose a failed connection with command-line tools and packet capture.**
+## Files
 
-Break a connection on purpose in your lab VM and diagnose it. Add a hosts file entry so that `lab-web` points to `127.0.0.1`, and confirm that `curl` gets a response from nginx.
+This folder holds:
 
-- **Fault one:** stop nginx. Run `curl` again while `tcpdump` captures the traffic. You should see a reset.
-- **Fault two:** point `lab-web` at `203.0.113.99` instead. Use `getent` and `tcpdump` to find out why `curl` now hangs.
+- [`fault-record.md`](fault-record.md)
 
-For each fault, record the symptom, the command that revealed the cause, the evidence, the fix, and how you verified it.
+## Steps
 
-## Lab files
+**Set up**
 
-None needed: this lesson uses the practice lab you already have.
+1. Point a test name at the VM itself, and check that it works:
+```
+echo "127.0.0.1 lab-web" | sudo tee -a /etc/hosts
+curl -I http://lab-web      # HTTP/1.1 200 OK
+```
 
-## Lab walkthrough
+**Fault 1: a stopped service**
 
-For fault one, capture on the loopback interface (`sudo tcpdump -i lo port 80`), because `lab-web` points at `127.0.0.1`. The reset appears as `[R.]` in tcpdump's output. For fault two, `getent hosts lab-web` shows the wrong address straight away; capture on the VM's main interface (often `enp0s3`) or with `-i any`. With VirtualBox NAT, the connection usually times out; some setups report "No route to host". Either way, the cause is the hosts entry.
+1. Stop nginx: `sudo systemctl stop nginx`
+2. In a second terminal, start a capture on the loopback interface: `sudo tcpdump -i lo -n port 80`
+3. In the first terminal, run `curl -I http://lab-web`. It fails at once: curl 8 reports `Couldn't connect to server`, and older versions say `Connection refused`. The capture shows the cause:
+ 
+```
+IP 127.0.0.1.51234 > 127.0.0.1.80: Flags [S], ...
+IP 127.0.0.1.80 > 127.0.0.1.51234: Flags [R.], ...
+```
+4. Fix and verify: `sudo systemctl start nginx`, then `curl -I http://lab-web`.
 
-Afterwards, remove the test lines from `/etc/hosts`, start nginx again, and verify with `curl -I http://localhost`.
+**Fault 2: a wrong name**
 
-## The full lesson
+1. Point the name somewhere else: `sudo sed -i 's/^127.0.0.1 lab-web$/203.0.113.99 lab-web/' /etc/hosts`
+2. Run `curl -I --max-time 10 http://lab-web`. It hangs, then times out.
+3. Find out why: `getent hosts lab-web` shows `203.0.113.99`. A capture with `sudo tcpdump -i any -n host 203.0.113.99` shows SYNs sent again and again, with no reply.
+4. Fix and verify: point the name back to 127.0.0.1 and run curl again.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+Clean up: `sudo sed -i '/lab-web/d' /etc/hosts`, then `curl -I http://localhost`.
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+**Record each fault like this**
+
+| Symptom | Command that revealed the cause | Evidence | Fix | Verification |
+|---|---|---|---|---|
+| curl fails at once | tcpdump on `lo` | SYN answered by reset | Started nginx | curl returns 200 |
+
+## You're done when
+
+- [ ] You have a record row for each fault, with the evidence for each.
+- [ ] Your hosts file is clean, and nginx answers on localhost.
+
+## If it doesn't work
+
+- **tcpdump shows nothing.** Check the interface. Fault 1 needs `-i lo`, because `lab-web` points at 127.0.0.1.
+- **Fault 2 reports `No route to host` instead of a timeout.** Some network setups answer that way. Either way, `getent hosts lab-web` reveals the wrong address.
+- **`traceroute` isn't installed.** Run `sudo apt install traceroute`, or use `tracepath`, which is usually preinstalled.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P1-V6](../p1v6/) · [All lessons](../README.md) · [P1-V8 →](../p1v8/)
+[← p1v6](../p1v6/) · [All lessons](../README.md) · [p1v8 →](../p1v8/)

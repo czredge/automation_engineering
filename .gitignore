@@ -1,0 +1,13 @@
+.env
+*.key
+*.pem
+kubeconfig*
+__pycache__/
+*.pyc
+.venv/
+venv/
+services/wheels/
+*.db
+.DS_Store
+.idea/
+.vscode/

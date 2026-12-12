@@ -1,45 +1,56 @@
 # P2-V8 · Technical Communication
 
-**Stage 2: Automation and AI** · Lesson 20 of 88
+Stage 2 · Automation and Ai · Lesson 20 of 88
 
-> The best fix is useless if nobody can repeat it. Write tickets, change records and runbooks with implementation, verification and rollback steps that people will actually follow.
+*The best fix is useless if nobody can repeat it. Write tickets, change records and runbooks with implementation, verification and rollback steps that people will actually follow.*
+
+**Video:** this lesson's video is linked from chapter P2-V8 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Write for the reader under pressure: useful tickets, change records, runbooks with checks and rollback, clear diagrams and handovers, and records that work as evidence.
+Write implementation, verification, and rollback procedures that someone else can follow.
 
 ## Before you start
 
-- **Builds on:** P2-V3 (reviews), P2-V4 (the `lab-web` container)
-- **Time:** about 2–3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V3 (reviews), P2-V4 (the `lab-web` container)
 
-## Your task
+**Before you start:** Lab folder `p2v8` (includes `change-record-template.md`). Time: about 2–3 hours.
 
-**Write implementation, verification, and rollback procedures.**
+## Files
 
-Use the change-record template for a real change in your lab, such as moving `lab-web` into its container. Every step needs a command and an expected result, and every verification needs evidence.
+This folder holds:
 
-Then swap with a classmate. Have them run your procedures exactly as written, including the rollback, and note where they got stuck. Fix those places, and commit the change record to your repository.
+- [`change-record-template.md`](change-record-template.md)
 
-## Lab files
+## Steps
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with [`lab/README.md`](lab/README.md).
+1. Open the folder's `change-record-template.md`. It includes a worked example: moving `lab-web` into its container.
+2. Choose a real change in your lab, such as running `lab-web` from the P2-V4 container on port 80.
+3. Write the implementation: numbered steps, each with the exact command and the expected result.
+4. Write the verification, with evidence. For example:
+ 
+```
+curl -s -o /dev/null -w '%{http_code}\n' http://localhost   # expect 200
+docker logs lab-web | tail -1                               # your request appears
+```
+5. Write the rollback, and test it before the change.
+6. Swap with a classmate. They follow your procedure exactly, including the rollback, and note every place they got stuck or had to ask.
+7. Fix those places, and commit the change record.
 
-In `lab/`: `change-record-template.md`, `README.md`.
+## You're done when
 
-## Lab walkthrough
+- [ ] A classmate completed your implementation, verification, and rollback without asking a question.
+- [ ] Your change record is in Git.
 
-The worked example in `change-record-template.md` matches the video. Its commands are consistent with earlier lessons: `systemctl stop`, `disable` and `enable --now`, `docker run --restart unless-stopped -p 80:80`, `curl -w '%{http_code}'` and `docker logs`. The container publishes to port 80 here because the nginx package used port 80; P2-V4 used 8080 for practice.
+## If it doesn't work
 
-A simple way to grade it: your classmate should complete implementation, verification and rollback without asking a single question. Each question they had to ask is a defect to fix.
+- **Your classmate asked questions.** Each question is a defect in the procedure. Add the missing command, expected result, or decision point.
+- **Port 80 is already in use.** The nginx package from Stage 1 holds it. Your implementation must stop and disable it first, and your rollback must start it again.
 
-## The full lesson
+## Safety
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
-
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V7](../p2v7/) · [All lessons](../README.md) · [P2-V9 →](../p2v9/)
+[← p2v7](../p2v7/) · [All lessons](../README.md) · [p2v9 →](../p2v9/)

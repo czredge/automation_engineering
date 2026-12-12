@@ -1,41 +1,57 @@
 # P2-V10 · Understanding LLMs
 
-**Stage 2: Automation and AI** · Lesson 22 of 88
+Stage 2 · Automation and Ai · Lesson 22 of 88
 
-> Ask an AI the same question twice and get two answers. Learn how LLMs really work, and watch missing context change the result.
+*Ask an AI the same question twice and get two answers. Learn how LLMs really work, and watch missing context change the result.*
+
+**Video:** this lesson's video is linked from chapter P2-V10 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Explain tokens, the context window, training and the knowledge cutoff, and inference, and show how adding the right context turns a generic answer into a specific one.
+Show how missing context changes an answer, and measure which context matters most.
 
 ## Before you start
 
-- **Builds on:** P2-V9 (generation), P1-V11 (the nginx typo)
-- **Time:** about 1.5 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V9 (generation), P1-V11 (the nginx typo)
 
-## Your task
+**Before you start:** Lab folder `p2v10`. Time: about 1.5 hours.
 
-**Show how missing context changes an answer.**
+## Files
 
-In your lab, break nginx with a typo, as in P1-V11. Then start a new conversation with an AI assistant and ask in three rounds: the bare question, then with the `nginx -t` output, then with what you changed.
+This folder holds:
 
-Record each answer and score it: was it correct, specific, and testable in your lab? Estimate the tokens you added each round, and note which piece of context made the biggest difference.
+- [`WORKSHEET.md`](WORKSHEET.md)
 
-## Lab files
+## Steps
 
-None needed: this lesson uses the practice lab you already have.
+1. Take a snapshot, then break nginx with the P1-V11 typo (`lsten`).
+2. Start a new conversation with an AI assistant, so earlier messages don't leak in.
+3. Ask in three rounds, and save each answer. Round 1: "Why won't my web server start?" Round 2: add the exact `sudo nginx -t` output. Round 3: add what you changed, and in which file.
+4. Score each round, and estimate the tokens you added (characters ÷ 4):
+ 
+| Round | Context added | Tokens (est.) | Correct? | Specific? | Testable in my lab? |
+|---|---|---|---|---|---|
+| 1 | None | 0 |  |  |  |
+5. Fix the typo and verify, as in P1-V11.
 
-## Lab walkthrough
+## You're done when
 
-Start a fresh conversation for the experiment, so that earlier messages don't leak context between rounds. For token estimates, the rule of about four characters per token is good enough; for exact counts, use your provider's tokenizer tool or token-counting API. A simple score sheet has three yes-or-no columns (correct, specific, testable) and one row per round.
+- [ ] You have three scored answers, with token estimates.
+- [ ] You've named the piece of context that made the biggest difference.
 
-## The full lesson
+## If it doesn't work
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+- **Round 1 is already correct.** Some assistants guess well. Score it anyway: was it specific to your system, and could you test it?
+- **The assistant remembers earlier chats.** Turn off memory for this test, or use a fresh account or project.
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+## About this kit
+
+`WORKSHEET.md` has the three prompts, the scoring table, and the fix to verify at the end.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V9](../p2v9/) · [All lessons](../README.md) · [P2-V11 →](../p2v11/)
+[← p2v9](../p2v9/) · [All lessons](../README.md) · [p2v11 →](../p2v11/)

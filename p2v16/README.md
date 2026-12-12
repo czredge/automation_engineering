@@ -1,45 +1,80 @@
 # P2-V16 · Workflows and Agents
 
-**Stage 2: Automation and AI** · Lesson 28 of 88
+Stage 2 · Automation and Ai · Lesson 28 of 88
 
-> AI agents are powerful, and risky. Build a read-only lab health assistant that can look but never touch, with the guardrails built first.
+*AI agents are powerful, and risky. Build a read-only lab health assistant that can look but never touch, with the guardrails built first.*
+
+**Video:** this lesson's video is linked from chapter P2-V16 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Choose between a workflow and an agent, explain how tool use works, enforce permissions in code, test guardrails directly, add human approval for changes, and keep an audit log of every tool call.
+Build and test a read-only lab health assistant.
 
 ## Before you start
 
-- **Builds on:** P2-V14 (AI APIs), P1-V7 (diagnosing a service)
-- **Time:** about 3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V14 (AI APIs), P1-V7 (diagnosing a service)
 
-## Your task
+**Before you start:** Lab folder `p2v16` (includes `lab_health_agent.py` and `test_policy.py`). Time: about 3 hours.
 
-**Build a read-only lab health assistant.**
+## Files
 
-Start from `lab_health_agent.py`. Run it with `--mock` and read the audit log. Add one read-only tool of your own, such as checking a certificate's expiry date, and add guardrail tests for it.
+This folder holds:
 
-Break something in your lab, such as the port conflict, and see whether the assistant finds it. With a key and approval, run it for real. Then check its diagnosis against the evidence yourself.
+- [`lab_health_agent.py`](lab_health_agent.py)
+- [`test_policy.py`](test_policy.py)
 
-## Lab files
+## Steps
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with [`lab/README.md`](lab/README.md).
+1. Create an unprivileged user that can read logs, and give it its own copy of the folder, since it can't read your home folder:
+ 
+```
+sudo useradd -m -G adm labhealth
+sudo cp -r ~/labs/automation_engineering/p2v16 /opt/labhealth && sudo chown -R labhealth /opt/labhealth
+cd /opt/labhealth
+```
+2. Run the assistant with the scripted stand-in planner, then read its audit log:
+ 
+```
+sudo -u labhealth python3 lab_health_agent.py --mock
+tail -n 4 audit.jsonl
+```
+3. Run the guardrail tests: `python3 test_policy.py`. Each asks for something an attacker, or a confused model, might ask for, and expects a denial.
+4. Add one read-only tool of your own, such as certificate expiry with `openssl x509 -enddate -noout -in <certificate>`. Use a fixed command, no shell, and an allowlist for its argument. Add guardrail tests for it.
+5. Break something, such as the P2-V4 port conflict, and see if the assistant finds it.
+6. With an API key and approval only: run it for real. Then check its diagnosis against the evidence yourself.
 
-In `lab/`: `lab_health_agent.py`, `README.md`, `test_policy.py`.
+## You're done when
 
-## Lab walkthrough
+- [ ] The audit log records every tool call.
+- [ ] All guardrail tests pass, including yours.
+- [ ] You've checked the assistant's diagnosis against the evidence.
 
-`--mock` replaces the model with a scripted planner (a fixed sequence of four tool calls and a templated summary) behind a fake HTTP connection, so the real SDK, loop, policy and audit code all run. With a real model, the sequence of tool calls will vary.
+## If it doesn't work
 
-Run the assistant as an unprivileged user, such as a new `labhealth` account. `ss -ltn` without `-p` needs no root; reading logs needs the right group (on Ubuntu, `adm` for `/var/log/syslog` and the nginx logs).
+- **Permission denied reading logs.** The `labhealth` user needs the `adm` group for `/var/log/syslog` and nginx logs.
+- **A real model calls tools in a different order.** Expected. The stand-in follows a fixed script; a real model chooses. The limits and denials should hold either way.
 
-## The full lesson
+## About this kit
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+### Options
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+```
+python3 lab_health_agent.py [--mock] [--question TEXT] [--max-steps N] [--audit FILE]
+```
+
+| Option | What it does |
+| --- | --- |
+| `--mock` | Use the scripted stand-in planner: fixed steps, no API call, no cost |
+| `--question TEXT` | What to ask. Default: "Is lab-web healthy? If not, why not?" |
+| `--max-steps N` | Most tool calls in one run. Default 8; the hard limit is 12 |
+| `--audit FILE` | Where to write the audit log. Default `audit.jsonl`, next to the script |
+
+The tools: `service_status`, `service_logs`, `read_log`, `listening_ports`, `disk_usage`, and `http_check`. Each runs a fixed command without a shell, and `authorize()` checks every argument against an allowlist first. The script refuses to run as root. For a real run, set `ANTHROPIC_API_KEY` and use `sudo -u labhealth -E` so the key reaches the script; `CLAUDE_MODEL` changes the model.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V15](../p2v15/) · [All lessons](../README.md) · [P2-V17 →](../p2v17/)
+[← p2v15](../p2v15/) · [All lessons](../README.md) · [p2v17 →](../p2v17/)

@@ -1,43 +1,60 @@
 # P2-V18 · Evaluating AI Results
 
-**Stage 2: Automation and AI** · Lesson 30 of 88
+Stage 2 · Automation and Ai · Lesson 30 of 88
 
-> "It seems to work" isn't a test. Measure whether an AI tool is actually right by comparing it with known answers, and learn why a perfect score can mean nothing.
+*"It seems to work" isn't a test. Measure whether an AI tool is actually right by comparing it with known answers, and learn why a perfect score can mean nothing.*
+
+**Video:** this lesson's video is linked from chapter P2-V18 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Evaluate an AI system on accuracy, consistency, usefulness, latency and cost; build a labeled test set; read recall and a confusion matrix; avoid overfitting with a held-out set; and decide with all five measures.
+Compare AI systems against known answers, and choose one for triage with numbers.
 
 ## Before you start
 
-- **Builds on:** P2-V9 (the classifier), P2-V14 (AI APIs), P2-V17 (security cases)
-- **Time:** about 3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V9 (the classifier), P2-V14 (AI APIs), P2-V17 (security cases)
 
-## Your task
+**Before you start:** Lab folder `p2v18` (includes `eval_harness.py`, `golden.tsv`, `holdout.tsv` and `rubric.md`). Time: about 3 hours.
 
-**Compare outputs against known answers.**
+## Files
 
-Run `eval_harness.py` for the `rules` and `ml` systems, on `golden.tsv` and on `holdout.tsv`, and compare. With a key and approval, run the `llm` system with five repeats, and add its row to the results table.
+This folder holds:
 
-Score ten answers with the rubric. Write one paragraph: which system would you use for triage, and why? Back it with numbers.
+- [`RESULTS.md`](RESULTS.md)
+- [`classify_logs_api.py`](classify_logs_api.py)
+- [`eval_harness.py`](eval_harness.py)
+- [`golden.tsv`](golden.tsv)
+- [`holdout.tsv`](holdout.tsv)
+- [`rubric.md`](rubric.md)
 
-## Lab files
+## Steps
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with the files below.
+1. Run the harness for the `rules` and `ml` systems, on `golden.tsv` (24 lines) and on `holdout.tsv` (14 lines). The README shows the options.
+2. Fill in a results table:
+ 
+| System | Data | Accuracy | Suspicious recall |
+|---|---|---|---|
+| ml | golden.tsv | 0.62 | 5 of 8 |
+| rules | golden.tsv | 0.96 | 8 of 8 |
+| rules | holdout.tsv | 0.29 | 0 of 5 |
+3. With an API key and approval only: run the `llm` system with five repeats, and add its rows. Note which lines change between runs.
+4. Score ten answers with `rubric.md` (three things, 0 to 2 each).
+5. Write one paragraph: which system would you use for triage, and why? Back it with numbers.
 
-In `lab/`: `classify_logs_api.py`, `eval_harness.py`, `golden.tsv`, `holdout.tsv`, `RESULTS.md`, `rubric.md`.
+## You're done when
 
-## Lab walkthrough
+- [ ] Your table has rows for each system on both files.
+- [ ] Your recommendation cites recall, not just accuracy.
 
-Every metric for the `rules` and `ml` systems in the video is real output of `eval_harness.py` (Ubuntu 24.04, Python 3.13, scikit-learn 1.9.1); `RESULTS.md` has the full tables. The language-model consistency grid and the "seconds per batch" latency are illustrative: no language model was evaluated in production, so the `llm` row is yours to fill in. The `llm` system uses `classify_logs_api.py` from P2-V14.
+## If it doesn't work
 
-## The full lesson
+- **Your numbers differ from the table.** Check the files and system names. The folder's `RESULTS.md` has the reference output.
+- **The `llm` row varies between runs.** That's what `--repeats` measures. Report the range.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## Safety
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V17](../p2v17/) · [All lessons](../README.md) · [P2-V19 →](../p2v19/)
+[← p2v17](../p2v17/) · [All lessons](../README.md) · [p2v19 →](../p2v19/)

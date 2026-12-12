@@ -1,42 +1,70 @@
 # P1-V3 · Files, Processes, and Services Explained
 
-**Stage 1: Systems Foundations** · Lesson 3 of 88
+Stage 1 · Systems Foundations · Lesson 3 of 88
 
-> Files, processes and services look alike until something breaks. Trace one application from its executable file to an always-on service.
+*Files, processes and services look alike until something breaks. Trace one application from its executable file to an always-on service.*
+
+**Video:** this lesson's video is linked from chapter P1-V3 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Find where programs, settings and logs live, read a Linux permission string, explain what a service and its unit file are, and trace a service from definition to process to port.
+Trace one application from executable to running service.
 
 ## Before you start
 
-- **Builds on:** P1-V2 (processes, PIDs and users)
-- **Time:** about 1.5 hours
+**Builds on:** P1-V2 (processes, PIDs and users)
 
-## Your task
+**Before you start:** Lab folder `p1v3` (needs a running service: best done after P1-V4, in your lab VM). Time: about 1.5 hours.
 
-**Trace an application from executable to running service.**
+## Files
 
-On Linux, pick a service such as nginx or ssh. Use `systemctl` to find its unit file, then check the file, the processes and the port. On Windows, use the Print Spooler service: open the Services console, or query it with PowerShell.
+No files: this lab uses your own practice lab.
 
-Record the service name, startup type, executable path, file owner, process ID, and the account it runs as. Then draw the chain: service, definition, file, process.
+## Steps
 
-## Lab files
+**Best done after P1-V4.** This lab works on any computer that already runs nginx or, on Windows, the Print Spooler service. If you don't have nginx yet, don't install it on your everyday computer. The next lesson, P1-V4, builds your practice lab and installs nginx in it. Watch this lesson now, then come back and do this lab in your new lab VM.
 
-None needed: this lesson uses the practice lab you already have.
+**On Linux (nginx)**
 
-## Lab walkthrough
+1. Show the service's state, unit file, and main PID: `systemctl status nginx`. The `Loaded:` line names the unit file; `Main PID:` is the master process.
+2. Read the definition: `systemctl cat nginx`. Find `ExecStart`, the program it runs.
+3. Check the file and its owner: `ls -l /usr/sbin/nginx`. Expect `-rwxr-xr-x 1 root root`.
+4. List its processes and their users:
+ 
+```
+$ ps -o pid,ppid,user,cmd -C nginx
+    PID    PPID USER     CMD
+    731       1 root     nginx: master process /usr/sbin/nginx ...
+    733     731 www-data nginx: worker process
+```
+5. Find its port: `sudo ss -ltnp | grep nginx`. Expect it listening on port 80.
+6. Check that it starts at boot: `systemctl is-enabled nginx` prints `enabled`.
 
-**Best done after P1-V4.** The task works on any computer that already runs a service, such as `ssh` or `cron` on Linux, or the Print Spooler on Windows. Don't install anything on your everyday computer just for this task. The next lesson, P1-V4, builds your practice lab: watch this lesson now, then come back and do the task in your new lab VM.
+**On Windows (Print Spooler)**
 
-In the lab VM, you can install nginx to match the video (`sudo apt install nginx`). `systemctl status nginx` shows whether it is enabled, its main PID and its processes. `systemctl cat nginx` prints the real unit file, which differs from the simplified one in the video. `ls -l /usr/sbin/nginx` shows the owner and permissions, and `ps -o pid,user,cmd -C nginx` shows the master process running as root and the workers as `www-data`. `sudo ss -ltnp` lists listening ports with the process behind each; without `sudo`, it can't show process names for sockets owned by root.
+```
+Get-CimInstance Win32_Service -Filter "Name='Spooler'" |
+  Select-Object Name, StartMode, PathName, ProcessId, StartName
+(Get-Acl C:\Windows\System32\spoolsv.exe).Owner
+```
+The path is `C:\Windows\System32\spoolsv.exe` and the account is usually `LocalSystem`.
 
-## The full lesson
+Then draw the chain: service → definition → file → process → port. Use your own PIDs.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## You're done when
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+- [ ] You've recorded the service name, startup type, executable path, file owner, PID, and account.
+- [ ] You've drawn the chain from service to port.
+
+## If it doesn't work
+
+- **`ss` shows no process names.** Run it with `sudo`. Root-owned sockets are hidden from normal users.
+- **Workers run as `nginx`, not `www-data`.** You're on a Red Hat-based system. The worker account name differs by distribution.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P1-V2](../p1v2/) · [All lessons](../README.md) · [P1-V4 →](../p1v4/)
+[← p1v2](../p1v2/) · [All lessons](../README.md) · [p1v4 →](../p1v4/)

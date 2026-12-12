@@ -1,8 +1,0 @@
-Nov  2 06:01:12 lab-web01 sshd[3101]: Accepted publickey for alice from 192.168.1.20 port 50211 ssh2
-Nov  2 06:02:00 lab-web01 CRON[3120]: (alice) CMD (cd ~/stage1-project && python3 kev_report.py kev_sample.json)
-Nov  2 06:05:19 lab-web01 kernel: [ 9012.118] eth0: link up, 1000 Mbps full duplex
-Nov  2 06:10:11 lab-web01 sshd[3201]: Failed password for invalid user admin from 203.0.113.77 port 51122 ssh2
-Nov  2 06:12:45 lab-web01 sudo[3250]:    bob : TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
-Nov  2 06:16:44 lab-web01 sshd[3320]: Accepted password for root from 198.51.100.140 port 40022 ssh2
-Nov  2 06:18:22 lab-web01 sshd[3340]: Accepted password for carol from 198.51.100.140 port 40030 ssh2
-Nov  2 06:19:05 lab-web01 systemd[1]: nginx.service: Main process exited, code=exited, status=1/FAILURE

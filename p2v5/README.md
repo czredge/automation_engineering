@@ -1,43 +1,55 @@
 # P2-V5 · CI/CD
 
-**Stage 2: Automation and AI** · Lesson 17 of 88
+Stage 2 · Automation and Ai · Lesson 17 of 88
 
-> Catch broken configurations before they reach a server. Set up a GitHub Actions pipeline that checks every change automatically and blocks the merge until it passes.
+*Catch broken configurations before they reach a server. Set up a GitHub Actions pipeline that checks every change automatically and blocks the merge until it passes.*
+
+**Video:** this lesson's video is linked from chapter P2-V5 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Explain CI and CD, build a GitHub Actions workflow with lint, test, validate and build checks, handle pipeline secrets, require checks before merging, and plan a rollback.
+Validate configuration changes automatically, and require the check before merging.
 
 ## Before you start
 
-- **Builds on:** P2-V1 to P2-V4 (the scripts, repository and Dockerfile the pipeline checks)
-- **Time:** about 3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V1 to P2-V4 (the scripts, repository and Dockerfile the pipeline checks)
 
-## Your task
+**Before you start:** Lab folder `p2v5`. Time: about 3 hours.
 
-**Validate a configuration through GitHub Actions.**
+## Files
 
-Add the validate workflow to your repository, with an nginx configuration file and the sample data. Open a pull request with a deliberate mistake, such as the unquoted array or `lsten`. Watch the check fail and read the log. Fix it, push again, and watch it pass.
+This folder holds:
 
-Then turn on branch protection so that the check is required. Record the failed run, the fix and the passing run.
+- [`nginx/default.conf`](nginx/default.conf)
+- [`validate.yml`](validate.yml)
 
-## Lab files
+## Steps
 
-None needed: this lesson uses the practice lab you already have.
+1. Copy the folder's `validate.yml` to `.github/workflows/validate.yml`, and its `nginx/default.conf` into your repository. Commit and push.
+2. Open a pull request with a deliberate mistake, such as `lsten` in `nginx/default.conf`, or removing the quotes around an array in `lab-status.sh`.
+3. In the pull request, open **Checks**, then the failed job's log. Find the cause:
+ 
+```
+nginx: [emerg] unknown directive "lsten" in <file>:<line>
+Error: Process completed with exit code 1.
+```
+4. Fix the mistake, push again, and watch the check pass.
+5. In **Settings → Branches**, add a rule for `main` that requires the `validate` check before merging.
 
-## Lab walkthrough
+## You're done when
 
-The workflow file `validate.yml` is in the lesson folder and passes `actionlint` 1.7.12. The task also needs `nginx/default.conf`, a minimal server block such as `server { listen 80; root /usr/share/nginx/html; }`, plus `lab-status.sh`, `kev_report.py`, `kev_sample.json` and the Dockerfile from P2-V1, P2-V2 and P2-V4. The `ubuntu-24.04` runner image includes ShellCheck, Python 3 and Docker.
+- [ ] You have a failed run, the fix, and a passing run, all recorded.
+- [ ] The `validate` check is required on `main`.
 
-A failed step ends with GitHub's standard line, `Error: Process completed with exit code 1.`; the real error is a few lines above it.
+## If it doesn't work
 
-## The full lesson
+- **The workflow doesn't start.** Check the path: `.github/workflows/validate.yml`, on the branch you pushed.
+- **You can't require status checks.** On private repositories, this depends on your GitHub plan. Make the repository public with lab data only, or note the limit.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## Safety
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V4](../p2v4/) · [All lessons](../README.md) · [P2-V6 →](../p2v6/)
+[← p2v4](../p2v4/) · [All lessons](../README.md) · [p2v6 →](../p2v6/)

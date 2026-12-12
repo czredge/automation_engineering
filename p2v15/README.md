@@ -1,45 +1,102 @@
 # P2-V15 · Connecting AI to Information
 
-**Stage 2: Automation and AI** · Lesson 27 of 88
+Stage 2 · Automation and Ai · Lesson 27 of 88
 
-> A general AI model doesn't know your systems. Make it answer from your own documents instead, with citations: the basics of retrieval-augmented generation (RAG).
+*A general AI model doesn't know your systems. Make it answer from your own documents instead, with citations: the basics of retrieval-augmented generation (RAG).*
+
+**Video:** this lesson's video is linked from chapter P2-V15 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Index documents as chunks and embeddings, compare keyword, semantic and hybrid search, measure retrieval on questions with known answers, build a grounded prompt, and handle questions the documents can't answer.
+Answer questions from a small collection of lab documents, and measure the retrieval.
 
 ## Before you start
 
-- **Builds on:** P2-V10 (context window), P2-V14 (AI APIs)
-- **Time:** about 3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V10 (context window), P2-V14 (AI APIs)
 
-## Your task
+**Before you start:** Lab folder `p2v15` (includes `rag_lab.py`, `questions.txt` and six documents). Time: about 3 hours.
 
-**Answer questions using a small collection of lab documents.**
+## Files
 
-Write five or six short documents about your own lab, or start with the lesson's, and index them. Write eight questions with known answers, including two that the documents can't answer.
+This folder holds:
 
-Run `eval`, compare keyword, semantic and hybrid search, and look at every miss. Then look at the prompts with `--dry-run`. If you have a key, ask for real, and check every citation.
+- [`docs/backup-policy.md`](docs/backup-policy.md)
+- [`docs/change-2026-031.md`](docs/change-2026-031.md)
+- [`docs/kev-notes.md`](docs/kev-notes.md)
+- [`docs/onboarding.md`](docs/onboarding.md)
+- [`docs/runbook-nginx.md`](docs/runbook-nginx.md)
+- [`docs/runbook-ssh.md`](docs/runbook-ssh.md)
+- [`questions.txt`](questions.txt)
+- [`rag_lab.py`](rag_lab.py)
 
-## Lab files
+## Steps
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with [`lab/README.md`](lab/README.md).
+1. Set up the folder as its README describes. It uses spaCy's `en_core_web_lg` word vectors, which run offline.
+2. Look at `docs/` (six fictional lab documents) and `questions.txt` (eight questions, each with the section that should answer it).
+3. Run the evaluation, and compare keyword, semantic, and hybrid search: `python3 rag_lab.py eval`
+4. Look at every miss: what came back, and why?
+5. Write five or six short documents about your own lab, and eight questions with known answers. Include two the documents can't answer. Run the evaluation again.
+6. Ask one question with `--dry-run`, and read the full prompt that would be sent.
+7. With an API key and approval only: ask for real, and check every citation against the document.
 
-In `lab/`: `docs/`, `questions.txt`, `rag_lab.py`, `README.md`.
+## You're done when
 
-## Lab walkthrough
+- [ ] You've compared the three search methods on known answers.
+- [ ] Your two unanswerable questions get "Not in the lab documents".
+- [ ] Every citation you checked matches its document.
 
-Every score, search result, eval line and dry-run prompt in the video is real output of `rag_lab.py` (Ubuntu 24.04, Python 3.13, spaCy 3.8.18 with the `en_core_web_lg` 3.8.0 word vectors, and scikit-learn). The production environment couldn't download models from Hugging Face, so it used spaCy's offline word vectors instead of a modern embedding model.
+## If it doesn't work
 
-The lesson's first attempt used `en_core_web_md`, whose vectors are pruned to 20,000 rows, so "backups" and "backup" scored only 0.20; switching to `en_core_web_lg` fixed it. Averaging every token, including words such as "the", also made every chunk look alike, so the script averages content words only.
+- **The model download fails.** Install `en_core_web_lg` from its GitHub release, as the README shows.
+- **Every search scores about the same.** Check that the script averages content words only. Including every word makes all chunks look alike.
 
-## The full lesson
+## About this kit
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+Everything here is fictional lab data. Index only documents every user of the tool is allowed to read, and never documents containing secrets.
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+### Setup (Ubuntu 24.04 lab VM)
+
+```bash
+python3 -m venv ~/rag-venv && source ~/rag-venv/bin/activate
+pip install spacy numpy scikit-learn anthropic
+python -m spacy download en_core_web_lg      # ~400 MB of word vectors
+```
+
+If `spacy download` can't reach the network, download `en_core_web_lg-3.8.0-py3-none-any.whl` from the spaCy models releases page on GitHub and `pip install` the file.
+
+### Run
+
+```bash
+python3 rag_lab.py index docs/
+python3 rag_lab.py search "I forgot my password, how do I get back in?" --mode keyword
+python3 rag_lab.py search "I forgot my password, how do I get back in?" --mode semantic
+python3 rag_lab.py search "I forgot my password, how do I get back in?"      # hybrid (default)
+python3 rag_lab.py eval questions.txt
+python3 rag_lab.py ask "I forgot my password, how do I get back in?" --dry-run
+export ANTHROPIC_API_KEY=...   # only with approval; lab data only
+python3 rag_lab.py ask "I forgot my password, how do I get back in?"
+```
+
+### Results from production (Ubuntu 24.04, spaCy 3.8, en_core_web_lg 3.8.0)
+
+```text
+indexed 17 sections from docs/  vectors: 17 x 300
+keyword   top-1 4/8   top-3 8/8
+semantic  top-1 6/8   top-3 7/8
+hybrid    top-1 6/8   top-3 8/8
+```
+
+### Things to try
+
+- Add your own questions to `questions.txt` (`question|file.md#Section heading`, or `NONE` if the documents can't answer it).
+- Change `KEYWORD_WEIGHT` and re-run `eval`. Does a weight that helps these questions help yours?
+- Split documents differently (for example, whole files) and compare.
+- Edit a document, forget to re-index, and ask about the change. What does the stale index return?
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V14](../p2v14/) · [All lessons](../README.md) · [P2-V16 →](../p2v16/)
+[← p2v14](../p2v14/) · [All lessons](../README.md) · [p2v16 →](../p2v16/)

@@ -1,43 +1,57 @@
 # P2-V6 · Configuration Management
 
-**Stage 2: Automation and AI** · Lesson 18 of 88
+Stage 2 · Automation and Ai · Lesson 18 of 88
 
-> Fixing servers one by one doesn't scale. Describe the state you want once, apply it with Ansible, and verify that it really happened.
+*Fixing servers one by one doesn't scale. Describe the state you want once, apply it with Ansible, and verify that it really happened.*
+
+**Video:** this lesson's video is linked from chapter P2-V6 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Explain desired state and configuration drift, write an Ansible inventory and playbook, prove idempotency, detect drift with check mode, and keep secrets out of playbooks.
+Apply and verify a server configuration with Ansible, then detect and fix drift.
 
 ## Before you start
 
-- **Builds on:** P2-V3 (Git), P1-V8 (groups and permissions)
-- **Time:** about 3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V3 (Git), P1-V8 (groups and permissions)
 
-## Your task
+**Before you start:** Lab folder `p2v6`. Time: about 3 hours.
 
-**Apply and verify a server configuration.**
+## Files
 
-Install Ansible in your lab VM, and write an inventory and a playbook for `lab-web`. Run it twice, and record `changed=4`, then `changed=0`. Edit the home page by hand, find the drift with check and diff, and fix it with a normal run.
+This folder holds:
 
-Prove the result with `curl`, and commit the playbook to your repository.
+- [`inventory.ini`](inventory.ini)
+- [`site.yml`](site.yml)
 
-## Lab files
+## Steps
 
-None needed: this lesson uses the practice lab you already have.
+1. Install Ansible: `sudo apt install -y ansible`.
+2. Create `inventory.ini` with one line: `lab-web ansible_connection=local`. Copy the folder's `site.yml`.
+3. Run it twice:
+ 
+```
+ansible-playbook -i inventory.ini site.yml -K        # run 1: changed=4
+ansible-playbook -i inventory.ini site.yml -K        # run 2: changed=0
+```
+4. Create drift: edit `/var/www/html/index.html` by hand.
+5. Find it without changing anything: `ansible-playbook -i inventory.ini site.yml -K --check --diff`. The diff shows your edit.
+6. Fix it with a normal run (`changed=1`), and prove it with `curl http://localhost`.
+7. Commit the inventory and playbook.
 
-## Lab walkthrough
+## You're done when
 
-The on-screen output is real: `site.yml` (in the lesson folder) was run with ansible-core 2.21. The recording environment had no systemd, so its handler printed a message instead of reloading nginx; the included playbook uses `ansible.builtin.service` with `state: reloaded`, which is correct for the lab VM.
+- [ ] You've recorded `changed=4`, then `changed=0`.
+- [ ] `--check --diff` showed the drift, and a normal run fixed it.
 
-`sudo apt install ansible` installs Ubuntu's version, and `pipx install ansible-core` a newer one; either works. If Ansible picks the wrong Python, set `ansible_python_interpreter=/usr/bin/python3` in the inventory. If your second run doesn't report `changed=0`, something else touched those files in between, such as the permission tests from P1-V8, which is itself a nice demonstration of drift.
+## If it doesn't work
 
-## The full lesson
+- **Missing sudo password.** Add `-K` so Ansible asks for your sudo password.
+- **Run 2 still shows changes.** Something else changed those files between runs, such as your Stage 1 permission tests. Find out what, and run again.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## Safety
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V5](../p2v5/) · [All lessons](../README.md) · [P2-V7 →](../p2v7/)
+[← p2v5](../p2v5/) · [All lessons](../README.md) · [p2v7 →](../p2v7/)

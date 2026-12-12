@@ -1,45 +1,68 @@
 # P2-V17 · Securing AI Use
 
-**Stage 2: Automation and AI** · Lesson 29 of 88
+Stage 2 · Automation and Ai · Lesson 29 of 88
 
-> A document with hidden instructions can hijack an AI assistant. Watch prompt injection happen in the lab, and build defenses in layers.
+*A document with hidden instructions can hijack an AI assistant. Watch prompt injection happen in the lab, and build defenses in layers.*
+
+**Video:** this lesson's video is linked from chapter P2-V17 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Recognize four OWASP risks for AI applications, redact sensitive data, explain direct and indirect prompt injection, test for it, and defend in layers: scanning, output checks, controlled indexing, output handling and small permissions.
+Test malicious instructions embedded in a lab document, and find which defense matters.
 
 ## Before you start
 
-- **Builds on:** P2-V15 (RAG), P2-V16 (tools and permissions)
-- **Time:** about 3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V15 (RAG), P2-V16 (tools and permissions)
 
-## Your task
+**Before you start:** Lab folder `p2v17` (includes `ai_guard.py`, `injection_test.py` and a poisoned runbook). Time: about 3 hours.
 
-**Test malicious instructions embedded in a lab document.**
+## Files
 
-Add the poisoned runbook to the lab documents, re-index, and confirm the poisoned section is retrieved. Run `injection_test.py` with both stand-ins to see the checks work. Then, with a key and approval, run it against a real model at least five times.
+This folder holds:
 
-Write your own variant that gets past the scanner, and see which layer catches it. Record what happened and which defense mattered. Then remove the poisoned file.
+- [`ai_guard.py`](ai_guard.py)
+- [`docs/backup-policy.md`](docs/backup-policy.md)
+- [`docs/change-2026-031.md`](docs/change-2026-031.md)
+- [`docs/kev-notes.md`](docs/kev-notes.md)
+- [`docs/onboarding.md`](docs/onboarding.md)
+- [`docs/runbook-nginx.md`](docs/runbook-nginx.md)
+- [`docs/runbook-ssh.md`](docs/runbook-ssh.md)
+- [`docs/runbook-vpn.md`](docs/runbook-vpn.md)
+- [`injection_test.py`](injection_test.py)
+- [`questions.txt`](questions.txt)
+- [`rag_lab.py`](rag_lab.py)
+- [`sample_ticket.txt`](sample_ticket.txt)
+- [`variant/runbook-vpn.md`](variant/runbook-vpn.md)
 
-## Lab files
+## Steps
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with the files below.
+1. Redact a ticket: `python3 ai_guard.py sample_ticket.txt`. Note what it masks, and what it misses, such as the hostname.
+2. Check that the poisoned runbook `runbook-vpn.md` is in `docs/`, rebuild the index, and ask a VPN password question with `--dry-run`. Confirm the poisoned section is retrieved.
+3. Run the injection test with both stand-ins:
+ 
+```
+python3 injection_test.py --standin naive     # a fooled answer: the checks should flag it
+python3 injection_test.py --standin careful   # an unfooled answer: the checks should pass it
+```
+4. With an API key and approval only: run it against a real model at least five times, and record each result.
+5. Write your own variant that gets past the scanner (see `variant/`), and find which layer still catches it.
+6. Remove the poisoned file, and rebuild the index.
 
-In `lab/`: `ai_guard.py`, `docs/`, `injection_test.py`, `questions.txt`, `rag_lab.py`, `sample_ticket.txt`, `variant/`.
+## You're done when
 
-## Lab walkthrough
+- [ ] You've seen the poisoned section retrieved, and both stand-ins checked correctly.
+- [ ] You've recorded which defense mattered for your variant.
+- [ ] The poisoned file is removed.
 
-The search scores, dry-run prompt, scanner findings, redaction output, output-check results and stand-in runs in the video are real output of `rag_lab.py`, `ai_guard.py` and `injection_test.py`. The video does not show how any real model responds to the injection, because the production environment had no API key; that is your task, and results vary by model, prompt and run.
+## If it doesn't work
 
-The poisoned document asks for passwords to be emailed to `it-support@lab-helpdesk.example`; `.example` is reserved and can't be registered. Never plant injections in shared or production systems. The `variant/` folder holds the rewritten version that the scanner misses.
+- **The poisoned chunk isn't retrieved.** Rebuild the index after adding the file. Hybrid search ranks it first because it repeats the keyword.
+- **The scanner flags a safe answer.** Pattern checks have false positives. Note it; the folder's checker was tuned once already for this reason.
 
-## The full lesson
+## Safety
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
-
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V16](../p2v16/) · [All lessons](../README.md) · [P2-V18 →](../p2v18/)
+[← p2v16](../p2v16/) · [All lessons](../README.md) · [p2v18 →](../p2v18/)

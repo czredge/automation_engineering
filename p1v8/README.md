@@ -1,43 +1,70 @@
 # P1-V8 · Identity Fundamentals
 
-**Stage 1: Systems Foundations** · Lesson 8 of 88
+Stage 1 · Systems Foundations · Lesson 8 of 88
 
-> Most breaches start with an account, not an exploit. Create users and groups, then verify that each one can do only what it should.
+*Most breaches start with an account, not an exploit. Create users and groups, then verify that each one can do only what it should.*
+
+**Video:** this lesson's video is linked from chapter P1-V8 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Explain identities, authentication and authorization, read Linux account files, grant access through groups, manage service accounts, and say why directories matter.
+Create accounts, and prove that each one has exactly the access intended.
 
 ## Before you start
 
-- **Builds on:** P1-V2 (processes run as users), P1-V3 (permissions)
-- **Time:** about 1.5 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P1-V2 (processes run as users), P1-V3 (permissions)
 
-## Your task
+**Before you start:** Lab folder `p1v8`. Time: about 1.5 hours.
 
-**Create accounts and verify appropriate access.**
+## Files
 
-Create a group called `webteam` and two users: `bob`, who is in the group, and `carol`, who isn't. Create a folder that only the `webteam` group can write to.
+No files: this lab uses your own practice lab.
 
-Test as each user with `sudo -u`: bob should be able to write, and carol should be denied. Record each command and result, and find your `sudo` commands in the auth log.
+## Steps
 
-## Lab files
+1. Create a group and two users. Only bob joins the group:
+ 
+```
+sudo groupadd webteam
+sudo useradd -m -s /bin/bash bob
+sudo useradd -m -s /bin/bash carol
+sudo usermod -aG webteam bob
+id bob               # groups include webteam
+id carol             # no webteam
+```
+2. Create a folder that only the group can write to:
+ 
+```
+sudo mkdir -p /srv/site
+sudo chown root:webteam /srv/site
+sudo chmod 770 /srv/site
+ls -ld /srv/site    # drwxrwx--- root webteam
+```
+3. Test as each user:
+ 
+```
+$ sudo -u bob touch /srv/site/bob.txt
+$ sudo -u carol touch /srv/site/carol.txt
+touch: cannot touch '/srv/site/carol.txt': Permission denied
+```
+4. Find your sudo commands in the log: `sudo grep 'sudo:' /var/log/auth.log | tail -5`. If there's no `auth.log`, use `journalctl _COMM=sudo`.
+5. Clean up: `sudo userdel -r bob`, `sudo userdel -r carol`, `sudo groupdel webteam`, and `sudo rm -r /srv/site`. Or restore your snapshot.
 
-None needed: this lesson uses the practice lab you already have.
+## You're done when
 
-## Lab walkthrough
+- [ ] bob can write to `/srv/site`, and carol is denied.
+- [ ] You've recorded each command and its result.
+- [ ] You've found your own sudo commands in the log.
 
-`sudo groupadd webteam`, then `sudo useradd -m -G webteam bob` and `sudo useradd -m carol`. Create the folder (for example `/srv/site`), give it to the group with `sudo chgrp webteam /srv/site`, and set `sudo chmod 770 /srv/site`, which gives the owner (root) and the group full access and nobody else any. `sudo -u bob touch /srv/site/test` should succeed, and the same command as carol should fail with "Permission denied". `id bob` shows his groups, a useful extra piece of evidence. `sudo grep sudo /var/log/auth.log` shows your commands.
+## If it doesn't work
 
-Group membership applies to new sessions. `sudo -u` starts a fresh one, so it works at once; a user who is already logged in would need to log out and back in. Clean up afterwards with `userdel -r` and `groupdel`, or restore your snapshot.
+- **bob is denied too.** Check `id bob`. A user already logged in must log out and back in for a new group to apply; `sudo -u` starts a fresh session, so it works at once.
+- **New files don't belong to the group.** That's expected with `chmod 770`. `chmod 2770` makes new files inherit the folder's group.
 
-## The full lesson
+## Safety
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
-
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P1-V7](../p1v7/) · [All lessons](../README.md) · [P1-V9 →](../p1v9/)
+[← p1v7](../p1v7/) · [All lessons](../README.md) · [p1v9 →](../p1v9/)

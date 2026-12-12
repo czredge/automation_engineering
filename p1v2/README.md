@@ -1,42 +1,71 @@
 # P1-V2 · What Happens When You Run a Program
 
-**Stage 1: Systems Foundations** · Lesson 2 of 88
+Stage 1 · Systems Foundations · Lesson 2 of 88
 
-> Double-click an icon and a dozen things happen in under a second. Follow a program from a file on disk to a running process, step by step.
+*Double-click an icon and a dozen things happen in under a second. Follow a program from a file on disk to a running process, step by step.*
+
+**Video:** this lesson's video is linked from chapter P1-V2 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Explain how a file becomes a process, what a PID, a parent and a user are, how the scheduler shares CPU cores, and which resources the operating system tracks for each process.
+Start a program, watch it run, then stop it and confirm it's gone.
 
 ## Before you start
 
-- **Builds on:** P1-V1 (CPU, memory, storage)
-- **Time:** about 1 hour
+**Builds on:** P1-V1 (CPU, memory, storage)
 
-## Your task
+**Before you start:** Lab folder `p1v2`. Time: about 1 hour.
 
-**Observe a program starting and using resources.**
+## Files
 
-Start a program and watch it run. On Linux, start a harmless program such as `sleep 300 &`, then find it with `ps` and watch it with `top`. On Windows, start Notepad, then find it on the Details tab of Task Manager.
+No files: this lab uses your own practice lab.
 
-Record its name, PID, parent, user and memory use. Then stop the process, and confirm that it's gone.
+## Steps
 
-## Lab files
+**On Linux**
 
-None needed: this lesson uses the practice lab you already have.
+1. Start a harmless program in the background. The shell prints its job number and PID:
+ 
+```
+$ sleep 300 &
+[1] 4321
+```
+2. Show its details. Replace 4321 with your own PID. `PPID` is the parent's PID and `RSS` is the memory in use, in kilobytes:
+ 
+```
+$ ps -o pid,ppid,user,rss,etime,cmd -p 4321
+    PID    PPID USER       RSS     ELAPSED CMD
+   4321    4210 alice     1920       00:12 sleep 300
+```
+3. Find the parent: `ps -o pid,cmd -p 4210`. It should be your shell, such as `bash`.
+4. Watch it live with `top -p 4321`. Press `q` to quit.
+5. Stop it with `kill 4321`. Then run `ps -p 4321` again: only the header line comes back, so the process is gone.
 
-## Lab walkthrough
+**On Windows**
 
-On Linux, `sleep 300 &` prints the new process's PID. `ps -o pid,ppid,user,rss,cmd -p <PID>` shows the PID, the parent's PID (`ppid`), the user and the memory in use (`rss`, in kilobytes) in one line. Look up the parent with `ps -p <PPID>`: it should be your shell. Stop the process with `kill <PID>`, using the PID your own shell printed, and run the same `ps` command again: it should print only the header.
+1. Start Notepad. In Task Manager, open **Details** and find `notepad.exe`. Note its PID, user name, and memory.
+2. Find its parent in PowerShell:
+ 
+```
+Get-CimInstance Win32_Process -Filter "Name='notepad.exe'" |
+  Select-Object ProcessId, ParentProcessId, Name
+```
+3. Stop it with `Stop-Process -Id <PID>`. Then run `Get-Process -Id <PID>`; an error means it's gone.
 
-On Windows, the Details tab can show extra columns; right-click a column header and add the user name. The parent isn't a column there; PowerShell can show it with `Get-CimInstance Win32_Process -Filter "Name='notepad.exe'"`.
+## You're done when
 
-## The full lesson
+- [ ] You've recorded the program's name, PID, parent, user, and memory use.
+- [ ] You've stopped it, and have evidence that it's gone.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## If it doesn't work
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+- **`ps` shows nothing for your PID.** `sleep 300` ends by itself after five minutes. Start it again.
+- **`kill: No such process`.** Check the PID. Use the one your shell printed, not the one in the example.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P1-V1](../p1v1/) · [All lessons](../README.md) · [P1-V3 →](../p1v3/)
+[← p1v1](../p1v1/) · [All lessons](../README.md) · [p1v3 →](../p1v3/)

@@ -1,43 +1,77 @@
 # P1-V11 · AI as a Learning Assistant
 
-**Stage 1: Systems Foundations** · Lesson 11 of 88
+Stage 1 · Systems Foundations · Lesson 11 of 88
 
-> AI can explain any error in seconds, and sometimes it is confidently wrong. Use AI to learn faster, then check its answer against real evidence.
+*AI can explain any error in seconds, and sometimes it is confidently wrong. Use AI to learn faster, then check its answer against real evidence.*
+
+**Video:** this lesson's video is linked from chapter P1-V11 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Ask AI assistants clear questions with the right context, test their answers against evidence from your system, and keep sensitive data out of them.
+Use AI to explain a lab error, then verify every claim yourself.
 
 ## Before you start
 
-- **Builds on:** P1-V3 (nginx as a service), P1-V7 (troubleshooting method)
-- **Time:** about 1 hour
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P1-V3 (nginx as a service), P1-V7 (troubleshooting method)
 
-## Your task
+**Before you start:** Lab folder `p1v11`. Time: about 1 hour.
 
-**Use AI to explain a lab error, then verify its explanation using local evidence.**
+## Files
 
-Take a snapshot of your lab VM. Then put a typo in an nginx directive and try to restart nginx. Ask an AI assistant about the error twice: first with a vague question, then with full context.
+This folder holds:
 
-Check every claim against local evidence: `nginx -t`, `journalctl`, `ss`, and the file itself. Fix the typo, prove nginx works, and record which AI claims were right, which were wrong, and how you knew.
+- [`ai-claims.md`](ai-claims.md)
 
-## Lab files
+## Steps
 
-None needed: this lesson uses the practice lab you already have.
+1. Take a snapshot called `before-ai-lab`.
+2. Put a typo in the nginx configuration, and try to restart:
+ 
+```
+sudo sed -i 's/listen 80 default_server;/lsten 80 default_server;/' /etc/nginx/sites-enabled/default
+sudo systemctl restart nginx       # fails
+```
+3. Get the exact error. Your line number may differ; use your own:
+ 
+```
+$ sudo nginx -t
+nginx: [emerg] unknown directive "lsten" in /etc/nginx/sites-enabled/default:22
+```
+4. Ask the AI twice. First, vaguely: "nginx is broken, how do I fix it?" Then with full context: your goal, Ubuntu 24.04, what you changed, and the exact `nginx -t` output.
+5. Check every claim against evidence:
+ 
+```
+sudo ss -ltnp | grep ':80'                       # is anything using port 80?
+sudo journalctl -u nginx -n 20                   # what did the service log?
+sed -n '22p' /etc/nginx/sites-enabled/default    # what's on that line?
+```
+6. Fix the typo and prove it:
+ 
+```
+sudo sed -i 's/lsten 80 default/listen 80 default/' /etc/nginx/sites-enabled/default
+sudo nginx -t && sudo systemctl restart nginx && curl -I http://localhost
+```
+7. Record each AI claim:
+ 
+| Claim | Right or wrong? | Evidence |
+|---|---|---|
+| Another program is using port 80 | Wrong | `ss` shows nothing on port 80 |
 
-## Lab walkthrough
+## You're done when
 
-The lesson's task changes `listen 80 default_server;` to `lsten 80 default_server;` in `/etc/nginx/sites-enabled/default`. `sudo nginx -t` then reports `nginx: [emerg] unknown directive "lsten" in /etc/nginx/sites-enabled/default:22`; the line number depends on your file, so use the one your `nginx -t` reports. Fix it with `sudo sed -i 's/lsten 80 default/listen 80 default/' /etc/nginx/sites-enabled/default`, then run `sudo nginx -t` and restart the service.
+- [ ] nginx passes `nginx -t`, is running, and returns 200.
+- [ ] Every AI claim is recorded as right or wrong, with evidence.
+- [ ] You pasted only lab output into the AI tool.
 
-A simple record table has three columns: the AI's claim, the evidence you checked, and whether the claim was right. Paste only lab output into the AI tool, never anything from a work system.
+## If it doesn't work
 
-## The full lesson
+- **The `sed` command changed nothing.** Your default site may be written differently. Open the file and make the typo by hand on the `listen 80` line.
+- **The AI gives a different answer from the book.** That's expected; answers vary. The lesson is the same: check each claim against evidence.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## Safety
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P1-V10](../p1v10/) · [All lessons](../README.md) · [P1-V12 →](../p1v12/)
+[← p1v10](../p1v10/) · [All lessons](../README.md) · [p1v12 →](../p1v12/)

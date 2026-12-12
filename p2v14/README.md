@@ -1,43 +1,72 @@
 # P2-V14 · AI APIs
 
-**Stage 2: Automation and AI** · Lesson 26 of 88
+Stage 2 · Automation and Ai · Lesson 26 of 88
 
-> Thousands of log lines and no time to read them. Use Python and an AI API to classify them automatically, and handle the parts the chat window hid: the key, the format, the errors and the bill.
+*Thousands of log lines and no time to read them. Use Python and an AI API to classify them automatically, and handle the parts the chat window hid: the key, the format, the errors and the bill.*
+
+**Video:** this lesson's video is linked from chapter P2-V14 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Send a request to an AI API from Python, protect the API key, get structured JSON output and validate it, handle errors and retries, estimate cost, and treat both the input and the output as untrusted.
+Use Python to classify synthetic log messages through an AI API.
 
 ## Before you start
 
-- **Builds on:** P2-V2 (Python and APIs), P2-V11 (prompt structure)
-- **Time:** about 2–3 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P2-V2 (Python and APIs), P2-V11 (prompt structure)
 
-## Your task
+**Before you start:** Lab folder `p2v14` (includes `classify_logs_api.py` and `sample_logs.txt`). Time: about 2–3 hours.
 
-**Use Python to classify synthetic log messages.**
+## Files
 
-Run `classify_logs_api.py` with `--dry-run`, and read the request it would send. Run it with `--mock`, then force a 429 and a 529, and confirm the exit code is not zero.
+This folder holds:
 
-If you have an API key and approval, run it for real on the synthetic file, and record the tokens and the estimated cost. Then compare the labels with your own, and write down any you disagree with, and why.
+- [`classify_logs_api.py`](classify_logs_api.py)
+- [`sample_logs.txt`](sample_logs.txt)
 
-## Lab files
+## Steps
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with [`lab/README.md`](lab/README.md).
+1. Install the SDK: `python3 -m pip install --user anthropic`. On Ubuntu, use a virtual environment if pip refuses.
+2. See the request without sending anything, and read the model, the system prompt, the numbered log lines, and the JSON schema:
+ 
+```
+python3 classify_logs_api.py sample_logs.txt --dry-run
+```
+3. Run it against the local fake API: `python3 classify_logs_api.py sample_logs.txt --mock`.
+4. Force a 429 and a 529 with the mock's error option, and confirm the exit code isn't zero: `echo $?`.
+5. With an API key and approval only: `export ANTHROPIC_API_KEY=...`, then run it for real. Record the tokens and the estimated cost. Set the price constants from the provider's current pricing page first.
+6. Label the lines yourself, and note every label you disagree with, and why.
 
-In `lab/`: `classify_logs_api.py`, `README.md`, `sample_logs.txt`.
+## You're done when
 
-## Lab walkthrough
+- [ ] You've read a dry-run request, and run the mock.
+- [ ] Forced errors give a non-zero exit code.
+- [ ] If you ran it for real: tokens, cost, and your disagreements are recorded.
 
-No real model output appears in the video, because the production environment had no API key; the 401 shown is a real response to a deliberately fake key. The model name defaults to the one set in the script and can be changed with the `CLAUDE_MODEL` environment variable. The price constants `PRICE_IN_PER_MTOK` and `PRICE_OUT_PER_MTOK` are examples; set them from the official pricing page before trusting the estimate. The sample data uses documentation IP ranges, private ranges and lab host names.
+## If it doesn't work
 
-## The full lesson
+- **`401 authentication_error`.** The key is wrong or missing. Check the variable with `echo ${ANTHROPIC_API_KEY:0:7}`, which shows only the start.
+- **Labels come back in odd capitals.** The script lowercases them before checking, because the documentation warns this can happen.
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+## About this kit
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+### Options
+
+```
+python3 classify_logs_api.py LOGFILE [--dry-run] [--mock] [--mock-error {429,529}]
+```
+
+| Option | What it does |
+| --- | --- |
+| `--dry-run` | Print the request (model, system prompt, numbered lines, JSON schema) and send nothing |
+| `--mock` | Send it to a local fake API that labels lines with simple rules. No key, no cost |
+| `--mock-error 429` or `529` | Make the fake API return that error, to practice error handling. Exits 1 |
+
+Environment variables: `ANTHROPIC_API_KEY` (needed only for a real run), `CLAUDE_MODEL` (default `claude-haiku-5-5`), and `PRICE_IN_PER_MTOK` / `PRICE_OUT_PER_MTOK` for the cost estimate. Set the prices from the provider's current pricing page. The script refuses more than 50 lines per run, as a cost guard.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P2-V13](../p2v13/) · [All lessons](../README.md) · [P2-V15 →](../p2v15/)
+[← p2v13](../p2v13/) · [All lessons](../README.md) · [p2v15 →](../p2v15/)

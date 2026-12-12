@@ -1,43 +1,55 @@
 # P1-V10 · Cloud Fundamentals
 
-**Stage 1: Systems Foundations** · Lesson 10 of 88
+Stage 1 · Systems Foundations · Lesson 10 of 88
 
-> "The cloud" is someone else's computers, wired together in ways you need to understand. Move the shop application to the cloud on paper, and diagram every dependency it has.
+*"The cloud" is someone else's computers, wired together in ways you need to understand. Move the shop application to the cloud on paper, and diagram every dependency it has.*
+
+**Video:** this lesson's video is linked from chapter P1-V10 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Explain what the cloud is, who secures what under shared responsibility, and the cloud versions of compute, networks, storage and identity, using AWS names with the Azure equivalents.
+Diagram the shop application in the cloud, with its security boundaries, dependencies, and logs.
 
 ## Before you start
 
-- **Builds on:** P1-V6 (subnets), P1-V8 (identity), P1-V9 (the shop application)
-- **Time:** about 1.5 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** P1-V6 (subnets), P1-V8 (identity), P1-V9 (the shop application)
 
-## Your task
+**Before you start:** Lab folder `p1v10` (no cloud account needed). Time: about 1.5 hours.
 
-**Diagram a small cloud application and its dependencies.**
+## Files
 
-No cloud account is needed. Draw a VPC with a public subnet for the web server and a private subnet for the database. Add object storage for product images, and the security group rules between the tiers.
+No files: this lab uses your own practice lab.
 
-Mark which parts the provider secures and which parts you secure. Then list each component's dependencies, and where its logs would come from.
+## Steps
 
-## Lab files
+1. Draw a VPC (an Azure virtual network) with the range `10.0.0.0/16`.
+2. Add a public subnet, `10.0.1.0/24`, with the web server, and a private subnet, `10.0.2.0/24`, with the database.
+3. Add object storage for product images: an S3 bucket, or Azure Blob Storage.
+4. Add the security group rules between the tiers:
+ 
+| Rule | From | To | Port |
+|---|---|---|---|
+| Web traffic | Internet | Web server | 443 |
+| Database | Web server's security group | Database | 5432 (PostgreSQL) |
+5. Give the web server a role (an Azure managed identity) that may read the images bucket, and nothing else.
+6. Mark each part: provider secures (data centers, hardware, virtualization) or you secure (operating system, application, data, access).
+7. Under the diagram, list each component's dependencies and where its logs would come from. For example: database, depends on the private subnet and its security group; logs from the database engine. All API calls are logged in CloudTrail or the Azure Activity Log.
 
-None needed: this lesson uses the practice lab you already have.
+## You're done when
 
-## Lab walkthrough
+- [ ] Your diagram has both subnets, the bucket, the rules, and the role.
+- [ ] Every part is marked provider or you.
+- [ ] Every component has its dependencies and log sources listed.
 
-Draw by hand or with any diagram tool; diagrams.net (draw.io) has AWS and Azure icon sets. A complete diagram shows the VPC's address range, both subnets with their ranges, the internet route only on the public subnet, the security group rules on the arrows (443 from anywhere to the web server, 5432 from the web server's security group to the database), the bucket, and the role that lets the web server read it. For logs, list the web server's access log, the database's log, the bucket's access logs if turned on, and CloudTrail for every change to the setup.
+## If it doesn't work
 
-If you open a free-tier account later, set a billing alarm and protect the root account with MFA first.
+- **Not sure where a log comes from.** Start with the control plane: every API call appears in CloudTrail or the Activity Log. Then add each service's own logs.
+- **Your rule allows the database from `0.0.0.0/0`.** That's the classic mistake. Allow only the web server's security group.
 
-## The full lesson
+## Safety
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
-
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← P1-V9](../p1v9/) · [All lessons](../README.md) · [P1-V11 →](../p1v11/)
+[← p1v9](../p1v9/) · [All lessons](../README.md) · [p1v11 →](../p1v11/)

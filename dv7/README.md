@@ -1,37 +1,82 @@
 # D-V7 · Module Project: Source to Report
 
-**Module: Data Engineering Essentials** · Lesson 88 of 88
+Module · Data Engineering Essentials · Lesson 88 of 88
 
-> Put the whole module together: land, check, transform and serve the shop's orders on a schedule, then prove it with a verify script. Its first run fails three checks, and the report's first draft shows a "drop" that isn't real.
+*Put the whole module together: land, check, transform and serve the shop's orders on a schedule, then prove it with a verify script. Its first run fails three checks, and the report's first draft shows a "drop" that isn't real.*
+
+**Video:** this lesson's video is linked from chapter D-V7 of the [*Automation Engineering* companion book](https://payhip.com/b/OuZG2).
 
 ## Goal
 
-Assemble a complete pipeline from application database to served report, use a verify script to find what's missing, label incomplete data honestly, backfill, and prove that reruns change nothing.
+Build the full pipeline from the application database to a served daily report, and prove it with the verify script.
 
 ## Before you start
 
-- **Builds on:** All of the module
-- **Time:** about 8–12 hours
-- Work inside your practice lab VM (P1-V4).
+**Builds on:** All of the module
 
-## Your project
+**Before you start:** Lab folder `dv7` (includes the verify script). Time: about 8–12 hours.
 
-**Build the full pipeline from the application database to a served daily report, and prove it with the verify script.**
+## Files
 
-Run it on a schedule, with a run history and alerts. Pass every verify check, and prove that rerunning a day changes nothing. Then break one thing on purpose, and show where you found out. Hand in the flow drawing, the contract, the verify output, and one paragraph: what fails first at ten times the data?
+This folder holds:
 
-## Lab files
+- [`PROJECT.md`](PROJECT.md)
+- [`backfill-all.yaml`](backfill-all.yaml)
+- [`report.py`](report.py)
+- [`verify-data-module.sh`](verify-data-module.sh)
 
-Copy the [`lab/`](lab/) folder into your practice lab. Start with [`lab/README.md`](lab/README.md).
+## Steps
 
-In `lab/`: `backfill-all.yaml`, `PROJECT.md`, `README.md`, `report.py`, `verify-data-module.sh`.
+1. Run the verify script first: it tells you what's missing. 
+```
+./verify-data-module.sh
+```
+2. Build it: land every day as Parquet in UTC; check every day against the contract, with bad rows to quarantine; load `daily_sales` incrementally and idempotently; and serve the report (the last 14 days, the change from the day before, today marked incomplete).
+3. Run it every 15 minutes with a run history, and alert when the data is older than two runs or when runs keep failing, with a link to the runbook.
+4. Prove it: every verify check passes, yesterday's numbers in the report match the application database exactly, and rerunning a past day changes nothing.
+5. Break one thing on purpose (a bad row, a stopped schedule, or unreachable storage), and show where you found out.
+6. Hand in the data flow drawing with an owner for each step, the contract with its known gaps, the verify output, and one paragraph: what would fail first if the orders grew ten times?
 
-## The full lesson
+## You're done when
 
-The video lesson and the full written chapter are in the book *Automation Engineering: The Companion Book to the Video Course*. **[Get the book](https://payhip.com/b/OuZG2)**.
+- [ ] `verify-data-module.sh` passes every line.
+- [ ] Yesterday's numbers match the source, and rerunning a past day changes nothing.
+- [ ] You've shown where you found out about the thing you broke.
 
-*Lab use only: all data is fictional. Read each script before you run it, and never run these files against systems or accounts you don't own or have written permission to change.*
+## If it doesn't work
+
+- **The report shows a big drop for today.** It compares today's partial day with full days. Mark today incomplete, as `report.py` does.
+- **Rerunning an old day doesn't update its `built_at` time.** That's expected: `daily_sales` is built from the watermark, so the old row stays as it was.
+
+## About this kit
+
+Put the whole module together: the shop's orders, from the app database to a daily sales report that's on time, checked, and correct.
+
+```
+app database ──► land (raw, Parquet, date=) ──► check (contract) ──► clean / quarantine
+                                                         │
+                                  analytics.daily_sales ◄┴► report.py ──► s3://lake/reports/daily_sales.csv
+       every 15 minutes as a CronJob · run history in pipeline_runs · alerts on data age and failures
+```
+
+| File | What it is |
+|---|---|
+| `PROJECT.md` | the brief and what to hand in |
+| `report.py` | the serve step: daily revenue, change from the day before, today marked incomplete |
+| `verify-data-module.sh` | checks the whole thing: schedule, last run, lake, contract, numbers, report, alerts |
+
+Everything else comes from the earlier lessons' lab kits: `land.py`, `lakeconf.py`, `checks.py`, `orders.contract.yaml`, `pipeline.py`, `run.py`, `exporter.py`, the Kubernetes files and the alert rules.
+
+```bash
+./verify-data-module.sh        # run it first: it tells you what's missing
+```
+
+These are examples for your practice lab: read them before you run them.
+
+## Safety
+
+Run this lab only in your own practice lab. The names, addresses, and data are fictional. Read every script before you run it: the lab files are teaching examples, some deliberately broken, and some change accounts or settings. Never point them at systems or accounts you don't own or have written permission to change.
 
 ---
 
-[← D-V6](../dv6/) · [All lessons](../README.md)
+[← dv6](../dv6/) · [All lessons](../README.md)
